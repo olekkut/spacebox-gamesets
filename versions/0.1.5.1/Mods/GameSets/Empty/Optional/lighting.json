@@ -1,0 +1,13 @@
+{
+    "AmbientColor": {
+        "r": 120,
+        "g": 115,
+        "b": 110
+    },
+    "FogColor": {
+        "r": 7,
+        "g": 7,
+        "b": 7
+    },
+    "FogDensity" :  10
+}

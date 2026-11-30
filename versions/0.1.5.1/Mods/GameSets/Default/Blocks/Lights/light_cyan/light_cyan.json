@@ -1,0 +1,23 @@
+{
+  "ID": "light_cyan",
+  "Name": "Azure Wall Torch",
+  "Description": "Wall light with a cyan glow",
+  "Category": "lights",
+  "Model": "torch",
+  "LightColor": {
+    "r": 0,
+    "g": 255,
+    "b": 255
+  },
+  "Textures": {
+    "Active": {
+      "All": "torchCyan",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

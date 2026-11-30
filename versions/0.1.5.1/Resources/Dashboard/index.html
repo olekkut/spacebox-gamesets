@@ -1,0 +1,463 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spacebox Server Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="map.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="journal.js" defer></script>
+  <script src="bans.js" defer></script>
+  <script src="history.js" defer></script>
+  <script src="chat.js" defer></script>
+  <script src="player-admin.js" defer></script>
+  <script src="map-live.js" defer></script>
+  <script src="status.js" defer></script>
+</head>
+<body>
+  <div id="stars"></div>
+
+  <section id="auth" class="auth hidden">
+    <div class="panel auth-panel">
+      <h1 class="title">SPACEBOX</h1>
+      <p class="subtitle" id="auth-server">Server dashboard</p>
+
+      <form id="setup-form" class="hidden" autocomplete="off">
+        <p class="hint">First start: create the admin account. The setup key is in the file <code>Multiplayer/Dashboard/setup-key.txt</code> in the game folder.</p>
+        <label>Setup key<input name="key" required placeholder="XXXXX-XXXXX-XXXXX-XXXXX"></label>
+        <label>Admin name<input name="name" required maxlength="32"></label>
+        <label>Password<input name="password" type="password" required minlength="8" maxlength="128"></label>
+        <label>Repeat password<input name="password2" type="password" required minlength="8" maxlength="128"></label>
+        <button class="btn gold" type="submit">Create admin</button>
+      </form>
+
+      <form id="login-form" class="hidden">
+        <label>Name<input name="name" required autocomplete="username"></label>
+        <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+        <button class="btn gold" type="submit">Log in</button>
+      </form>
+
+      <p class="error" id="auth-error"></p>
+    </div>
+  </section>
+
+  <section id="app" class="app hidden">
+    <aside class="sidebar panel">
+      <div class="brand">
+        <img id="brand-icon" alt="" class="brand-icon hidden">
+        <div>
+          <div class="title small">SPACEBOX</div>
+          <div class="dim" id="brand-name"></div>
+          <div class="status-badge hidden" id="status-badge"></div>
+        </div>
+      </div>
+      <nav id="nav">
+        <button data-view="overview" class="active">Overview</button>
+        <button data-view="players">Players</button>
+        <button data-view="map">Map</button>
+        <button data-view="moderation">Moderation</button>
+        <button data-view="history">History</button>
+        <button data-view="chat">Chat</button>
+        <button data-view="console">Console</button>
+        <button data-view="settings">Settings</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="dim" id="who"></div>
+        <button class="btn ghost" id="logout">Log out</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div id="toast" class="toast hidden"></div>
+
+      <section class="view" data-view="overview">
+        <header class="view-head">
+          <h2 class="title">Overview</h2>
+          <div class="actions">
+            <button class="btn" data-action="save">Save world</button>
+            <button class="btn warn" data-action="restart">Restart</button>
+            <button class="btn danger" data-action="stop">Stop</button>
+          </div>
+        </header>
+        <div class="panel status-panel hidden" id="status-panel"></div>
+        <div class="cards" id="cards"></div>
+        <div class="grid charts">
+          <div class="panel"><h3>CPU %</h3><canvas id="chart-cpu" height="140"></canvas></div>
+          <div class="panel"><h3>Memory MB</h3><canvas id="chart-ram" height="140"></canvas></div>
+          <div class="panel"><h3>Players</h3><canvas id="chart-players" height="140"></canvas></div>
+          <div class="panel"><h3>Game ticks per second</h3><canvas id="chart-tps" height="140"></canvas></div>
+        </div>
+        <div class="grid two hidden" id="statistics-panel">
+          <div class="panel"><h3>Statistics</h3><table class="kv" id="statistics-info"></table></div>
+          <div class="panel"><h3>Most players per day</h3><canvas id="chart-days" height="160"></canvas></div>
+          <div class="panel"><h3>Most played (top 10)</h3><table class="list" id="top-players"></table></div>
+        </div>
+        <div class="grid two">
+          <div class="panel"><h3>Server</h3><table class="kv" id="server-info"></table></div>
+          <div class="panel">
+            <h3>Broadcast</h3>
+            <form id="say-form" class="row">
+              <input name="text" maxlength="256" placeholder="Message to all players" required>
+              <button class="btn gold" type="submit">Send</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>Backups</h3>
+            <p class="hint" id="backup-info"></p>
+            <button class="btn gold" id="backup-now" type="button">Back up now</button>
+            <form id="backup-form" class="backup-form">
+              <label class="switch"><input type="checkbox" name="enabled"><span>Automatic backups</span></label>
+              <label>Every (minutes, at least 10)<input name="intervalMinutes" type="number" min="10" step="1" required></label>
+              <label>Keep the last (0 = keep all)<input name="keepLast" type="number" min="0" max="1000" step="1" required></label>
+              <label class="switch"><input type="checkbox" name="onStop"><span>Back up when the server stops</span></label>
+              <button class="btn" type="submit">Save backup settings</button>
+            </form>
+            <table class="list backups" id="backup-list"></table>
+          </div>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="players">
+        <header class="view-head"><h2 class="title">Players</h2></header>
+        <div class="panel">
+          <h3>Online <span class="badge" id="online-count">0</span></h3>
+          <table class="list" id="online-table"></table>
+        </div>
+        <div class="panel">
+          <h3>All saved players</h3>
+          <input id="player-filter" class="filter" placeholder="Filter by name">
+          <table class="list" id="saved-table"></table>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="player">
+        <header class="view-head">
+          <h2 class="title" id="player-title">Player</h2>
+          <div class="actions" id="player-actions"></div>
+        </header>
+        <div class="grid two">
+          <div class="panel"><h3>Status</h3><div id="player-status"></div></div>
+          <div class="panel">
+            <h3>Armor <span class="badge" id="player-protection" title="Explosion protection">0%</span></h3>
+            <div class="armor-grid" id="player-armor"></div>
+            <h3>Devices</h3>
+            <div class="slots" id="player-devices"></div>
+          </div>
+        </div>
+        <div class="panel"><h3>Hotbar</h3><div class="slots" id="player-panel"></div></div>
+        <div class="panel"><h3>Inventory</h3><div class="slots" id="player-inventory"></div></div>
+        <div class="panel"><h3>Claims <span class="badge" id="player-claims-count">0</span></h3><table class="list" id="player-claims"></table></div>
+        <div class="grid two">
+          <div class="panel">
+            <h3>Admin notes <span class="badge" id="player-notes-count">0</span></h3>
+            <form id="player-note-form" class="note-form">
+              <textarea name="text" maxlength="1000" rows="3" placeholder="Only admins see these notes" required></textarea>
+              <button class="btn gold" type="submit">Add note</button>
+            </form>
+            <ul class="notes" id="player-notes"></ul>
+          </div>
+          <div class="panel">
+            <h3>Addresses</h3>
+            <table class="list" id="player-addresses"></table>
+            <h3>Other accounts from the same address</h3>
+            <table class="list" id="player-shared"></table>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Recent history</h3>
+          <table class="list" id="player-history"></table>
+          <button class="btn small" id="player-history-all" type="button">Show all in History</button>
+        </div>
+        <div class="panel"><h3>Statistics</h3><table class="kv" id="player-stats"></table></div>
+      </section>
+
+      <section class="view hidden" data-view="map">
+        <header class="view-head">
+          <h2 class="title">Map</h2>
+          <div class="actions map-tools">
+            <form id="map-goto" class="map-goto">
+              <input id="map-goto-input" placeholder="Go to x y z or entity id" aria-label="Go to coordinates or entity id" autocomplete="off">
+              <button class="btn small" type="submit">Go</button>
+            </form>
+            <select id="map-focus" title="Center on"><option value="">All players</option></select>
+            <select id="map-radius" title="Shown radius around players">
+              <option value="500">500 m</option>
+              <option value="1000">1000 m</option>
+              <option value="2000" selected>2000 m</option>
+              <option value="4000">4000 m</option>
+            </select>
+            <button class="btn ghost" id="map-reset">Reset view</button>
+            <label class="switch map-live" title="Refresh every 2 seconds while this tab is visible"><input type="checkbox" id="map-live" checked><span>Live</span></label>
+          </div>
+        </header>
+        <div class="panel map-panel">
+          <div class="map-filters">
+            <label><input type="checkbox" data-map-filter="regenerated"> Untouched</label>
+            <label><input type="checkbox" data-map-filter="changed"> Saved / changed</label>
+            <label><input type="checkbox" data-map-filter="ships"> Ships</label>
+            <label><input type="checkbox" data-map-filter="claimedOnly"> Claimed only</label>
+            <label><input type="checkbox" data-map-filter="spawns"> Spawns</label>
+            <label><input type="checkbox" data-map-filter="reconstructors"> DNA reconstructors</label>
+            <label><input type="checkbox" data-map-filter="center"> World center</label>
+            <label><input type="checkbox" data-map-filter="labels"> Names</label>
+          </div>
+          <div class="map-legend">
+            <span><i class="dot dot-unloaded"></i>untouched, not loaded</span>
+            <span><i class="dot dot-loaded"></i>untouched, loaded (regenerated from the seed)</span>
+            <span><i class="dot dot-saved"></i>saved by players</span>
+            <span><i class="dot dot-unsaved"></i>changed, not saved yet</span>
+            <span><i class="ship-icon"></i>ship</span>
+            <span><i class="dot ring gold"></i>active claim</span>
+            <span><i class="dot ring dashed"></i>expired claim</span>
+            <span><i class="dot dot-player"></i>player</span>
+            <span><i class="diamond world-spawn"></i>world spawn</span>
+            <span><i class="dash-line"></i>player spawn (hover, select or focus a player)</span>
+            <span><i class="dash-line pink"></i>nearest DNA reconstructor of a player</span>
+            <span><i class="square reconstructor"></i>DNA reconstructor (faded: no DNA or power)</span>
+            <span><i class="crosshair"></i>world center 0, 0, 0</span>
+          </div>
+          <div class="map-stage">
+            <canvas id="map-canvas"></canvas>
+            <div id="map-tooltip" class="map-tooltip hidden"></div>
+          </div>
+          <div class="map-footer">
+            <div id="map-info"></div>
+            <div id="map-stats" class="dim"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="moderation">
+        <header class="view-head"><h2 class="title">Moderation</h2></header>
+        <div class="grid two">
+          <div class="panel">
+            <h3>Banned players</h3>
+            <form id="ban-form" class="ban-form">
+              <input name="name" maxlength="32" placeholder="Ban a player by name" required>
+              <div class="row ban-options" data-ban-options></div>
+              <button class="btn danger" type="submit">Ban</button>
+            </form>
+            <ul class="chips" id="banned-names"></ul>
+            <h3>Banned addresses</h3>
+            <form id="ban-address-form" class="ban-form">
+              <input name="address" maxlength="64" placeholder="Ban an IP address" required>
+              <div class="row ban-options" data-ban-options></div>
+              <button class="btn danger" type="submit">Ban address</button>
+            </form>
+            <ul class="chips" id="banned-addresses"></ul>
+            <h3>Muted players</h3>
+            <ul class="chips" id="muted-names"></ul>
+          </div>
+          <div class="panel">
+            <h3>Whitelist</h3>
+            <label class="switch"><input type="checkbox" id="whitelist-enabled"><span>Only whitelisted players can join</span></label>
+            <form id="whitelist-form" class="row">
+              <input name="name" maxlength="32" placeholder="Add a player" required>
+              <button class="btn gold" type="submit">Add</button>
+            </form>
+            <ul class="chips" id="whitelist"></ul>
+          </div>
+          <div class="panel">
+            <h3>Admins</h3>
+            <p class="error hidden" id="admins-warning">Admin rights only work with player registration on (RegistrationEnabled), because without passwords anyone could join with an admin's name.</p>
+            <label class="switch"><input type="checkbox" id="show-admins"><span>Show [ADMIN] in the player list and chat</span></label>
+            <form id="admins-form" class="row">
+              <input name="name" maxlength="32" placeholder="Add an admin" required>
+              <button class="btn gold" type="submit">Add</button>
+            </form>
+            <ul class="chips" id="admins"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="history">
+        <header class="view-head"><h2 class="title">History</h2></header>
+        <div class="panel">
+          <form id="history-filter" class="journal-filter">
+            <input name="player" maxlength="32" placeholder="Player">
+            <select name="type" aria-label="Event type"><option value="">All events</option></select>
+            <input name="q" maxlength="128" placeholder="Search text">
+            <label>From<input name="from" type="datetime-local"></label>
+            <label>To<input name="to" type="datetime-local"></label>
+            <button class="btn gold" type="submit">Search</button>
+            <button class="btn ghost" type="reset">Clear</button>
+          </form>
+          <table class="list journal" id="history-table"></table>
+          <div class="pager" id="history-pager"></div>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="chat">
+        <header class="view-head">
+          <h2 class="title">Chat</h2>
+          <label class="switch"><input type="checkbox" id="chat-live" checked><span>Live</span></label>
+        </header>
+        <div class="panel">
+          <form id="chat-filter" class="journal-filter">
+            <input name="player" maxlength="32" placeholder="Player">
+            <select name="type" aria-label="Message kind">
+              <option value="">All messages</option>
+              <option value="player">Players</option>
+              <option value="server">Server</option>
+              <option value="muted">Blocked (muted)</option>
+            </select>
+            <input name="q" maxlength="128" placeholder="Search text">
+            <label>From<input name="from" type="datetime-local"></label>
+            <label>To<input name="to" type="datetime-local"></label>
+            <button class="btn gold" type="submit">Search</button>
+            <button class="btn ghost" type="reset">Clear</button>
+          </form>
+          <table class="list journal" id="chat-table"></table>
+          <div class="pager" id="chat-pager"></div>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="console">
+        <header class="view-head">
+          <h2 class="title">Console</h2>
+          <label class="switch"><input type="checkbox" id="console-follow" checked><span>Follow output</span></label>
+        </header>
+        <div class="console-layout">
+          <div class="panel console-panel">
+            <div id="console-output" class="console"></div>
+            <form id="console-form" class="row console-input">
+              <span class="prompt">&gt;</span>
+              <input name="command" autocomplete="off" spellcheck="false" placeholder="Type a command, Tab completes, Up/Down for history">
+              <button class="btn gold" type="submit">Run</button>
+            </form>
+            <div id="console-suggest" class="suggest hidden"></div>
+          </div>
+          <aside class="panel commands-panel" aria-label="Commands">
+            <h3>Commands <span class="badge" id="commands-count"></span></h3>
+            <input id="commands-filter" type="search" autocomplete="off" spellcheck="false" placeholder="Search name, alias or description" aria-label="Search commands">
+            <p class="hint">Click a command to put it into the console.</p>
+            <div id="commands-list" class="commands-list"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view hidden" data-view="settings">
+        <header class="view-head"><h2 class="title">Settings</h2></header>
+        <div class="grid two">
+          <form class="panel" id="settings-form">
+            <h3>Server</h3>
+            <label>Name<input name="name" maxlength="64" required></label>
+            <label>Description<textarea name="description" maxlength="600" rows="4"></textarea></label>
+            <label>Max players<input name="maxPlayers" type="number" min="1" max="128" required></label>
+            <label>Autosave interval (seconds, 0 = off)<input name="autoSaveInterval" type="number" min="0" step="1" required></label>
+            <label>Server frame rate (updates per second)<input name="updateRate" type="number" min="10" max="240" required></label>
+            <label>Frame rate with nobody online (updates per second)<input name="idleUpdateRate" type="number" min="1" max="240" required></label>
+            <label>Sleep after nobody was online for (minutes, 0 = never)<input name="sleepAfterMinutes" type="number" min="0" max="1440" step="1" required></label>
+            <p class="hint">A sleeping server saves the world, unloads it and loads it again when someone joins.</p>
+            <label class="switch"><input type="checkbox" name="lanDiscovery"><span>Visible in LAN search</span></label>
+            <button class="btn gold" type="submit">Save settings</button>
+          </form>
+          <div>
+            <div class="panel">
+              <h3>Server icon</h3>
+              <div class="icon-row">
+                <img id="icon-preview" alt="Server icon" class="icon-preview hidden">
+                <div>
+                  <p class="hint">PNG or JPEG, up to 256 KB. Square images look best.</p>
+                  <input type="file" id="icon-file" accept="image/png,image/jpeg">
+                </div>
+              </div>
+            </div>
+            <form class="panel" id="password-form">
+              <h3>Dashboard password</h3>
+              <label>Current password<input name="oldPassword" type="password" required autocomplete="current-password"></label>
+              <label>New password<input name="newPassword" type="password" minlength="8" maxlength="128" required autocomplete="new-password"></label>
+              <button class="btn" type="submit">Change password</button>
+            </form>
+          </div>
+        </div>
+        <section class="panel" id="gameplay-panel">
+          <h3>Game rules</h3>
+          <p class="hint">Changes apply at once, are saved and announced in the chat. Also with <code>gamerule</code> in the console.</p>
+          <div class="rule-list" id="rule-list"></div>
+        </section>
+        <form class="panel" id="advanced-form">
+          <h3>More server settings</h3>
+          <p class="hint">Saved to serverconfig.json. Fields marked * apply after a restart.</p>
+          <div class="grid two">
+            <div>
+              <h4>Access</h4>
+              <label class="switch"><input type="checkbox" name="registrationEnabled"><span>Player accounts with passwords *</span></label>
+              <h4>World *</h4>
+              <label>World folder<input name="worldName" maxlength="64" required></label>
+              <p class="hint">Seed, GameSet and game mode are used only when that world is created.</p>
+              <label>Seed<input name="seed" maxlength="256"></label>
+              <label>GameSet<input name="modId" maxlength="64" required></label>
+              <label>Game mode<select name="gameMode" id="advanced-game-mode"></select></label>
+            </div>
+            <div>
+              <h4>Network *</h4>
+              <label>Game port<input name="port" type="number" min="1" max="65535" required></label>
+              <label class="switch"><input type="checkbox" name="dashboardEnabled"><span>Dashboard enabled (turning it off locks you out of this page)</span></label>
+              <label>Dashboard port (0 = game port)<input name="dashboardPort" type="number" min="0" max="65535" required></label>
+              <label>Public address (domain or IP)<input name="publicAddress" maxlength="256"></label>
+              <label class="switch"><input type="checkbox" name="dashboardAllowPublicHttp"><span>Allow the dashboard over plain HTTP from the internet</span></label>
+              <h4>HTTPS *</h4>
+              <label class="switch"><input type="checkbox" name="httpsAutomatic"><span>Get a certificate automatically (Let's Encrypt)</span></label>
+              <label>Challenge port<input name="httpsChallengePort" type="number" min="1" max="65535" required></label>
+              <label>Let's Encrypt e-mail<input name="letsEncryptEmail" type="email" maxlength="256"></label>
+              <label class="switch"><input type="checkbox" name="letsEncryptStaging"><span>Let's Encrypt test server</span></label>
+              <label>DuckDNS domain<input name="duckDnsDomain" maxlength="256"></label>
+              <label>DuckDNS token<input name="duckDnsToken" type="password" maxlength="256" autocomplete="off"></label>
+              <label class="switch"><input type="checkbox" name="clearDuckDnsToken"><span>Remove the saved DuckDNS token</span></label>
+              <label class="switch"><input type="checkbox" name="duckDnsUpdateIp"><span>Keep the DuckDNS address up to date</span></label>
+              <label>Cloudflare API token<input name="cloudflareApiToken" type="password" maxlength="256" autocomplete="off"></label>
+              <label class="switch"><input type="checkbox" name="clearCloudflareApiToken"><span>Remove the saved Cloudflare token</span></label>
+              <label>Certificate file<input name="dashboardCertificateFile" maxlength="256"></label>
+              <label>Certificate key file<input name="dashboardCertificateKeyFile" maxlength="256"></label>
+              <label>Certificate password<input name="dashboardCertificatePassword" type="password" maxlength="256" autocomplete="off"></label>
+              <label class="switch"><input type="checkbox" name="clearDashboardCertificatePassword"><span>Remove the saved certificate password</span></label>
+            </div>
+          </div>
+          <button class="btn gold" type="submit">Save settings</button>
+        </form>
+        <form class="panel" id="claims-form">
+          <h3>Claim beacons</h3>
+          <p class="hint">Players protect ships and bases with a Claim Beacon paid with ingots. <span id="claims-count"></span></p>
+          <label class="switch"><input type="checkbox" name="enabled"><span>Claims enabled</span></label>
+          <label>Asteroid zone radius (blocks, 2-64)<input name="radius" type="number" min="2" max="64" required></label>
+          <label>Most stored protection (hours)<input name="maxStoredHours" type="number" min="1" step="1" required></label>
+          <label>Owner warning before it runs out (minutes)<input name="warningMinutes" type="number" min="0" step="1" required></label>
+          <label>Extra cost per additional claim (%)<input name="extraClaimCostPercent" type="number" min="0" max="1000" required></label>
+          <label>Max claims per player (0 = unlimited)<input name="maxClaimsPerPlayer" type="number" min="0" required></label>
+          <label>Max members per claim<input name="maxMembers" type="number" min="0" max="64" required></label>
+          <label>No claims near the spawn (meters, 0 = off)<input name="minDistanceFromSpawn" type="number" min="0" required></label>
+          <div class="payments">
+            <span class="label">Payment: resources and the protection time each one buys (minutes)</span>
+            <div id="payment-rows"></div>
+            <button class="btn small" id="payment-add" type="button">+ Add resource</button>
+          </div>
+          <button class="btn gold" type="submit">Save claim settings</button>
+        </form>
+      </section>
+    </main>
+  </section>
+
+  <div id="ban-dialog" class="modal hidden">
+    <form class="panel modal-panel ban-form" id="ban-dialog-form">
+      <h3 id="ban-dialog-title">Ban</h3>
+      <div class="row ban-options" data-ban-options></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="ban-dialog-cancel">Cancel</button>
+        <button class="btn danger" type="submit">Ban</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="confirm" class="modal hidden">
+    <div class="panel modal-panel">
+      <h3 id="confirm-text"></h3>
+      <div class="actions">
+        <button class="btn ghost" id="confirm-no">Cancel</button>
+        <button class="btn danger" id="confirm-yes">Confirm</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

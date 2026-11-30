@@ -1,0 +1,19 @@
+{
+  "ID": "assault_rifle",
+  "Name": "Assault Rifle",
+  "Description": "A versatile automatic rifle",
+  "Type": "weapon",
+  "Category": "weapons",
+  "Sprite": "weapon3",
+  "MaxStack": 1,
+  "ModelDepth": 2,
+  "ReloadTime": 0.25,
+  "Spread": 30,
+  "AnimationPushback": 15,
+  "Recoil": 4,
+  "AnimationSpeed": 0.6,
+  "PowerUsage": 4,
+  "Projectile": "p_assault",
+  "ShotSound": "pistole2",
+  "Ammo": ""
+}

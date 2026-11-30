@@ -1,0 +1,396 @@
+﻿{
+    "Default": {
+        "Name": "Default",
+        "Actions": {
+           
+            "forward": {
+                "Name": "Forward",
+                "Description": "",
+                "Category": "Movement",
+             
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "W"
+                    }
+                ]
+            },
+            "backward": {
+                "Name": "Backward",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "S"
+                    }
+                ]
+            },
+            "left": {
+                "Name": "Left",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "A"
+                    }
+                ]
+            },
+            "right": {
+                "Name": "Right",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "D"
+                    }
+                ]
+            },
+            "up": {
+                "Name": "Up",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Space"
+                    }
+                ]
+            },
+            "down": {
+                "Name": "Down",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "LeftControl"
+                    }
+                ]
+            },
+            "crouch": {
+                "Name": "Crouch",
+                "Description": "Crouch while walking in gravity",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "LeftControl"
+                    }
+                ]
+            },
+            "slow_walk": {
+                "Name": "Slow Walk",
+                "Description": "Walk slowly and quietly in gravity while held",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "LeftAlt"
+                    }
+                ]
+            },
+            "rollLeft": {
+                "Name": "Roll Left",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Q"
+                    }
+                ]
+            },
+            "rollRight": {
+                "Name": "Roll Right",
+                "Description": "",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "E"
+                    }
+                ]
+            },
+            "sprint": {
+                "Name": "Sprint",
+                "Description": "Move faster",
+                "Category": "Movement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "LeftShift"
+                    }
+                ]
+            },
+            "use": {
+                "Name": "Use",
+                "Description": "Interaction with blocks",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "MouseKey",
+                        "Key": "Button2"
+                    }
+                ]
+            }, 
+             "block_place": {
+                "Name": "Place block",
+                "Description": "Place selected block",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "MouseKey",
+                        "Key": "Button2"
+                    }
+                ]
+            },
+             "block_destroy": {
+                "Name": "Destroy block",
+                "Description": "Destroy selected block",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "MouseKey",
+                        "Key": "Button1"
+                    }
+                ]
+            },
+             "block_rotate": {
+                "Name": "Rotate block",
+                "Description": "Rotate selected block",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "R"
+                    }
+                ]
+            },
+              "magnet": {
+                "Name": "Block magnet",
+                "Description": "Magnet mode while building",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "M"
+                    }
+                ]
+            },
+             "shoot": {
+                "Name": "Shoot",
+                "Description": "Shoot with weapon",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "MouseKey",
+                        "Key": "Button1"
+                    }
+                ]
+            },
+            "zoom": {
+                "Name": "Camera zoom",
+                "Description": "",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "MouseKey",
+                        "Key": "Button3"
+                    }
+                ]
+            },
+            "flashlight": {
+                "Name": "Flashlight",
+                "Description": "Turn on/off",
+                "Category": "Interactions",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "F"
+                    }
+                ]
+            },
+            "inventory": {
+                "Name": "Inventory",
+                "Description": "Open/close inventory",
+                "Category": "Inventory",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Tab"
+                    }
+                ]
+            },
+
+            "drop_item": {
+                "Name": "Drop Item",
+                "Description": "(from hand)",
+                "Category": "Inventory",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "G"
+                    }
+                ]
+            },
+            "storage_item_quick_transfer": {
+                "Name": "Item transfer",
+                "Description": "Quick transfer of items between storages",
+                "Category": "Inventory",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "LeftShift"
+                    }
+                ]
+            },
+            "storage_item_delete": {
+                "Name": "Item delete",
+                "Description": "Delete an item from storage",
+                "Category": "Inventory",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "X"
+                    }
+                ]
+            },
+             "inputOverlay": {
+                "Name": "Input Overlay",
+                "Description": "Input Overlay",
+                "Category": "Other",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "F6"
+                    }
+                ]
+            },
+            "ships": {
+                "Name": "Ships",
+                "Description": "Open the ship library to place exported ships (creative)",
+                "Category": "Other",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "B"
+                    }
+                ]
+            },
+            "waypoints": {
+                "Name": "Waypoints",
+                "Description": "Open the waypoint list",
+                "Category": "Other",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "N"
+                    }
+                ]
+            },
+            "tutorial": {
+                "Name": "Tutorial panel",
+                "Description": "Show or hide the tutorial tasks",
+                "Category": "Other",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "J"
+                    }
+                ]
+            },
+            "ship_place_yaw_left": {
+                "Name": "Turn ship left",
+                "Description": "Turn the ship you are placing to the left",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Left"
+                    }
+                ]
+            },
+            "ship_place_yaw_right": {
+                "Name": "Turn ship right",
+                "Description": "Turn the ship you are placing to the right",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Right"
+                    }
+                ]
+            },
+            "ship_place_pitch_up": {
+                "Name": "Tilt ship up",
+                "Description": "Tilt the nose of the ship you are placing up",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Up"
+                    }
+                ]
+            },
+            "ship_place_pitch_down": {
+                "Name": "Tilt ship down",
+                "Description": "Tilt the nose of the ship you are placing down",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Down"
+                    }
+                ]
+            },
+            "ship_place_roll_left": {
+                "Name": "Roll ship left",
+                "Description": "Roll the ship you are placing to the left",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "PageUp"
+                    }
+                ]
+            },
+            "ship_place_roll_right": {
+                "Name": "Roll ship right",
+                "Description": "Roll the ship you are placing to the right",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "PageDown"
+                    }
+                ]
+            },
+            "ship_place_fine": {
+                "Name": "Fine turn",
+                "Description": "Hold to turn in small steps",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "LeftAlt"
+                    }
+                ]
+            },
+            "ship_place_align": {
+                "Name": "Align ship",
+                "Description": "Align the ship with your view again",
+                "Category": "Ship placement",
+                "Bindings": [
+                    {
+                        "Type": "Key",
+                        "Key": "Backspace"
+                    }
+                ]
+            }
+        },
+        "Axes": {}
+    }
+}

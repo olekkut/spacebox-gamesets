@@ -1,0 +1,41 @@
+{
+  "ID": "thruster_standard",
+  "Name": "Standard Hydrogen Thruster",
+  "Description": "Pushes the ship away from its nozzle side",
+  "Type": "thruster",
+  "Thruster": {
+    "Force": 180,
+    "Power": 15,
+    "NozzleLength": 2
+  },
+  "Size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "Category": "thrusters",
+  "PowerToDrill": 2,
+  "Mass": 10,
+  "Durability": 20,
+  "FrontDirection": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+  },
+  "Textures": {
+    "Active": {
+      "All": "thrusterStandardWalls",
+      "Up": "thrusterStandardTop",
+      "Down": "thrusterStandardBottom"
+    },
+    "Inactive": {
+      "All": "thrusterStandardWallsOff",
+      "Up": "thrusterStandardTopOff",
+      "Down": "thrusterStandardBottomOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

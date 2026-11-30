@@ -1,0 +1,489 @@
+{
+  "Type": "crusher",
+  "Recipes": [
+    {
+      "DurationSec": 5.0,
+      "Ingredient": {
+        "Item": "ice_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "ice_shard",
+        "Quantity": 3
+      }
+    },
+    {
+      "DurationSec": 6.0,
+      "Ingredient": {
+        "Item": "dense_ice_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "methane_ice_shard",
+        "Quantity": 3
+      }
+    },
+    {
+      "DurationSec": 7.5,
+      "Ingredient": {
+        "Item": "light_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "medium_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 4
+      }
+    },
+    {
+      "DurationSec": 15.0,
+      "Ingredient": {
+        "Item": "heavy_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 6
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "cobaltite_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "cobalt_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "cobalt_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "cobalt_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "iron_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "iron_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "aluminium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 11.0,
+      "Ingredient": {
+        "Item": "aluminium_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 16.0,
+      "Ingredient": {
+        "Item": "titanium_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 16.0,
+      "Ingredient": {
+        "Item": "titanium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 18.0,
+      "Ingredient": {
+        "Item": "thulium_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "thulium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 18.0,
+      "Ingredient": {
+        "Item": "thulium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "thulium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 17.5,
+      "Ingredient": {
+        "Item": "uranium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "uranium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 35,
+      "Ingredient": {
+        "Item": "uranium_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "uranium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 25,
+      "Ingredient": {
+        "Item": "obscurium_ingot",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "obscurium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 16.0,
+      "Ingredient": {
+        "Item": "obscurium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "obscurium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "aluminium_panels",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.0,
+      "Ingredient": {
+        "Item": "iron_panels",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 19.0,
+      "Ingredient": {
+        "Item": "titanium_panels",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 15.0,
+      "Ingredient": {
+        "Item": "plastic",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "polymer_pellets",
+        "Quantity": 4
+      }
+    },
+    {
+      "DurationSec": 1.0,
+      "Ingredient": {
+        "Item": "glass",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 5.0,
+      "Ingredient": {
+        "Item": "cobalt_lens",
+        "Quantity": 2
+      },
+      "Product": {
+        "Item": "cobalt_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 5.0,
+      "Ingredient": {
+        "Item": "iron_lens",
+        "Quantity": 2
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 5.0,
+      "Ingredient": {
+        "Item": "thulium_lens",
+        "Quantity": 2
+      },
+      "Product": {
+        "Item": "thulium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 11.0,
+      "Ingredient": {
+        "Item": "aluminium_block_light",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 22.0,
+      "Ingredient": {
+        "Item": "aluminium_block_medium",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 11.0,
+      "Ingredient": {
+        "Item": "aluminium_block_heavy",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "iron_block_light",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 25.0,
+      "Ingredient": {
+        "Item": "iron_block_medium",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "iron_block_heavy",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 16.0,
+      "Ingredient": {
+        "Item": "titanium_block_light",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 32.0,
+      "Ingredient": {
+        "Item": "titanium_block_medium",
+        "Quantity": 3
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 16.0,
+      "Ingredient": {
+        "Item": "titanium_block_heavy",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 11.0,
+      "Ingredient": {
+        "Item": "aluminium_drill_bit",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "aluminium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "iron_drill_bit",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 16.0,
+      "Ingredient": {
+        "Item": "titanium_drill_bit",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "titanium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 35.0,
+      "Ingredient": {
+        "Item": "uranium_rods",
+        "Quantity": 2
+      },
+      "Product": {
+        "Item": "uranium_dust",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 6.0,
+      "Ingredient": {
+        "Item": "window",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 3
+      }
+    },
+    {
+      "DurationSec": 8.0,
+      "Ingredient": {
+        "Item": "reinforced_window",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 4
+      }
+    },
+    {
+      "DurationSec": 24.0,
+      "Ingredient": {
+        "Item": "big_window",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "sand",
+        "Quantity": 20
+      }
+    },
+    {
+      "DurationSec": 15.0,
+      "Ingredient": {
+        "Item": "polymer_fiber",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "polymer_pellets",
+        "Quantity": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+    "MinAsteroidsInSector" : 1250,
+    "MaxAsteroidsInSector" : 2500,
+    "RejectionSamples" : 5,
+    "MinDistanceBetweenAsteroids" : 128,
+   
+    "BiomesMapNoiseFrequency" : 0.001,
+    "Biomes": [ "asteroid_field", "dense_cluster" ],
+    "FallbackBiome": "asteroid_field"
+}

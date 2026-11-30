@@ -1,0 +1,9 @@
+{
+    "ModId": "default",
+    "ModName": "Default",
+    "Description": "Basic set of blocks and items",
+    "Author": "PasterLak",
+    "Version": "0.1.5.1",
+    "Extends": "empty",
+    "OxygenConsumeInterval": 10
+}

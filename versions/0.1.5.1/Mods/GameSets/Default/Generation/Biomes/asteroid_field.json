@@ -1,0 +1,20 @@
+{
+        "Id": "asteroid_field",
+        "Name": "Asteroid Field",
+        "Description": "Common rocky asteroids with basic minerals",
+        "SpawnChance": 60,
+        "MinDistanceFromCenter": 0,
+        "MaxDistanceFromCenter": 0,
+        "DebugColor": {
+            "r": 0,
+            "g": 255,
+            "b": 0
+        },
+        "Asteroids": {
+           
+            "asteroid_icy" : 10,
+            "light" : 25,
+            "medium" : 70,
+            "heavy" : 30
+        }
+    }

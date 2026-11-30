@@ -1,0 +1,214 @@
+{
+  "Type": "furnace",
+  "Recipes": [
+    {
+      "DurationSec": 6,
+      "Ingredient": {
+        "Item": "ice_shard",
+        "Quantity": 2
+      },
+      "Product": {
+        "Item": "water",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 8.0,
+      "Ingredient": {
+        "Item": "sand",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "glass",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 7.5,
+      "Ingredient": {
+        "Item": "ice_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "water",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 13.0,
+      "Ingredient": {
+        "Item": "dense_ice_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "compressed_methane",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 9.0,
+      "Ingredient": {
+        "Item": "cobalt_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "cobalt_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "aluminium_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "aluminium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 10.0,
+      "Ingredient": {
+        "Item": "iron_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "iron_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "titanium_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "titanium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 13.5,
+      "Ingredient": {
+        "Item": "thulium_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "thulium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "uranium_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "uranium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 12.5,
+      "Ingredient": {
+        "Item": "cobaltite_rock",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "cobalt_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 14.0,
+      "Ingredient": {
+        "Item": "aluminium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "aluminium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 15.5,
+      "Ingredient": {
+        "Item": "iron_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "iron_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 18.0,
+      "Ingredient": {
+        "Item": "titanium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "titanium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 25.0,
+      "Ingredient": {
+        "Item": "uranium_ore",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "uranium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 40.0,
+      "Ingredient": {
+        "Item": "obscurium_dust",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "obscurium_ingot",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 8.0,
+      "Ingredient": {
+        "Item": "water",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "liquid_hydrogen",
+        "Quantity": 2
+      }
+    },
+    {
+      "DurationSec": 20.0,
+      "Ingredient": {
+        "Item": "polymer_pellets",
+        "Quantity": 4
+      },
+      "Product": {
+        "Item": "plastic",
+        "Quantity": 1
+      }
+    },
+    {
+      "DurationSec": 6.5,
+      "Ingredient": {
+        "Item": "methane_ice_shard",
+        "Quantity": 1
+      },
+      "Product": {
+        "Item": "compressed_methane",
+        "Quantity": 1
+      }
+    }
+  ]
+}

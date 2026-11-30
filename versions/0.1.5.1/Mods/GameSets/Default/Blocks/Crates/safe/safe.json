@@ -1,0 +1,22 @@
+{
+  "ID": "safe",
+  "Name": "Armored Safe",
+  "Description": "Small storage with very strong walls",
+  "Type": "storage",
+  "Category": "storage",
+  "PowerToDrill": 5,
+  "Mass": 50,
+  "Durability": 200,
+  "StorageSize": {
+    "x": 3,
+    "y": 3
+  },
+  "Textures": {
+    "Active": {
+      "All": "safe_side",
+      "Up": "safe_top",
+      "Down": "safe_top",
+      "Forward": "safe_face"
+    }
+  }
+}

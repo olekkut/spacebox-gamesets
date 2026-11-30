@@ -1,0 +1,15 @@
+{
+  "ID": "aluminium_helmet",
+  "Type": "equipment",
+  "Slot": "Helmet",
+  "Health": 2,
+  "ExplosionProtection": 1,
+  "Name": "Aluminium Helmet",
+  "Description": "Light armor",
+  "Category": "armor",
+  "Sprite": "aluminium_helmet",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_helmet.obj",
+  "ArmorTexture": "Models/Armor/armor_aluminium.png"
+}

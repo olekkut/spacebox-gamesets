@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Spacebox GameSets & Resources (c) PasterLak. All Rights Reserved. Mirrored with explicit permission.",
+  "latest": "0.1.5.1",
+  "versions": [
+    {
+      "version": "0.1.5.1",
+      "defaultPack": {
+        "path": "packs/default-0.1.5.1.zip",
+        "sha256": "6baff6a17c7f911dae7045eb1b2f3dbbbae6a7cf389e464e3cb49c3c7f2db20a",
+        "bytes": 3762287,
+        "files": 893
+      },
+      "fullPack": {
+        "path": "packs/full-0.1.5.1.zip",
+        "sha256": "9fec05fd84c6f1d2aeb3eacb1d325ad4ae898f6942cae062da914779d181be82",
+        "bytes": 10799462,
+        "files": 1131
+      }
+    }
+  ]
+}

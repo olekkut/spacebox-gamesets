@@ -1,0 +1,50 @@
+{
+  "ID": "standard_nuclear_power_block",
+  "Name": "Standard Nuclear Power Block",
+  "Description": "Strong power source. Explodes when destroyed, protect it with armor",
+  "Type": "generator",
+  "TextureFit": true,
+  "Generator": {
+    "Power": 180
+  },
+  "Explosive": {
+    "Radius": 3,
+    "Penetration": 35,
+    "Damage": 180,
+    "DamageFalloff": true,
+    "PushStrength": 12,
+    "PushRadiusMultiplier": 1.5,
+    "ChainDelay": 0.2,
+    "DropBlocks": false,
+    "DestroyStorageItems": false
+  },
+  "Size": {
+    "x": 2,
+    "y": 2,
+    "z": 2
+  },
+  "Category": "electricity",
+  "PowerToDrill": 3,
+  "Mass": 16,
+  "Durability": 45,
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "standard_nuclear_generator",
+      "Up": "generatorDown",
+      "Down": "generatorDown"
+    },
+    "Inactive": {
+      "All": "standard_nuclear_generatorOff",
+      "Up": "generatorDownOff",
+      "Down": "generatorDownOff"
+    }
+  },
+  "Sounds": {
+    "Working": "generatorHum"
+  }
+}
