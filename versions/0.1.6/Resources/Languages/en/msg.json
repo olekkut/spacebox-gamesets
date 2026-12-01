@@ -1,0 +1,265 @@
+{
+  "msg": {
+    "waypoint": {
+      "detached": "Waypoint \"{0}\" lost its ship and stays at its last position",
+      "no_pin_target": "Aim at a ship or station, or fly closer to one, to pin a waypoint to it"
+    },
+    "waypoint_beacon": {
+      "owned": "This waypoint beacon belongs to {0}"
+    },
+    "hardcore": {
+      "no_commands": "Commands are disabled in hardcore worlds",
+      "no_multiplayer": "Hardcore worlds are single player only"
+    },
+    "airlock": {
+      "docked": "Docked. Alt + Use: undock",
+      "undocked": "Not docked. Faces another airlock up to 2 blocks away to dock",
+      "released": "Undocked. The airlock docks again after the ships move apart",
+      "armed": "Docking allowed again",
+      "docking": "Docking... keep clear of the gap",
+      "suppressed": "Undocked. Move the ships apart or press Alt + Use to dock again",
+      "misaligned": "Cannot dock: not lined up. Face the other airlock straight on, centered, within 2 blocks",
+      "size_mismatch": "Cannot dock: the airlocks have different sizes",
+      "too_fast": "Cannot dock: approaching too fast, slow down below 5 m/s",
+      "blocked": "Cannot dock: the ships would overlap. Remove the blocks in the way",
+      "busy": "Cannot dock: a ship is already docked elsewhere or neither side can move",
+      "claim_closed": "Cannot dock: the owner of this claim has turned docking off",
+      "link_lost": "Docking link lost: the ships are no longer connected",
+      "docked_notice": "Docked: air, power and pipes are shared",
+      "doorway_occupied": "Cannot undock: someone is standing in the airlock"
+    },
+    "locator": {
+      "waypoint": "Station",
+      "found": "Station signal found {0:0} m away, waypoint \"{1}\" added",
+      "none": "No station signal in range"
+    },
+    "death_beacon": {
+      "waypoint": "Death",
+      "marked": "Your death beacon marked the spot: waypoint \"{0}\"",
+      "full": "You have {0} waypoints, the most allowed: your death beacon could not mark the spot and was kept"
+    },
+    "block": {
+      "cannon_console": "Cannon console",
+      "no_power": "No power",
+      "press_to_use": "Press {0} to use",
+      "ship_console": "Ship console",
+      "use_button": "button"
+    },
+    "bulk_edit": {
+      "cannot_fill": "This block cannot be used to fill an area",
+      "outside": "The selection is outside the entity",
+      "too_large": "The selection is too large (more than {0} blocks)",
+      "unknown_block": "Unknown block id {0}"
+    },
+    "camera_point": {
+      "speed": "Speed: {0}"
+    },
+    "claim": {
+      "admin_protected": "This place is already protected by an admin",
+      "disabled": "Claims are disabled on this server",
+      "entered": "You entered the protected area of {0}",
+      "expiring": "Your claim beacon has {0} of protection left. Pay with ingots to keep it.",
+      "limit": {
+        "one": "You already have {0} claim beacon",
+        "other": "You already have {0} claim beacons"
+      },
+      "near_spawn": "Claims are not allowed within {0} m of the spawn",
+      "ship_has_beacon": "This ship already has a claim beacon",
+      "too_close": "Too close to the claim of {0}",
+      "not_inside": "You are not inside a claim",
+      "only_owner": "Only the owner of this claim or an admin can change it",
+      "doors_already_public": "The doors of this claim are already public",
+      "doors_already_private": "The doors of this claim are already private",
+      "doors_now_public": "The doors of the claim of {0} are now public: any player can open and close them",
+      "doors_now_private": "The doors of the claim of {0} are now private: only allowed players can open and close them",
+      "doors_public": "public",
+      "doors_private": "private",
+      "info_active": "Claim of {0}: {1} left, members: {2}, doors: {3}",
+      "info_inactive": "Claim of {0}: inactive, members: {1}, doors: {2}"
+    },
+    "copy_paste": {
+      "copied": {
+        "one": "Copied {0} block.",
+        "other": "Copied {0} blocks."
+      },
+      "paste_hint": "LMB pastes, R rotates, RMB selects a new area",
+      "pasted": {
+        "one": "Pasted {0} block",
+        "other": "Pasted {0} blocks"
+      },
+      "select_hint": "Select an area with LMB and RMB, Enter copies it"
+    },
+    "dispenser": {
+      "empty": "The vending machine is empty",
+      "stock_hint": "{0} + use: open the stock"
+    },
+    "fill": {
+      "fill_with": "Fill with: {0}",
+      "multiblock": "Multi-cell blocks can't be used for filling",
+      "pick_hint": "Alt + click a block to choose what to fill with",
+      "select_corners": "Select two corners first: LMB and RMB"
+    },
+    "gift": {
+      "cannot_give": "This item cannot be given",
+      "inventory_full": "Inventory is full",
+      "no_answer": "The player did not answer",
+      "not_owned": "You don't have this item",
+      "player_dead": "The player is dead",
+      "target_left": "The player left",
+      "to_yourself": "You cannot give items to yourself",
+      "too_far": "Too far away",
+      "unknown_player": "Unknown player"
+    },
+    "magnet": {
+      "off": "Magnet: off",
+      "on": "Magnet: on"
+    },
+    "rotation": {
+      "fixed": "Fixed orientation: {0} rolls, {1} turns, {2} back to automatic",
+      "auto": "Automatic orientation: blocks follow the surface and your view"
+    },
+    "mouse": {
+      "lmb": "LMB",
+      "rmb": "RMB",
+      "mmb": "MMB"
+    },
+    "npc": {
+      "press_to_open": "Press RMB to open"
+    },
+    "paste": {
+      "area_too_large": "The area can be at most {0} blocks on each side",
+      "claim_beacon": "Claim beacons cannot be pasted",
+      "invalid_block": "Invalid block in paste",
+      "invalid_size": "Invalid paste size",
+      "no_blocks": "There are no blocks in the selected area",
+      "too_many_blocks": "Too many blocks to copy (at most {0})"
+    },
+    "protection": {
+      "denied": "This place is protected: only admins can build, break or move it"
+    },
+    "respawn": {
+      "checking": "Checking DNA Reconstructors...",
+      "no_dna": "No DNA reconstructor holds your DNA sample",
+      "no_power": "DNA Reconstructor has no power",
+      "no_reconstructor": "No DNA Reconstructor built",
+      "requesting": "Contacting the DNA Reconstructor..."
+    },
+    "saved_world": {
+      "converted": "Saved with {0}, converted in memory for viewing",
+      "damaged": "The world file is empty or damaged",
+      "unreadable": "The world file could not be read: {0}",
+      "unsupported": "Version {0} is not supported"
+    },
+    "ship": {
+      "seat_taken": "This console is already in use.",
+      "no_fuel": "This ship has no fuel: build a fuel tank and put liquid hydrogen in it"
+    },
+    "ship_binding": {
+      "camera_bound": "Camera: bound",
+      "camera_not_bound": "Camera: not bound",
+      "cannot_bind": "Can't be bound to this console",
+      "group": "Group {0} ({1})",
+      "not_bound": "Not bound"
+    },
+    "ship_export": {
+      "done": "Exported to {0}",
+      "duplicate": "Already exported as {0}",
+      "exporting": "Exporting {0}...",
+      "failed": "Export failed: {0}",
+      "no_blocks": "It has no blocks to export",
+      "nothing_near": "No ship, base or asteroid within {0} blocks"
+    },
+    "ship_library": {
+      "delete_failed": "Could not delete: {0}",
+      "deleted": "Deleted {0}",
+      "mode_denied": "Your game mode cannot place saved structures"
+    },
+    "ship_place": {
+      "build_failed": "The structure could not be built",
+      "damaged": "The structure data is damaged: {0}",
+      "data_missing": "The structure data is missing",
+      "in_claim": "That place is claimed by another player",
+      "in_protected": "That place is protected by an admin",
+      "instructions": "Placing '{0}': left click to place, {1} / {2} to turn, {3} / {4} to tilt, {5} / {6} to roll ({7}: {8} degrees), {9} to line up with you, mouse wheel for distance, right click or Escape to cancel",
+      "invalid_position": "Invalid position",
+      "mode_denied": "Your game mode cannot place saved structures (admins can)",
+      "no_blocks": "The structure has no blocks",
+      "not_loaded": "That place is not loaded",
+      "outside_size": "The structure has chunks outside the allowed size",
+      "overlaps_blocks": "The structure would overlap other blocks",
+      "overlaps_player": "The structure would overlap you",
+      "placed": "Structure placed",
+      "placed_missing": "Structure placed without blocks this world does not have: {0}",
+      "placing": "Placing the structure...",
+      "too_far": "That place is too far away",
+      "too_large": "The structure is too large",
+      "wait": "Wait a moment before placing another structure"
+    },
+    "ship_viewer": {
+      "already_exported": "This ship is already exported as {0}",
+      "exporting": "Exporting...",
+      "gameset_failed": "GameSet '{0}' could not be loaded: {1}",
+      "gameset_missing": "GameSet '{0}' is not installed, showing with the Default GameSet",
+      "loading_gameset": "Loading GameSet '{0}'...",
+      "read_failed": "Could not read the file: {0}"
+    },
+    "slot": {
+      "arms": "Arms",
+      "boots": "Boots",
+      "chest": "Chest",
+      "dna": "DNA",
+      "item": "Item",
+      "filter": "Filter",
+      "filter_hint": "Click with an item to add it as a filter. The mode decides what the pipe does with matching items.\nThe item stays with you, the slot only remembers it.",
+      "sorter_filter_hint": "Click with items to set what this side sorts.\nThe items stay with you, the slots only remember them.",
+      "recipe": "Recipe",
+      "recipe_hint": "Click with the item to make to choose the recipe.\nThe assembler crafts it from the input slots.\nThe item stays with you, the slot only remembers it.",
+      "ghost_clear_hint": "Clear: left click with an empty hand or right click.",
+      "flashlight": "Flashlight",
+      "fuel": "Fuel",
+      "helmet": "Helmet",
+      "input": "Input",
+      "legs": "Legs",
+      "output": "Output",
+      "payment": "Payment",
+      "power_generator": "Power generator",
+      "scanner": "Radar",
+      "shoulders": "Shoulders",
+      "water": "Water"
+    },
+    "weapon": {
+      "no_ammo": "No ammo!",
+      "no_power": "No power to charge"
+    },
+    "world_edit": {
+      "area_denied": "Your game mode cannot erase or fill areas",
+      "entity_in_way": "Another ship or asteroid is in the way",
+      "paste_denied": "Your game mode cannot paste blocks"
+    },
+    "world_upgrade": {
+      "early_build": "This world was saved by an early 0.1.2 build (before December 2025), so it cannot be converted",
+      "legacy_format": "This world uses the save format from before 0.1.2 (an old converter only changed its version number), so it cannot be converted",
+      "newer_version": "The world is from a newer game version ({0}) than this game ({1})",
+      "too_old": "Made with {0}, the oldest version that can be converted is {1}"
+    },
+    "door": {
+      "needs_key": "Locked. Needs a keycard",
+      "blocked": "The door has no free side to open to",
+      "needs_power": "Locked. No power",
+      "keycard_used": "Keycard used. The door is unlocked now"
+    },
+    "item": {
+      "broke": "{0} broke and is gone!",
+      "worn_out": "{0} is almost worn out. Repair it soon or it breaks for good"
+    },
+    "seat": {
+      "stand_up": "Press {0} to stand up",
+      "taken": "Someone is already sitting here",
+      "jump_key": "Space"
+    },
+    "player": {
+      "flight_on": "Flying: double-tap jump to land",
+      "flight_off": "Walking: double-tap jump to fly"
+    }
+  }
+}

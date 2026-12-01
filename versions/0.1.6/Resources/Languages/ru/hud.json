@@ -1,0 +1,67 @@
+{
+  "hud": {
+    "pins": {
+      "craft": "Скрафтить",
+      "craft_tip": "Скрафтить сейчас",
+      "ready": "Готово",
+      "unpin": "Открепить"
+    },
+    "waypoint_beacon": {
+      "label": "{0} (маяк)",
+      "unnamed": "Маяк"
+    },
+    "spawn_waypoint": {
+      "label": "Спавн"
+    },
+    "ship_marker": {
+      "unnamed": "Корабль",
+      "transponder": "{0}  {1}",
+      "radar": "Радар: {0}  {1}"
+    },
+    "bar": {
+      "health": "ЗДОРОВЬЕ",
+      "oxygen": "КИСЛОРОД",
+      "power": "ЭНЕРГИЯ",
+      "air": "Воздух",
+      "infinite": "Бесконечно"
+    },
+    "chat": {
+      "help": "Tab — дополнить, Вверх/Вниз — выбрать",
+      "placeholder": "Сообщение или /команда",
+      "link_title": "Открыть ссылку?",
+      "link_message": "{0}\n\nОткрывай ссылки только от тех, кому доверяешь.",
+      "link_open": "Открыть",
+      "link_copy": "Копировать",
+      "link_cancel": "Отмена"
+    },
+    "spectating": "Наблюдение: {0}  -  Esc, чтобы вернуться",
+    "players": {
+      "title": "Игроки",
+      "title_count": "Игроки ({0})",
+      "kick": "Выгнать",
+      "mute": "Отключить чат",
+      "unmute": "Включить чат",
+      "ban": "Забанить",
+      "ban_title": "Забанить игрока?",
+      "ban_text": "Забанить {0}? Этот игрок больше не сможет подключиться.",
+      "host_suffix": " (хост)",
+      "you_suffix": " (ты)",
+      "muted_suffix": " [без чата]",
+      "ping": "{0} мс"
+    },
+    "repair": {
+      "repairing": "Ремонт... {0}",
+      "cannot": "Не ремонтируется",
+      "not_needed": "Ремонт не нужен",
+      "durability": "Прочность {0}%  ({1}/{2})"
+    },
+    "structure_edit": {
+      "title": "Редактирование постройки {0}",
+      "hint": "/genstruct commit сохраняет её в GameSet  -  /genstruct editor возвращает в редактор"
+    },
+    "distance": {
+      "meters": "{0:0} м",
+      "kilometers": "{0:0.0} км"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ID": "picture_nebula_sea",
+  "Name": "Nebula Sea",
+  "Description": "A picture to hang in a picture frame",
+  "Type": "picture",
+  "Category": "pictures",
+  "Sprite": "picture_nebula_sea",
+  "Picture": "Pictures/nebula_sea.png",
+  "Width": 1,
+  "Height": 1,
+  "MaxStack": 1,
+  "ModelDepth": 1.0
+}

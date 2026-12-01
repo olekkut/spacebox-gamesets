@@ -1,0 +1,13 @@
+{
+  "ID": "picture_derelict_dusk",
+  "Name": "Derelict at Dusk",
+  "Description": "A picture to hang in a picture frame",
+  "Type": "picture",
+  "Category": "pictures",
+  "Sprite": "picture_derelict_dusk",
+  "Picture": "Pictures/derelict_dusk.png",
+  "Width": 2,
+  "Height": 1,
+  "MaxStack": 1,
+  "ModelDepth": 1.0
+}

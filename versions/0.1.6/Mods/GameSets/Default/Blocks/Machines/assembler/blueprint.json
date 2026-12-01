@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "assembler",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "crafting_table",
+      "Quantity": 1
+    },
+    {
+      "Item": "basic_machine",
+      "Quantity": 1
+    },
+    {
+      "Item": "aluminium_ingot",
+      "Quantity": 4
+    },
+    {
+      "Item": "cobalt_ingot",
+      "Quantity": 2
+    }
+  ]
+}

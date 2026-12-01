@@ -1,0 +1,11 @@
+{
+  "ID": "security_guard_spawner",
+  "Name": "Packed Security Guard",
+  "Description": "Use it to deploy a security guard drone",
+  "Type": "mob_spawner",
+  "Sprite": "securityGuardSpawner",
+  "Mob": "security_guard",
+  "UseCooldown": 0.5,
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

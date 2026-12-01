@@ -1,0 +1,38 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_pod_airlock",
+      "Weight": 3,
+      "MinSides": 2
+    },
+    {
+      "Structure": "station_pod_observation",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_pod_storage",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_pod_cell",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_pod_dock",
+      "Weight": 1,
+      "MaxPerLayout": 1,
+      "MinSides": 1
+    },
+    {
+      "Structure": "station_pod_dock_huge",
+      "Weight": 1,
+      "MaxPerLayout": 1,
+      "MinSides": 1
+    },
+    {
+      "Structure": "station_seal",
+      "Weight": 4
+    }
+  ],
+  "Fallback": "station_seal"
+}

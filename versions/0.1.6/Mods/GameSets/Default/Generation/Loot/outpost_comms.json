@@ -1,0 +1,8 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "microchip", "Weight": 8, "MinCount": 1, "MaxCount": 3}, {"ID": "iron_lens", "Weight": 4, "MinCount": 1, "MaxCount": 2}, {"ID": "energy_cell", "Weight": 8, "MinCount": 1, "MaxCount": 3}, {"ID": "glass", "Weight": 5, "MinCount": 2, "MaxCount": 5}]},
+  {"Probability": 30, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "basic_scanner", "Weight": 3}, {"ID": "iron_scanner", "Weight": 2}, {"ID": "picture_parasite_hunt", "Weight": 1}, {"ID": "picture_lone_beacon", "Weight": 1}, {"ID": "picture_deep_signal", "Weight": 2}, {"ID": "picture_asteroid_belt", "Weight": 2}, {"ID": "picture_comet_frost", "Weight": 2}]},
+  {"ID": "used_can", "Probability": 30, "MinCount": 1, "MaxCount": 3},
+  {"ID": "station_locator", "Probability": 18, "MinCount": 1, "MaxCount": 1},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "sensor_module", "Weight": 4, "MinCount": 1, "MaxCount": 1}, {"ID": "old_data_drive", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "emergency_beacon_core", "Weight": 2, "MinCount": 1, "MaxCount": 1}, {"ID": "damaged_circuit_board", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "burnt_wiring_bundle", "Weight": 8, "MinCount": 1, "MaxCount": 2}]},
+  {"ID": "death_beacon", "Probability": 25, "MinCount": 1, "MaxCount": 2}
+]

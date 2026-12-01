@@ -1,0 +1,38 @@
+{
+  "Id": "station_landing_pad",
+  "Size": [
+    9,
+    4,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "light_orange",
+      "Chance": 80,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_green",
+      "Chance": 85,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Blocks": "0x9 1x8 0 1x8 0 1x8 0 1x8 0 1x2 2x6 0 1x8 0 1x8 0 1x8 0 1x8 0x10 3 4 3x2 4 3x2 4 3x45 5 3x37 4 3x2 4 3x2 4 3x199"
+}

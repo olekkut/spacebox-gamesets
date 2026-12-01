@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "iron_flashlight",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_ingot",
+      "Quantity": 3
+    },
+    {
+      "Item": "iron_lens",
+      "Quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "Categories": [
+    {
+      "Id": "building",
+      "Name": "Building",
+      "Icon": "iron_block_medium",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "rock_blocks",
+      "Name": "Rock Blocks",
+      "Icon": "light_rock_bricks",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "lights",
+      "Name": "Lights",
+      "Icon": "light_white",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "production",
+      "Name": "Production",
+      "Icon": "crusher",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "electricity",
+      "Name": "Electricity",
+      "Icon": "cobalt_power_block",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "logistics",
+      "Name": "Automation",
+      "Icon": "assembler",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "storage",
+      "Name": "Storage",
+      "Icon": "basic_aluminium_crate",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "other",
+      "Name": "Devices",
+      "Icon": "oxygen_generator",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "decor",
+      "Name": "Decor",
+      "Icon": "chair",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "pictures",
+      "Name": "Pictures",
+      "Icon": "picture_retro_cactus",
+      "Row": 1,
+      "Group": "Blocks"
+    },
+    {
+      "Id": "ships",
+      "Name": "Controls",
+      "Icon": "ship_console",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "cameras",
+      "Name": "Cameras",
+      "Icon": "ship_camera",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "spotlights",
+      "Name": "Spotlights",
+      "Icon": "spotlight_small",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "thrusters",
+      "Name": "Thrusters",
+      "Icon": "thruster_standard",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "fuel",
+      "Name": "Fuel",
+      "Icon": "fuel_tank_small",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "cannons",
+      "Name": "Cannons",
+      "Icon": "cannon_light_assault",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "windows",
+      "Name": "Windows",
+      "Icon": "reinforced_window",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "doors",
+      "Name": "Doors",
+      "Icon": "iron_door",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "docking",
+      "Name": "Docking",
+      "Icon": "docking_airlock",
+      "Row": 1,
+      "Group": "Ships"
+    },
+    {
+      "Id": "drills",
+      "Name": "Drills",
+      "Icon": "aluminium_drill",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "tools",
+      "Name": "Tools",
+      "Icon": "repair_tool",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "weapons",
+      "Name": "Weapons",
+      "Icon": "pistol",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "explosives",
+      "Name": "Explosives",
+      "Icon": "thulium_bomb",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "armor",
+      "Name": "Armor",
+      "Icon": "aluminium_helmet",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "equipment",
+      "Name": "Equipment",
+      "Icon": "basic_generator",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "items",
+      "Name": "Components",
+      "Icon": "microchip",
+      "Row": 2,
+      "Group": "Items"
+    },
+    {
+      "Id": "consumables",
+      "Name": "Consumables",
+      "Icon": "med_kit",
+      "Row": 2,
+      "Group": "Items"
+    }
+  ]
+}

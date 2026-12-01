@@ -1,0 +1,38 @@
+{
+  "Id": "station_core_fan_mount",
+  "Size": [
+    17,
+    9,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "iron_block_heavy"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "titanium_block_heavy"
+    }
+  ],
+  "Slots": [
+    {
+      "Position": [
+        8,
+        -1,
+        8
+      ],
+      "Pool": "station_fans"
+    }
+  ],
+  "Blocks": ".x90 0x7 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0x7 .x180 0 2x5 0 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 0 2x5 0 .x180 0 2x5 0 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 0 2x5 0 .x180 0 2x5 0 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 0 2x5 0 .x180 0x7 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0 1x5 0 .x10 0x7 .x180 0 2x5 0 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 0 2x5 0 .x180 0 2x5 0 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 0 2x5 0 .x180 0 2x5 0 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 2 1x5 2 .x10 0 2x5 0 .x180 0x7 .x10 0 3x5 0 .x10 0 3x5 0 .x10 0 3x5 0 .x10 0 3x5 0 .x10 0 3x5 0 .x10 0x7 .x90"
+}

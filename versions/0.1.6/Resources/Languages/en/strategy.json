@@ -1,0 +1,64 @@
+{
+  "strategy": {
+    "hud": {
+      "mothership": "Mothership: {0}%",
+      "enemy_mothership": "Enemy mothership: {0}%",
+      "army": "Army: {0}",
+      "miners": "Miners: {0}",
+      "population": "Units: {0}/{1}",
+      "speed": "Speed x{0}",
+      "enemies": "Enemies: {0}",
+      "selected": "Selected: {0}",
+      "help": "Destroy the core of the enemy mothership, keep yours alive · miners mine on their own, RMB on an asteroid sends them · LMB select · drag box · Shift add · Ctrl+A army · RMB move / attack · T then LMB attack-move · H hold position · Ctrl+0-9 set group, 0-9 select, twice center · J jump to alert · minimap: LMB view, RMB move · mothership alone: RMB rally point, Ctrl+RMB move · Z X C V B N buy · Tab speed · WASD, edge or MMB pan · wheel or R/F zoom · Q/E rotate · Space center · Esc menu",
+      "attack_move_hint": "Attack-move: click a point (RMB cancels)",
+      "groups": "Groups {0}",
+      "groups_hint": "Ctrl+0-9 sets a group"
+    },
+    "resources": {
+      "iron": "Iron",
+      "aluminium": "Aluminium",
+      "titanium": "Titanium",
+      "ice": "Ice",
+      "iron_short": "Fe",
+      "aluminium_short": "Al",
+      "titanium_short": "Ti",
+      "ice_short": "Ice"
+    },
+    "units": {
+      "miner": "Miner",
+      "assault_trooper": "Rifleman",
+      "impulse_trooper": "Impulse trooper",
+      "interceptor": "Interceptor",
+      "corvette": "Corvette",
+      "frigate": "Frigate",
+      "mothership": "Mothership",
+      "storage": "Storage"
+    },
+    "buy": {
+      "title": "Mothership production",
+      "idle": "Queue empty",
+      "waiting": "Unit limit reached",
+      "building": "Building {0}: {1}s · queue {2}/{3}",
+      "tooltip": "{0}, built in {1}s",
+      "hint": "Miners place storages near far asteroids"
+    },
+    "menu": {
+      "title": "Paused",
+      "resume": "Resume",
+      "restart": "Restart",
+      "main_menu": "Main menu"
+    },
+    "result": {
+      "victory": "Victory",
+      "defeat": "Defeat",
+      "victory_summary": "Enemy mothership destroyed · time {0} · units destroyed {1} · lost {2}",
+      "defeat_summary": "Your mothership was destroyed · time {0} · units destroyed {1} · lost {2}"
+    },
+    "alert": {
+      "mothership": "Mothership under attack! (J)",
+      "storage": "Storage under attack! (J)",
+      "miners": "Miners under attack! (J)",
+      "army": "Units under attack! (J)"
+    }
+  }
+}

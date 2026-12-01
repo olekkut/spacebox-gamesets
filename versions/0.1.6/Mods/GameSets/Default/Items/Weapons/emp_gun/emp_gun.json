@@ -1,0 +1,31 @@
+{
+  "ID": "emp_gun",
+  "Name": "EMP Gun",
+  "Description": "Fires an electromagnetic pulse. Barely hurts, but shuts down robots, machines and ships for a few seconds and drains players' power",
+  "Type": "weapon",
+  "Category": "weapons",
+  "Sprite": "empGun",
+  "MaxStack": 1,
+  "Durability": 150,
+  "RepairMaterials": [
+    { "Item": "cobalt_lens", "Quantity": 2 },
+    { "Item": "microchip", "Quantity": 2 },
+    { "Item": "energy_cell", "Quantity": 4 },
+    { "Item": "obscurium_ingot", "Quantity": 1 }
+  ],
+  "ModelDepth": 4,
+  "ReloadTime": 1.6,
+  "Spread": 0,
+  "AnimationPushback": 25,
+  "Recoil": 20,
+  "AnimationSpeed": 0.35,
+  "PowerUsage": 12,
+  "Projectile": "p_emp",
+  "ShotSound": "empShot",
+  "Ammo": "",
+  "GlowColor": {
+    "r": 90,
+    "g": 200,
+    "b": 255
+  }
+}

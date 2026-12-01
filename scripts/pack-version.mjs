@@ -109,7 +109,7 @@ function walkFiles(dir, prefix = '') {
   const out = [];
   if (!fs.existsSync(dir)) return out;
   for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (ent.name === '.DS_Store' || ent.name === 'Thumbs.db' || ent.name === 'desktop.ini') continue;
+    if (ent.name === '.DS_Store' || ent.name === 'Thumbs.db' || ent.name === 'desktop.ini' || ent.name === '.spacebox-install') continue;
     const full = path.join(dir, ent.name);
     const rel = prefix ? `${prefix}/${ent.name}` : ent.name;
     if (ent.isDirectory()) {

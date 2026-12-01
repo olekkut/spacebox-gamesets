@@ -1,0 +1,77 @@
+{
+  "Id": "station_pod_dock_huge",
+  "Size": [
+    15,
+    9,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "station_dock",
+      "Chance": 55,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "station_dock",
+      "Chance": 45,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cobalt_power_block",
+      "Direction": "Left"
+    },
+    {
+      "Block": "cable_block"
+    },
+    {
+      "Block": "huge_docking_airlock",
+      "Direction": "Left"
+    },
+    {
+      "Block": "slim_titanium_door",
+      "Direction": "Right"
+    },
+    {
+      "Block": "reinforced_window"
+    },
+    {
+      "Block": "ceiling_lamp"
+    },
+    {
+      "Block": "light_white",
+      "Direction": "Down",
+      "Chance": 80,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "vent_grate"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 80,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Underlay": "concrete",
+  "Blocks": "0x9 .x6 0x9 .x6 0x9 .x6 0x9 1 0x4 1 0x9 1 0x4 1 0x9 1 0x4 1 0x9 1 0x4 1 0x9 1 0x4 1 0x9 .x6 0x9 .x6 0x9 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 4 3 5 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 6 7x6 3x4 0 3x9 8 3x4 9 3x14 0 3x10 2 3x3 0 3x3 6 1 0x4 1x2 3x3 0 3x3 1 .x6 2 3x3 0 4 3 5 2 .x6 0 2 1 2x3 1 2 0 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x4 1 7 0 10 7x2 3x4 0 3x29 0 3x10 2 3x3 0 3x4 1 10x4 1x2 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 0 2 1 2x3 1 2 0 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 0 1 7 0x2 7x2 1 3x3 0 3x10 2 3x2 0 3 0 3x9 2 3x3 0 3x10 2 3x3 0 3x3 0 1 10x4 1x2 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 0 2 1 2x3 1 2 0 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 0 1 0x4 1x2 3x3 0 3x3 0 1 11 0x2 11x2 2 3x2 0 3 0 3x2 0 1 0x2 10 0 1 2 3x3 0 3x3 0 1 11 0x2 11x2 2 3x3 0 3x3 0 1 0x4 1x2 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 0 2 1 2x3 1 2 0 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 0 .x6 1 3x3 0 3x3 0 .x6 2 3x3 0 3x3 0 .x6 2 3x3 0 3x3 0 .x6 2 3x3 0 3x3 0 .x6 1 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 0 2 1 2x3 1 2 0 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 1 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 1 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 0 2 1 2x3 1 2 0 .x6 0 2x3 1 2x3 0 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 1 3x3 0 3x3 1 .x6 2 3 12 3 13 3 14 3 2 .x6 2 3x3 0 3x3 2 .x6 2 3x3 0 3x3 2 .x6 1 3x3 0 3x3 1 .x6 2 3x3 0 3x3 2 .x6 0 2 1 2x3 1 2 0 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6 0x9 .x6"
+}

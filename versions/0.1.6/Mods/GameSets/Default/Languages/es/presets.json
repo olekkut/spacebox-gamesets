@@ -1,0 +1,8 @@
+{
+  "preset.classic.name": "Clásico",
+  "preset.classic.description": "Supervivencia con los objetos iniciales básicos: un taladro, un horno, una mesa de trabajo, una linterna y una carga de oxígeno comprimido. Así está pensado el juego.",
+  "preset.rich_explorer.name": "Explorador equipado",
+  "preset.rich_explorer.description": "Supervivencia con un buen equipo inicial: un taladro de hierro, una pistola, armadura de hierro, un radar, una linterna mejor, comida, medicinas y una reserva de lingotes.",
+  "preset.ship_start.name": "Inicio en nave",
+  "preset.ship_start.description": "Supervivencia que empieza a bordo de una nave de tu biblioteca de estructuras. La nave aparece junto a un asteroide y tú empiezas dentro con los objetos iniciales básicos."
+}

@@ -1,0 +1,35 @@
+{
+  "ID": "small_iron_door",
+  "Name": "Small Iron Door",
+  "Description": "Sturdy small door, click to open or close",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 40,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Right",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Speed": 1.6,
+    "OpenTime": 3,
+    "AutoClose": false,
+    "OpenSound": "ironDoorOpen2",
+    "CloseSound": "ironDoorClose2"
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "ironMedium",
+      "Forward": "smallDoorIron",
+      "Back": "smallDoorIron"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

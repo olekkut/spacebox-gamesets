@@ -1,0 +1,23 @@
+{
+  "ID": "checkered_floor",
+  "Name": "Checkered Floor",
+  "Description": "Glossy black and white floor tiles, like in an old canteen",
+  "Category": "building",
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "checkeredFloor"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

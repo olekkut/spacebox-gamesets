@@ -1,0 +1,12 @@
+{
+  "ID": "station_locator",
+  "Name": "Station Locator",
+  "Description": "Handheld beacon scanner. Use it to find the nearest derelict station and mark it with a waypoint",
+  "Type": "locator",
+  "Category": "tools",
+  "Sprite": "station_locator",
+  "MaxStack": 4,
+  "ModelDepth": 2.0,
+  "Range": 12000,
+  "Sound": "locatorPing"
+}

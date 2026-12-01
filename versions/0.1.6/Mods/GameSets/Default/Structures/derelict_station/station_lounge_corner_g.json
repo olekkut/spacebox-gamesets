@@ -1,0 +1,231 @@
+{
+  "Id": "station_lounge_corner_g",
+  "Size": [
+    17,
+    9,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "titanium_block_light"
+    },
+    {
+      "Block": "medium_rock_tiles"
+    },
+    {
+      "Block": "concrete"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "ladder",
+      "Direction": "Right",
+      "Rotation": "Left"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "ladder",
+      "Direction": "Left",
+      "Rotation": "Right"
+    },
+    {
+      "Block": "powerful_cobalt_power_block",
+      "Direction": "Forward"
+    },
+    {
+      "Block": "concrete_stairs",
+      "Direction": "Up",
+      "Rotation": "Half"
+    },
+    {
+      "Block": "gravity_generator"
+    },
+    {
+      "Block": "concrete",
+      "Chance": 35,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Chance": 30,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "medium_rock_polished"
+    },
+    {
+      "Block": "flower_jar",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "aluminium_block_light",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "vending_machine",
+      "Direction": "Left",
+      "Loot": "vending_machine",
+      "Chance": 65,
+      "Otherwise": "vending_machine"
+    },
+    {
+      "Block": "cactus_jar",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air",
+      "MobPost": true
+    },
+    {
+      "Block": "blast_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "slim_aluminium_door",
+      "Direction": "Right"
+    },
+    {
+      "Block": "aluminium_table"
+    },
+    {
+      "Block": "pipe_panel"
+    },
+    {
+      "Block": "iron_table"
+    },
+    {
+      "Block": "reinforced_window"
+    },
+    {
+      "Block": "power_charger",
+      "Direction": "Back",
+      "Rotation": "Half",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "dead_plant",
+      "Chance": 55,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "picture_frame_iron_1x1",
+      "Direction": "Forward",
+      "Picture": "picture_retro_rocket"
+    },
+    {
+      "Block": "medium_rock_chiseled"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "vent_grate"
+    },
+    {
+      "Block": "light_pink",
+      "Direction": "Down",
+      "Chance": 75,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_pink",
+      "Direction": "Down",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_white",
+      "Direction": "Down",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Slots": [
+    {
+      "Position": [
+        8,
+        1,
+        -1
+      ],
+      "Pool": "station_outer",
+      "Turn": 1
+    },
+    {
+      "Position": [
+        8,
+        1,
+        17
+      ],
+      "Pool": "station_outer",
+      "Turn": 3
+    },
+    {
+      "Position": [
+        17,
+        1,
+        8
+      ],
+      "Pool": "station_outer"
+    },
+    {
+      "Position": [
+        0,
+        10,
+        8
+      ],
+      "Pool": "station_roof"
+    },
+    {
+      "Position": [
+        0,
+        -8,
+        8
+      ],
+      "Pool": "station_keel"
+    }
+  ],
+  "Underlay": "concrete",
+  "Blocks": "0x18 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 1x15 0x2 2x5 1x5 3x5 0x2 2x5 1x5 3x5 0x2 2x5 1x5 3x5 0x2 2x5 1x5 3x5 0x19 4x3 5 4x3 5 4x3 5 4x3 0 4 6x15 4x2 6 5 6x11 5 6 4x2 6x15 4 5 7 6x3 3 6 8 6x7 9 5 4 6x4 3 6x2 10 6x7 4 0 6x3 5 11 6x2 10 12 6x2 5 6x3 4 6x16 4 6x10 13 6x5 5 0 6x9 14 6x5 4x2 6x3 5 6x7 5 6x3 4x2 15x6 16 6x2 15x6 4 5 17 6x3 18 15 19 6x2 15 6x4 20 5 4 6x5 21 6x3 22 6 17x3 6 4x2 6x2 23x2 6x5 24 6 17x3 6 4x2 17 6x3 17 15 6x3 15 25 6x4 4 0 4x3 5 4x3 5 4x3 5 4x3 0x2 4x3 5 26 4x2 5 4x2 26 5 4x3 0 4 6x15 4x2 6 5 6x11 5 6 4x2 6x15 4 5 7 6x3 3 6x9 9 5 4 6x4 11 6x10 26 0 6x3 5 6x7 5 6x3 4 6x16 4 6x16 5 0 6x15 4x2 6x3 5 6x7 5 27 6x2 4x2 15x6 6x3 15x6 4 5 6x5 15 6x2 28 15 6x5 5 4 6x15 4x2 6x2 29x2 6x5 24 6x5 4x2 6x5 15 30 6x2 15 6x5 4 0 4x3 5 26 4x2 5 4x3 5 4x3 0x2 4x3 5 26 4x2 5 4x2 26 5 4x3 0 4 6x15 4x2 6 5 6x11 5 6 4x2 6x15 4 5 7 6x3 11 6x9 9 5 4 6x15 26 0 6x3 5 6x7 5 6x3 4 6x16 4 6x16 5 0 6x15 4x2 6x3 5 6x6 31 5 6x3 4x2 15x6 6x3 15x6 4 5 6 32 6x3 15 6x3 15 6x5 5 4 6x4 0 6 0 6 0 6 0 6x4 4x2 6x4 0 6 0 6x2 24 6x5 4x2 6x5 15 6x3 15 6x5 4 0 4x3 5 26 4x2 5 4x3 5 4x3 0x2 4x3 5 26 4x2 5 4x2 26 5 4x3 0 4 0x15 4x2 0 5 0x11 5 0 4x2 0x4 11 0x10 4 5 7 6x13 9 5 4 6x15 26 0 6x3 5 6x7 5 6x3 4 0 6x15 4 0 6x15 5 0 6x15 4x2 6x3 5 6x7 5 6x3 4x2 33x6 6x3 33x6 4 5 6x5 33 6x3 33 6x5 5 4 6x4 0 6 0 6 0 6 0 6x4 4x2 6x4 0 6 0 6x2 24 6x5 4x2 6x5 33 6x3 33 6x5 4 0 4x3 5 26 4x2 5 4x3 5 4x3 0x2 4x3 5 26 4x2 5 4x2 26 5 4x3 0 4 6x9 34 6x5 4x2 34 5 35 6x9 34 5 34 4x2 6x15 4 5 6x15 5 4 6x15 26 4 6x3 5 6x7 5 6x3 4x2 6x15 4 5 6x15 5 4 6x15 4x2 6x3 5 6 36 6x5 5 6x3 4x2 15x4 37 15 6x3 15x6 4 5 6x5 15 6x3 15 6x5 5 4 6x5 15 6x3 15 6x5 4x2 6x5 15 6x3 24 6x5 4x2 6x5 15 6x3 15 6x5 4 0 4x3 5 26 4x2 5 4x3 5 4x3 0x2 4x3 5 4x3 5 4x3 5 4x3 0 4 6x15 4x2 6 5 6x11 5 6 4x2 6x15 4 5 6x15 5 4 6x15 4x2 6x3 5 6x7 5 6x3 4x2 6x15 4 5 6x15 5 4 6x15 4x2 6x3 5 6x7 5 6x3 4x2 15x6 6x3 15x6 4 5 6x5 15 6x3 15 6x5 5 4 6x5 15 6x3 15 6x5 4x2 6x5 15 6x3 24 6x5 4x2 6x5 15 6x3 15 6x5 4 0 4x3 5 4x3 5 4x3 5 4x3 0x2 4x3 5 4x3 5 4x3 5 4x3 0 4 38 6x2 38 6x3 38 6x3 38 6x2 38 4x2 6 5 6x2 38 6x3 38 6x3 38 5 6 4x2 6 38 6x3 38 6x3 38 6x5 4 5 6x3 39 6x3 40 6x3 39 6x3 5 4 6 39 6x3 39 6x3 40 6x3 39 6 4x2 6x3 5 6x7 5 6x3 4x2 6 40 6x3 39 6x3 39 6x3 40 6 4 5 6x3 40 6x7 39 6x3 5 4 6 39 6x3 40 6x3 39 6x3 39 6 4x2 6x3 5 6x3 40 6x3 5 6x3 4x2 15x6 6x3 15 37 15x4 4 5 6x5 15 6 39 6 15 6x5 5 4 6 38 6x3 15 6x3 15 6x5 4x2 6x2 38 6x2 15 6 39 6 24 6x5 4x2 6x5 15 6x3 15 6x5 4 0 4x3 5 4x3 5 4x3 5 4x3 0x19 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x2 3x15 0x18"
+}

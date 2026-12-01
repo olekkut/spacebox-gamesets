@@ -1,0 +1,74 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_office_wing_a",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_office_wing_b",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_office_wing_c",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_office_wing_g",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_comms_wing_a",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_comms_wing_b",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lab_wing_a",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lab_wing_b",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lab_wing_c",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_crew_wing_a",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_crew_wing_b",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_crew_wing_c",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_crew_wing_g",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_security_wing_a",
+      "Weight": 1
+    },
+    {
+      "Structure": "station_security_wing_b",
+      "Weight": 1
+    },
+    {
+      "Structure": "station_mensa_wing_a",
+      "Weight": 4,
+      "MaxPerLayout": 1
+    },
+    {
+      "Structure": "station_seal",
+      "Weight": 8
+    }
+  ],
+  "Fallback": "station_seal"
+}

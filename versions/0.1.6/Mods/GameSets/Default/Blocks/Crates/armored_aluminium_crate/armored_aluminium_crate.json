@@ -1,0 +1,26 @@
+{
+  "ID": "armored_aluminium_crate",
+  "Name": "Armored Aluminium Crate",
+  "Description": "Stores items behind reinforced walls, withstands small explosions",
+  "Type": "storage",
+  "Category": "storage",
+  "PowerToDrill": 3,
+  "Mass": 20,
+  "Durability": 120,
+  "StorageSize": {
+    "x": 8,
+    "y": 3
+  },
+  "Textures": {
+    "Active": {
+      "All": "armoredAluCrateSide",
+      "Forward": "armoredAluCrateFront",
+      "Up": "armoredAluCrateTop",
+      "Down": "armoredAluCrateTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

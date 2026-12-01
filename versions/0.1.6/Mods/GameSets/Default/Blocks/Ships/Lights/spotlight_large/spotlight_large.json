@@ -1,0 +1,43 @@
+{
+  "ID": "spotlight_large",
+  "Name": "Large Spotlight",
+  "Description": "A big searchlight that lights far ahead. Bind it to a console key to switch it on and off",
+  "Type": "spotlight",
+  "Spotlight": {
+    "Power": 24,
+    "Range": 80,
+    "BeamLength": 70,
+    "Angle": 24,
+    "Intensity": 2.0
+  },
+  "Category": "spotlights",
+  "PowerToDrill": 2,
+  "Mass": 5,
+  "Durability": 8,
+  "FrontDirection": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+  },
+  "Textures": {
+    "Active": {
+      "All": "spotlightLargeSide",
+      "Up": "spotlightLargeFront",
+      "Down": "spotlightLargeBack"
+    },
+    "Inactive": {
+      "All": "spotlightLargeSide",
+      "Up": "spotlightLargeFrontOff",
+      "Down": "spotlightLargeBack"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  },
+  "Size": {
+    "x": 2,
+    "y": 1,
+    "z": 2
+  }
+}

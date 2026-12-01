@@ -1,0 +1,13 @@
+{
+  "ID": "santa_hat",
+  "Type": "equipment",
+  "Slot": "Helmet",
+  "Name": "Santa Hat",
+  "Description": "A red holiday hat with a fluffy pompom. Brings the holiday mood, but protects from nothing",
+  "Category": "armor",
+  "Sprite": "santa_hat",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/hat_santa.obj",
+  "ArmorTexture": "Models/Armor/hat_santa.png"
+}

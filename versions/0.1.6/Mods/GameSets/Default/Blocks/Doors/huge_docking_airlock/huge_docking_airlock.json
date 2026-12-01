@@ -1,0 +1,41 @@
+{
+  "ID": "huge_docking_airlock",
+  "Name": "Huge Docking Airlock",
+  "Description": "Huge docking port for big ships and stations. Docks only with another huge docking airlock and shares air, items and power",
+  "Type": "airlock",
+  "Category": "docking",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 100,
+  "Door": {
+    "OpenSound": "ironDoorOpen2",
+    "CloseSound": "ironDoorClose2"
+  },
+  "Airlock": {
+    "Range": 2,
+    "PullSeconds": 2.5,
+    "PowerShare": 1000
+  },
+  "Size": {
+    "x": 3,
+    "y": 3,
+    "z": 1
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "dockingAirlockHugeSideVertical",
+      "Up": "dockingAirlockHugeSideHorizontal",
+      "Down": "dockingAirlockHugeSideHorizontal",
+      "Forward": "dockingAirlockHuge",
+      "Back": "dockingAirlockHuge"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

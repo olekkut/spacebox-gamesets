@@ -1,0 +1,66 @@
+{
+  "Id": "outpost_collapsed",
+  "Size": [
+    10,
+    6,
+    5
+  ],
+  "Anchor": [
+    0,
+    1,
+    2
+  ],
+  "Palette": [
+    {
+      "Block": "medium_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "medium_rock_bricks",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_medium",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "light_rock",
+      "Chance": 45,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "heavy_rock",
+      "Chance": 25,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "medium_rock",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "aluminium_block_heavy",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "iron_block_medium"
+    }
+  ],
+  "Blocks": "0x20 1x10 0x20 2 3 2x2 3 2x2 3 2x2 10 4x7 5 6 9 4x4 7 4 6 7x2 10 4x4 5 4x2 7 6 2 3 2x2 3 2x2 3 2x3 3 2x2 3 2x2 3 2x2 10 4x5 5 4 7 5 4x4 5 4 6 4x2 7 10 4x4 7 4 6x2 7 2 3 2x2 3 2x2 3 2x3 3 2x2 3 2x2 3 2x2 10 4x5 7 4 5x2 4 10 4x3 7 4 6 4 6 10 4x3 5 4x2 5x2 7 2 3 2x2 3 2x2 3 2x3 8 2x2 8 2x2 8 2x2 10 8 2x2 8 2x2 8 2x2 4 8 2x2 8 2x2 8 2x2 10 8 2x2 8 2x2 8 2x3 8 2x2 8 2x2 8 2x2 .x20 10 .x29"
+}

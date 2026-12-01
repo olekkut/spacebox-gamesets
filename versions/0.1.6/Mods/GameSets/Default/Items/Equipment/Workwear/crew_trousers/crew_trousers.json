@@ -1,0 +1,16 @@
+{
+  "ID": "crew_trousers",
+  "Type": "equipment",
+  "Slot": "Legs",
+  "Health": 1,
+  "ExplosionProtection": 1,
+  "ShotProtection": 1,
+  "Name": "Crew Trousers",
+  "Description": "Uniform trousers of the old station crews. Many pockets, little protection",
+  "Category": "armor",
+  "Sprite": "crew_trousers",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_legs.obj",
+  "ArmorTexture": "Models/Armor/armor_crew.png"
+}

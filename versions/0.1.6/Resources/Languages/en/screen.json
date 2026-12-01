@@ -1,0 +1,87 @@
+{
+  "screen": {
+    "controls": {
+      "title": "CONTROLS",
+      "close_hint": "[{0}] close",
+      "debug_category": "Debug",
+      "other_category": "Other",
+      "debug": {
+        "console": "Console",
+        "show_fps": "Show FPS",
+        "visual_debug": "Visual debug",
+        "fps_limiter_off": "FPS limiter off",
+        "hide_interface": "Hide interface",
+        "ui_debugger": "UI debugger",
+        "render_views": "Render debug views",
+        "fullscreen": "Fullscreen",
+        "screenshot": "Screenshot",
+        "close_game": "Close the game"
+      }
+    },
+    "death": {
+      "title": "YOU DIED",
+      "respawn": "Respawn",
+      "reconstruct": "Reconstruct from DNA",
+      "hardcore_title": "GAME OVER",
+      "hardcore_summary": "Hardcore: this world is gone for good.\nSurvived {0}, broke {1} blocks, crafted {2} items.",
+      "main_menu": "Main menu",
+      "cause": {
+        "recoil": "Killed by own weapon's recoil",
+        "mob_shot": "Shot down by a security drone",
+        "ram": "Crashed into someone at full speed",
+        "asteroid_crash": "Crashed into an asteroid at full speed",
+        "ship_crash": "Crashed into a ship or station at full speed",
+        "health_crafting": "Gave too much of your own health for crafting",
+        "power_explosion": "Blown up by an exploding power block",
+        "tank_explosion": "Blown up by an exploding tank",
+        "oxygen": "Ran out of oxygen",
+        "suffocation": "Suffocated in a wall",
+        "fall": "Fell from a great height",
+        "door_crush": "Crushed by a door",
+        "dock_crush": "Crushed between docking ships",
+        "black_hole": "Swallowed by a black hole",
+        "command": "Killed by a command",
+        "command_hit": "Hit by a command",
+        "eaten_by": "Eaten by {0}",
+        "killed_by": "Killed by {0}",
+        "headshot_by": "Headshot by {0}",
+        "shot_self": "Hit by your own shot",
+        "shot_self_head": "Shot yourself in the head",
+        "blown_up": "Blown up",
+        "wasted": "Wasted",
+        "hull_breach": "Hull breach detected",
+        "caught_bullet": "Caught a bullet"
+      }
+    },
+    "dna": {
+      "title": "DNA RECONSTRUCTOR",
+      "sequencing": "SEQUENCING DNA",
+      "skeleton": "RECONSTRUCTING SKELETAL STRUCTURE",
+      "muscle": "GROWING MUSCLE TISSUE",
+      "skin": "RESTORING NERVOUS SYSTEM AND SKIN",
+      "complete": "RECONSTRUCTION COMPLETE"
+    },
+    "loading": {
+      "title": "Loading world",
+      "preparing": "Preparing",
+      "asteroids": "Generating asteroids ({0})",
+      "chunks": "Generating chunks ({0})",
+      "meshes": "Building meshes ({0})",
+      "finishing": "Finishing"
+    },
+    "tutorial_prompt": {
+      "start": "Start",
+      "decline": "No, thanks"
+    },
+    "welcome": {
+      "title": "Welcome to Spacebox!",
+      "text": "The game is still in development and, unfortunately, has many bugs and incomplete features.\n\nIf you find any bugs, please be sure to let me know!\n\nPress {0} to see the controls.\n\nEnjoy the game!",
+      "play_tutorial": "Play the tutorial",
+      "start": "Start"
+    },
+    "upgrade": {
+      "failed": "Conversion failed: {0}",
+      "unknown_error": "unknown error"
+    }
+  }
+}

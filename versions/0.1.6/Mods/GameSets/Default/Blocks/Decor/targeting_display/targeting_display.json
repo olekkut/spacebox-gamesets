@@ -1,0 +1,21 @@
+{
+  "ID": "targeting_display",
+  "Name": "Targeting Display",
+  "Description": "Old station targeting screen, still glowing. Decorative only",
+  "Type": "block",
+  "Category": "decor",
+  "PowerToDrill": 2,
+  "Mass": 1,
+  "Durability": 6,
+  "Textures": {
+    "Active": {
+      "All": "targetingDisplayWalls",
+      "Up": "targetingDisplayTop",
+      "Down": "targetingDisplayBottom"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Id": "rich_explorer",
+  "Name": "Rich explorer",
+  "Description": "Survival with a well equipped start: an iron drill, a pistol, iron armor, a radar, a better flashlight, food, medicine and a stock of ingots.",
+  "Icon": "rich_explorer.png",
+  "Order": 10,
+  "GameMode": "survival",
+  "StartItemsMode": "replace",
+  "StartItems": [
+    { "ID": "iron_drill", "Count": 1, "PutIn": "hand", "SlotId": 0 },
+    { "ID": "pistol", "Count": 1, "PutIn": "hotbar" },
+    { "ID": "furnace", "Count": 1, "PutIn": "hotbar" },
+    { "ID": "crafting_table", "Count": 1, "PutIn": "hotbar" },
+    { "ID": "iron_flashlight", "Count": 1, "PutIn": "equipment" },
+    { "ID": "basic_scanner", "Count": 1, "PutIn": "equipment" },
+    { "ID": "iron_helmet", "Count": 1, "PutIn": "equipment" },
+    { "ID": "iron_chest", "Count": 1, "PutIn": "equipment" },
+    { "ID": "iron_legs", "Count": 1, "PutIn": "equipment" },
+    { "ID": "iron_boots", "Count": 1, "PutIn": "equipment" },
+    { "ID": "med_kit", "Count": 3, "PutIn": "inventory" },
+    { "ID": "ration_pack", "Count": 6, "PutIn": "inventory" },
+    { "ID": "compressed_oxygen", "Count": 4, "PutIn": "inventory" },
+    { "ID": "iron_ingot", "Count": 32, "PutIn": "inventory" },
+    { "ID": "aluminium_ingot", "Count": 32, "PutIn": "inventory" }
+  ],
+  "Start": "asteroid"
+}

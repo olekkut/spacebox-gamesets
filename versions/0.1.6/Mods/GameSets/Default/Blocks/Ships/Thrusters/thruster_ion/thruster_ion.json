@@ -1,0 +1,45 @@
+{
+  "ID": "thruster_ion",
+  "Name": "Standard Ion Thruster",
+  "Description": "Very strong thruster for big ships, burns half the fuel for its thrust",
+  "Type": "thruster",
+  "Thruster": {
+    "Force": 2400,
+    "Power": 75,
+    "NozzleLength": 2,
+    "MaxSpeed": 40,
+    "FuelEfficiency": 2,
+    "Sound": "thrusterIonLoop"
+  },
+  "Size": {
+    "x": 2,
+    "y": 2,
+    "z": 2
+  },
+  "Category": "thrusters",
+  "PowerToDrill": 2,
+  "Mass": 40,
+  "Durability": 28,
+  "FrontDirection": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+  },
+  "TextureFit": true,
+  "Textures": {
+    "Active": {
+      "All": "thrusterIonWalls",
+      "Up": "thrusterIonTop",
+      "Down": "thrusterIonBottom"
+    },
+    "Inactive": {
+      "All": "thrusterIonWallsOff",
+      "Up": "thrusterIonTopOff",
+      "Down": "thrusterIonBottomOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

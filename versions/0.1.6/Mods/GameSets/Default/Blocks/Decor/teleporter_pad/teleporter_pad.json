@@ -1,0 +1,21 @@
+{
+  "ID": "teleporter_pad",
+  "Name": "Broken Teleporter Pad",
+  "Description": "Emitter plate of an old teleporter. Its ring still flickers, but it takes nobody anywhere",
+  "Category": "decor",
+  "PowerToDrill": 3,
+  "Mass": 6,
+  "Durability": 30,
+  "Textures": {
+    "Active": {
+      "All": "teleporterPadSide",
+      "Up": "teleporterPadTop",
+      "Down": "teleporterPadTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy"
+  },
+  "Drop": "iron_panels",
+  "DropQuantity": 2
+}

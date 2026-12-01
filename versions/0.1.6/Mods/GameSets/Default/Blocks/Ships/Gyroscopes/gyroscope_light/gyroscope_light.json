@@ -1,0 +1,30 @@
+{
+  "ID": "gyroscope_light",
+  "Name": "Light Gyroscope",
+  "Description": "Steadies the ship and enables mouse steering while powered",
+  "Type": "gyroscope",
+  "Gyroscope": {
+    "Torque": 800,
+    "Power": 10
+  },
+  "Category": "ships",
+  "PowerToDrill": 2,
+  "Mass": 6,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "gyroLightWalls",
+      "Up": "gyroLightTop",
+      "Down": "gyroLightTop"
+    },
+    "Inactive": {
+      "All": "gyroLightWallsOff",
+      "Up": "gyroLightTopOff",
+      "Down": "gyroLightTopOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ID": "docking_airlock",
+  "Name": "Docking Airlock",
+  "Description": "Docks ships to other ships and stations. Shares air, items through pipes and power through cables",
+  "Type": "airlock",
+  "Category": "docking",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 60,
+  "Door": {
+    "OpenSound": "ironDoorOpen2",
+    "CloseSound": "ironDoorClose2"
+  },
+  "Airlock": {
+    "Range": 2,
+    "PullSeconds": 1.5,
+    "PowerShare": 300
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "dockingAirlockSideVertical",
+      "Up": "dockingAirlockSideHorizontal",
+      "Down": "dockingAirlockSideHorizontal",
+      "Forward": "dockingAirlock",
+      "Back": "dockingAirlock"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

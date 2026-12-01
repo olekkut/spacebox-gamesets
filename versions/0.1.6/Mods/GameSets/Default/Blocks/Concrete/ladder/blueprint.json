@@ -1,0 +1,12 @@
+{
+  "Product": {
+    "Item": "ladder",
+    "Quantity": 4
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 1
+    }
+  ]
+}

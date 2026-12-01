@@ -1,0 +1,17 @@
+{
+  "ID": "iron_boots",
+  "Type": "equipment",
+  "Slot": "Boots",
+  "Health": 3,
+  "ExplosionProtection": 3,
+  "ShotProtection": 4,
+  "Name": "Iron Boots",
+  "Description": "Sturdy iron armor",
+  "Category": "armor",
+  "Sprite": "iron_boots",
+  "MaxStack": 1,
+  "Durability": 112,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_boots.obj",
+  "ArmorTexture": "Models/Armor/armor_iron.png"
+}

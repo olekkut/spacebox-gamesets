@@ -1,0 +1,8 @@
+[
+  {
+    "ID": "swarm_needle_spine",
+    "Probability": 100,
+    "MinCount": 2,
+    "MaxCount": 3
+  }
+]

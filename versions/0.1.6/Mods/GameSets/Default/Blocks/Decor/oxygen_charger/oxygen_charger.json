@@ -1,0 +1,35 @@
+{
+  "ID": "oxygen_charger",
+  "Name": "Oxygen Charger",
+  "Description": "Wall station that refills your suit oxygen while you hold the use key on it. It goes dark when its supply runs out",
+  "Type": "charger",
+  "Category": "decor",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "chargerSide",
+      "Up": "oxygenChargerOn",
+      "Down": "chargerBack"
+    },
+    "Inactive": {
+      "All": "chargerSide",
+      "Up": "oxygenChargerOff",
+      "Down": "chargerBack"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  },
+  "Drop": "iron_panels",
+  "DropQuantity": 1,
+  "Charger": {
+    "Resource": "oxygen",
+    "Capacity": 75,
+    "Rate": 15,
+    "StartSound": "chargerHealthStart",
+    "ChargeSound": "chargerHealthLoop",
+    "EmptySound": "chargerDeny"
+  }
+}

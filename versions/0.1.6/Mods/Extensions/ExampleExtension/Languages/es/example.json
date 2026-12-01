@@ -1,0 +1,21 @@
+{
+  "block": {
+    "example_glow_block": {
+      "name": "Bloque luminoso",
+      "description": "Bloque de la extensión de ejemplo, brilla en turquesa"
+    },
+    "example_striped_panel": {
+      "name": "Panel a rayas",
+      "description": "Panel de advertencia de la extensión de ejemplo"
+    },
+    "light_white": {
+      "description": "Luz de pared con brillo blanco, modificada por la extensión de ejemplo"
+    }
+  },
+  "item": {
+    "example_glow_shard": {
+      "name": "Fragmento luminoso",
+      "description": "Cristal de la extensión de ejemplo, se fabrica con cobalto"
+    }
+  }
+}

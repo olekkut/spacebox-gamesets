@@ -1,0 +1,9 @@
+{
+  "ID": "bent_hull_plate",
+  "Name": "Bent Hull Plate",
+  "Description": "A buckled piece of hull plating",
+  "Sprite": "bent_hull_plate",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

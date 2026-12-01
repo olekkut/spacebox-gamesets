@@ -1,0 +1,12 @@
+{
+  "Product": {
+    "Item": "titanium_double_door",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "titanium_panels",
+      "Quantity": 8
+    }
+  ]
+}

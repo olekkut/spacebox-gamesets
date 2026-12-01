@@ -1,0 +1,265 @@
+{
+  "msg": {
+    "waypoint": {
+      "detached": "Wegpunkt „{0}“ hat sein Schiff verloren und bleibt an der letzten bekannten Position",
+      "no_pin_target": "Ziele auf ein Schiff oder eine Station oder fliege näher heran, um einen Wegpunkt daran zu heften"
+    },
+    "waypoint_beacon": {
+      "owned": "Diese Wegpunkt-Bake gehört {0}"
+    },
+    "hardcore": {
+      "no_commands": "Befehle sind in Hardcore-Welten deaktiviert",
+      "no_multiplayer": "Hardcore-Welten sind nur für Einzelspieler"
+    },
+    "airlock": {
+      "docked": "Angedockt. Alt + Benutzen: abdocken",
+      "undocked": "Nicht angedockt. Zum Andocken muss sie einer anderen Schleuse in bis zu 2 Blöcken Abstand gegenüberstehen",
+      "released": "Abgedockt. Die Schleuse dockt wieder an, wenn sich die Schiffe getrennt haben",
+      "armed": "Andocken wieder erlaubt",
+      "docking": "Andocken... Spalt freihalten",
+      "suppressed": "Abgedockt. Bewege die Schiffe auseinander oder drücke Alt + Benutzen, um wieder anzudocken",
+      "misaligned": "Andocken nicht möglich: nicht ausgerichtet. Stelle die Schleuse gerade und mittig vor die andere, höchstens 2 Blöcke entfernt",
+      "size_mismatch": "Andocken nicht möglich: die Schleusen sind verschieden groß",
+      "too_fast": "Andocken nicht möglich: Anflug zu schnell, bremse unter 5 m/s ab",
+      "blocked": "Andocken nicht möglich: die Schiffe würden sich überschneiden. Entferne die störenden Blöcke",
+      "busy": "Andocken nicht möglich: ein Schiff ist schon woanders angedockt oder keine Seite kann sich bewegen",
+      "claim_closed": "Andocken nicht möglich: der Besitzer dieses Claims hat das Andocken ausgeschaltet",
+      "link_lost": "Andockverbindung verloren: die Schiffe sind nicht mehr verbunden",
+      "docked_notice": "Angedockt: Luft, Strom und Rohre werden geteilt",
+      "doorway_occupied": "Abdocken nicht möglich: jemand steht in der Schleuse"
+    },
+    "locator": {
+      "waypoint": "Station",
+      "found": "Stationssignal in {0:0} m Entfernung gefunden, Wegpunkt „{1}“ hinzugefügt",
+      "none": "Kein Stationssignal in Reichweite"
+    },
+    "death_beacon": {
+      "waypoint": "Tod",
+      "marked": "Deine Todesbake hat die Stelle markiert: Wegpunkt „{0}“",
+      "full": "Du hast bereits {0} Wegpunkte, mehr geht nicht: Deine Todesbake konnte die Stelle nicht markieren und bleibt bei dir"
+    },
+    "block": {
+      "cannon_console": "Geschützkonsole",
+      "no_power": "Kein Strom",
+      "press_to_use": "Drücke {0} zum Benutzen",
+      "ship_console": "Schiffskonsole",
+      "use_button": "Taste"
+    },
+    "bulk_edit": {
+      "cannot_fill": "Mit diesem Block kann kein Bereich gefüllt werden",
+      "outside": "Die Auswahl liegt außerhalb des Objekts",
+      "too_large": "Die Auswahl ist zu groß (mehr als {0} Blöcke)",
+      "unknown_block": "Unbekannte Block-ID {0}"
+    },
+    "camera_point": {
+      "speed": "Geschwindigkeit: {0}"
+    },
+    "claim": {
+      "admin_protected": "Dieser Ort ist bereits von einem Admin geschützt",
+      "disabled": "Claims sind auf diesem Server deaktiviert",
+      "entered": "Du hast den Claim von {0} betreten",
+      "expiring": "Deine Claim-Bake hat noch {0} Schutz. Bezahle mit Barren, um den Claim zu behalten.",
+      "limit": {
+        "one": "Du hast bereits {0} Claim-Bake",
+        "other": "Du hast bereits {0} Claim-Baken"
+      },
+      "near_spawn": "Claims sind im Umkreis von {0} m um den Spawn nicht erlaubt",
+      "ship_has_beacon": "Dieses Schiff hat bereits eine Claim-Bake",
+      "too_close": "Zu nah am Claim von {0}",
+      "not_inside": "Du bist in keinem Claim",
+      "only_owner": "Nur der Besitzer dieses Claims oder ein Admin kann ihn ändern",
+      "doors_already_public": "Die Türen dieses Claims sind bereits öffentlich",
+      "doors_already_private": "Die Türen dieses Claims sind bereits privat",
+      "doors_now_public": "Die Türen des Claims von {0} sind jetzt öffentlich: Jeder Spieler kann sie öffnen und schließen",
+      "doors_now_private": "Die Türen des Claims von {0} sind jetzt privat: Nur berechtigte Spieler können sie öffnen und schließen",
+      "doors_public": "öffentlich",
+      "doors_private": "privat",
+      "info_active": "Claim von {0}: noch {1}, Mitglieder: {2}, Türen: {3}",
+      "info_inactive": "Claim von {0}: inaktiv, Mitglieder: {1}, Türen: {2}"
+    },
+    "copy_paste": {
+      "copied": {
+        "one": "{0} Block kopiert.",
+        "other": "{0} Blöcke kopiert."
+      },
+      "paste_hint": "LMT fügt ein, R dreht, RMT wählt einen neuen Bereich",
+      "pasted": {
+        "one": "{0} Block eingefügt",
+        "other": "{0} Blöcke eingefügt"
+      },
+      "select_hint": "Wähle einen Bereich mit LMT und RMT, Eingabe kopiert ihn"
+    },
+    "dispenser": {
+      "empty": "Der Automat ist leer",
+      "stock_hint": "{0} + Benutzen: Vorrat öffnen"
+    },
+    "fill": {
+      "fill_with": "Füllen mit: {0}",
+      "multiblock": "Mehrzellige Blöcke können nicht zum Füllen verwendet werden",
+      "pick_hint": "Alt + Klick auf einen Block wählt das Füllmaterial",
+      "select_corners": "Wähle zuerst zwei Ecken: LMT und RMT"
+    },
+    "gift": {
+      "cannot_give": "Dieser Gegenstand kann nicht weitergegeben werden",
+      "inventory_full": "Inventar ist voll",
+      "no_answer": "Der Spieler hat nicht geantwortet",
+      "not_owned": "Du hast diesen Gegenstand nicht",
+      "player_dead": "Der Spieler ist tot",
+      "target_left": "Der Spieler hat das Spiel verlassen",
+      "to_yourself": "Du kannst dir selbst keine Gegenstände geben",
+      "too_far": "Zu weit entfernt",
+      "unknown_player": "Unbekannter Spieler"
+    },
+    "magnet": {
+      "off": "Magnet: aus",
+      "on": "Magnet: an"
+    },
+    "rotation": {
+      "fixed": "Feste Ausrichtung: {0} dreht, {1} kippt, {2} zurück zur automatischen",
+      "auto": "Automatische Ausrichtung: Blöcke folgen der Fläche und deinem Blick"
+    },
+    "mouse": {
+      "lmb": "LMT",
+      "rmb": "RMT",
+      "mmb": "MMT"
+    },
+    "npc": {
+      "press_to_open": "Drücke RMT zum Öffnen"
+    },
+    "paste": {
+      "area_too_large": "Der Bereich darf pro Seite höchstens {0} Blöcke groß sein",
+      "claim_beacon": "Claim-Baken können nicht eingefügt werden",
+      "invalid_block": "Ungültiger Block beim Einfügen",
+      "invalid_size": "Ungültige Einfügegröße",
+      "no_blocks": "Im ausgewählten Bereich sind keine Blöcke",
+      "too_many_blocks": "Zu viele Blöcke zum Kopieren (höchstens {0})"
+    },
+    "protection": {
+      "denied": "Dieser Ort ist geschützt: Nur Admins können hier bauen, abbauen oder etwas bewegen"
+    },
+    "respawn": {
+      "checking": "DNA-Rekonstruktoren werden geprüft...",
+      "no_dna": "Kein DNA-Rekonstruktor enthält deine DNA-Probe",
+      "no_power": "Der DNA-Rekonstruktor hat keinen Strom",
+      "no_reconstructor": "Kein DNA-Rekonstruktor gebaut",
+      "requesting": "Verbindung zum DNA-Rekonstruktor wird hergestellt..."
+    },
+    "saved_world": {
+      "converted": "Mit {0} gespeichert, zur Ansicht im Speicher konvertiert",
+      "damaged": "Die Weltdatei ist leer oder beschädigt",
+      "unreadable": "Die Weltdatei konnte nicht gelesen werden: {0}",
+      "unsupported": "Version {0} wird nicht unterstützt"
+    },
+    "ship": {
+      "seat_taken": "Diese Konsole wird bereits benutzt.",
+      "no_fuel": "Dieses Schiff hat keinen Treibstoff: Baue einen Treibstofftank und fülle flüssigen Wasserstoff hinein"
+    },
+    "ship_binding": {
+      "camera_bound": "Kamera: zugewiesen",
+      "camera_not_bound": "Kamera: nicht zugewiesen",
+      "cannot_bind": "Kann dieser Konsole nicht zugewiesen werden",
+      "group": "Gruppe {0} ({1})",
+      "not_bound": "Nicht zugewiesen"
+    },
+    "ship_export": {
+      "done": "Exportiert nach {0}",
+      "duplicate": "Bereits als {0} exportiert",
+      "exporting": "{0} wird exportiert...",
+      "failed": "Export fehlgeschlagen: {0}",
+      "no_blocks": "Es enthält keine Blöcke zum Exportieren",
+      "nothing_near": "Kein Schiff, keine Basis und kein Asteroid im Umkreis von {0} Blöcken"
+    },
+    "ship_library": {
+      "delete_failed": "Löschen nicht möglich: {0}",
+      "deleted": "{0} gelöscht",
+      "mode_denied": "In deinem Spielmodus kannst du keine gespeicherten Strukturen platzieren"
+    },
+    "ship_place": {
+      "build_failed": "Die Struktur konnte nicht gebaut werden",
+      "damaged": "Die Strukturdaten sind beschädigt: {0}",
+      "data_missing": "Die Strukturdaten fehlen",
+      "in_claim": "Dieser Ort gehört einem anderen Spieler",
+      "in_protected": "Dieser Ort ist von einem Admin geschützt",
+      "instructions": "„{0}“ platzieren: Linksklick zum Platzieren, {1} / {2} zum Drehen, {3} / {4} zum Neigen, {5} / {6} zum Rollen ({7}: {8} Grad), {9} zum Ausrichten an dir, Mausrad für die Entfernung, Rechtsklick oder Escape zum Abbrechen",
+      "invalid_position": "Ungültige Position",
+      "mode_denied": "In deinem Spielmodus kannst du keine gespeicherten Strukturen platzieren (Admins schon)",
+      "no_blocks": "Die Struktur hat keine Blöcke",
+      "not_loaded": "Dieser Ort ist nicht geladen",
+      "outside_size": "Die Struktur hat Chunks außerhalb der erlaubten Größe",
+      "overlaps_blocks": "Die Struktur würde andere Blöcke überlappen",
+      "overlaps_player": "Die Struktur würde dich überlappen",
+      "placed": "Struktur platziert",
+      "placed_missing": "Struktur ohne die Blöcke platziert, die diese Welt nicht hat: {0}",
+      "placing": "Struktur wird platziert...",
+      "too_far": "Dieser Ort ist zu weit entfernt",
+      "too_large": "Die Struktur ist zu groß",
+      "wait": "Warte kurz, bevor du eine weitere Struktur platzierst"
+    },
+    "ship_viewer": {
+      "already_exported": "Dieses Schiff wurde bereits als {0} exportiert",
+      "exporting": "Wird exportiert...",
+      "gameset_failed": "GameSet „{0}“ konnte nicht geladen werden: {1}",
+      "gameset_missing": "GameSet „{0}“ ist nicht installiert, Anzeige mit dem GameSet Standard",
+      "loading_gameset": "GameSet „{0}“ wird geladen...",
+      "read_failed": "Die Datei konnte nicht gelesen werden: {0}"
+    },
+    "slot": {
+      "arms": "Arme",
+      "boots": "Stiefel",
+      "chest": "Brust",
+      "dna": "DNA",
+      "item": "Inhalt",
+      "filter": "Filter",
+      "filter_hint": "Klicke mit einem Gegenstand hierher, um ihn als Filter hinzuzufügen. Der Modus bestimmt, was das Rohr mit passenden Gegenständen macht.\nDer Gegenstand bleibt bei dir, der Slot merkt ihn sich nur.",
+      "sorter_filter_hint": "Klicke mit Gegenständen hierher, um festzulegen, was diese Seite sortiert.\nDie Gegenstände bleiben bei dir, die Slots merken sie sich nur.",
+      "recipe": "Rezept",
+      "recipe_hint": "Klicke mit dem Gegenstand hierher, der hergestellt werden soll, um das Rezept zu wählen.\nDer Montageautomat stellt ihn aus den Eingabe-Slots her.\nDer Gegenstand bleibt bei dir, der Slot merkt ihn sich nur.",
+      "ghost_clear_hint": "Leeren: Linksklick mit leerer Hand oder Rechtsklick.",
+      "flashlight": "Taschenlampe",
+      "fuel": "Treibstoff",
+      "helmet": "Helm",
+      "input": "Eingabe",
+      "legs": "Beine",
+      "output": "Ausgabe",
+      "payment": "Bezahlung",
+      "power_generator": "Stromgenerator",
+      "scanner": "Radar",
+      "shoulders": "Schultern",
+      "water": "Wasser"
+    },
+    "weapon": {
+      "no_ammo": "Keine Munition!",
+      "no_power": "Keine Energie zum Aufladen"
+    },
+    "world_edit": {
+      "area_denied": "In deinem Spielmodus kannst du keine Bereiche löschen oder füllen",
+      "entity_in_way": "Ein anderes Schiff oder ein Asteroid ist im Weg",
+      "paste_denied": "In deinem Spielmodus kannst du keine Blöcke einfügen"
+    },
+    "world_upgrade": {
+      "early_build": "Diese Welt wurde mit einem frühen Build von 0.1.2 (vor Dezember 2025) gespeichert und kann daher nicht konvertiert werden",
+      "legacy_format": "Diese Welt nutzt das Speicherformat von vor 0.1.2 (ein alter Konverter hat nur ihre Versionsnummer geändert) und kann daher nicht konvertiert werden",
+      "newer_version": "Die Welt stammt aus einer neueren Spielversion ({0}) als dieses Spiel ({1})",
+      "too_old": "Mit {0} erstellt, die älteste konvertierbare Version ist {1}"
+    },
+    "door": {
+      "needs_key": "Verschlossen. Schlüsselkarte nötig",
+      "blocked": "Die Tür hat keine freie Seite zum Öffnen",
+      "needs_power": "Verriegelt. Kein Strom",
+      "keycard_used": "Schlüsselkarte verbraucht. Die Tür ist jetzt entriegelt"
+    },
+    "item": {
+      "broke": "{0} ist kaputtgegangen und weg!",
+      "worn_out": "{0} ist fast verschlissen. Repariere es bald, sonst geht es für immer kaputt"
+    },
+    "seat": {
+      "stand_up": "Drücke {0}, um aufzustehen",
+      "taken": "Hier sitzt schon jemand",
+      "jump_key": "Leertaste"
+    },
+    "player": {
+      "flight_on": "Fliegen: zum Landen zweimal springen",
+      "flight_off": "Gehen: zum Fliegen zweimal springen"
+    }
+  }
+}

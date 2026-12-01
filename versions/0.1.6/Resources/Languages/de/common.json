@@ -1,0 +1,20 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Abbrechen",
+    "back": "Zurück",
+    "save": "Speichern",
+    "close": "Schließen",
+    "delete": "Löschen",
+    "reset": "Zurücksetzen",
+    "duration": {
+      "days": "{0} T.",
+      "days_hours": "{0} T. {1} Std.",
+      "hours": "{0} Std.",
+      "hours_minutes": "{0} Std. {1} Min.",
+      "minutes": "{0} Min.",
+      "hours_minutes_padded": "{0} Std. {1:00} Min.",
+      "minutes_seconds": "{0} Min. {1:00} Sek."
+    }
+  }
+}

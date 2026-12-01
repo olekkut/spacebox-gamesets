@@ -1,0 +1,28 @@
+{
+  "ID": "glow_stick",
+  "Name": "Glow Stick",
+  "Description": "Small wall light with a green bioluminescent glow",
+  "Category": "lights",
+  "Model": "torch",
+  "GlowsWhenDropped": true,
+  "LightColor": {
+    "r": 150,
+    "g": 255,
+    "b": 190
+  },
+  "Textures": {
+    "Active": {
+      "All": "glowStick",
+      "Up": "glowStickCap",
+      "Down": "glowStickCap"
+    },
+    "Inactive": {
+      "All": "glowStickOff",
+      "Up": "glowStickCap",
+      "Down": "glowStickCap"
+    }
+  },
+  "Sounds": {
+    "Destroy": "blockDestroyGlass"
+  }
+}

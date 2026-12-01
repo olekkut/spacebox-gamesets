@@ -1,0 +1,26 @@
+{
+  "ID": "armored_iron_crate",
+  "Name": "Armored Iron Crate",
+  "Description": "Stores items behind heavy iron armor, withstands most explosions",
+  "Type": "storage",
+  "Category": "storage",
+  "PowerToDrill": 4,
+  "Mass": 30,
+  "Durability": 170,
+  "StorageSize": {
+    "x": 8,
+    "y": 3
+  },
+  "Textures": {
+    "Active": {
+      "All": "armoredIronCrateSide",
+      "Forward": "armoredIronCrateFront",
+      "Up": "armoredIronCrateTop",
+      "Down": "armoredIronCrateTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ID": "triple_iron_drill",
+  "Name": "Triple Iron Drill",
+  "Description": "Three drill bits. Mines titanium and uranium ore",
+  "Type": "drill",
+  "Category": "drills",
+  "Sprite": "drill4",
+  "MaxStack": 1,
+  "Durability": 9000,
+  "PowerUsage": 12,
+  "ModelDepth": 5,
+  "Range": 4,
+  "Tier": 4,
+  "Damage": 40,
+  "DrillColor": {
+    "r": 38,
+    "g": 180,
+    "b": 212
+  }
+}

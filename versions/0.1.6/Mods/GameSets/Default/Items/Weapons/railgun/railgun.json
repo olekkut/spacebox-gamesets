@@ -1,0 +1,46 @@
+{
+  "ID": "railgun",
+  "Name": "Railgun",
+  "Description": "Magnetic rail rifle. Hold fire to charge, it drains power; release to shoot. A fuller charge hits harder, too short a charge fizzles",
+  "Type": "weapon",
+  "Category": "weapons",
+  "Sprite": "railgun",
+  "MaxStack": 1,
+  "Durability": 150,
+  "RepairMaterials": [
+    { "Item": "thulium_ingot", "Quantity": 3 },
+    { "Item": "titanium_panels", "Quantity": 2 },
+    { "Item": "microchip", "Quantity": 2 },
+    { "Item": "thulium_energy_cell", "Quantity": 2 },
+    { "Item": "thulium_lens", "Quantity": 1 },
+    { "Item": "obscurium_ingot", "Quantity": 1 }
+  ],
+  "ModelDepth": 3.5,
+  "ReloadTime": 1.5,
+  "Spread": 0,
+  "AnimationPushback": 40,
+  "Recoil": 120,
+  "AnimationSpeed": 0.3,
+  "PowerUsage": 25,
+  "Projectile": "p_railgun",
+  "ShotSound": "railgunShot",
+  "Ammo": "",
+  "Charge": {
+    "MaxTime": 1.5,
+    "MinCharge": 0.3,
+    "ChargeSound": "railgunCharge",
+    "FizzleSound": "railgunFizzle",
+    "DrainPerSecond": 25,
+    "Power": { "Min": 0, "Max": 0 },
+    "Damage": { "Min": 0, "Max": 1.5 },
+    "BlockDamage": { "Min": 0, "Max": 1.2 },
+    "Speed": { "Min": 0.262, "Max": 1.3333 },
+    "Recoil": { "Min": 0.3, "Max": 1.4 },
+    "Pitch": { "Min": 0.7, "Max": 1.6 }
+  },
+  "GlowColor": {
+    "r": 80,
+    "g": 220,
+    "b": 255
+  }
+}

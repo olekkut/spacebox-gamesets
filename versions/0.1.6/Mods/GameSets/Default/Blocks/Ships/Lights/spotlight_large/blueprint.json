@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "spotlight_large",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 3
+    },
+    {
+      "Item": "glass",
+      "Quantity": 4
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 2
+    },
+    {
+      "Item": "cobalt_lens",
+      "Quantity": 1
+    }
+  ]
+}

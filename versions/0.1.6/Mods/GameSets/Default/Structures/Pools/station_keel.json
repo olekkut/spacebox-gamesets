@@ -1,0 +1,20 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_keel_tanks",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_keel_pipes",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_keel_buttress",
+      "Weight": 2
+    },
+    {
+      "Structure": "",
+      "Weight": 2
+    }
+  ]
+}

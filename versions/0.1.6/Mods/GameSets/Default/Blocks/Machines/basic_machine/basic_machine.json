@@ -1,0 +1,13 @@
+{
+  "ID": "basic_machine",
+  "Name": "Basic Machine",
+  "Description": "Machine frame used to build machines",
+  "Category": "production",
+  "Mass": 2,
+  "Durability": 5,
+  "Textures": {
+    "Active": {
+      "All": "basicMachine"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "power_door",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 8
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    }
+  ]
+}

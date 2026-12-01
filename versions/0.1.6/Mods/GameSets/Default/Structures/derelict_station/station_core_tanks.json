@@ -1,0 +1,37 @@
+{
+  "Id": "station_core_tanks",
+  "Size": [
+    17,
+    9,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_red",
+      "Direction": "Down",
+      "Chance": 90,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "iron_block_light"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "concrete_dark"
+    }
+  ],
+  "Blocks": ".x72 0 .x7 0 .x63 1 .x63 0 .x7 0 .x127 2 .x7 2 .x7 2x3 .x5 2x3 .x7 2 .x7 2 .x28 3x3 .x14 3x3 .x14 3x3 .x28 2 .x7 2 .x7 2x3 .x5 2x3 .x7 2 .x7 2 .x109 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x27 3x3 .x14 3x3 .x14 3x3 .x27 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x108 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x27 3x3 .x14 3x3 .x14 3x3 .x27 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x108 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x27 3x3 .x14 3x3 .x14 3x3 .x27 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x108 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x27 3x3 .x14 3x3 .x14 3x3 .x27 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x108 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x27 3x3 .x14 3x3 .x14 3x3 .x27 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x6 4x3 .x5 4x3 .x108 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x27 3x3 .x14 3x3 .x14 3x3 .x27 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x109 2 .x7 2 .x7 2x3 .x5 2x3 .x7 2 .x7 2 .x28 3x3 .x14 3x3 .x14 3x3 .x28 2 .x7 2 .x7 2x3 .x5 2x3 .x7 2 .x7 2 .x55"
+}

@@ -1,0 +1,8 @@
+{
+  "gamemode": {
+    "survival": { "name": "Überleben" },
+    "creative": { "name": "Kreativ" },
+    "spectator": { "name": "Zuschauer" },
+    "explorer": { "name": "Entdecker" }
+  }
+}

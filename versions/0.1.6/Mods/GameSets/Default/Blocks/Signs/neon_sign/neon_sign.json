@@ -1,0 +1,29 @@
+{
+  "ID": "neon_sign",
+  "Name": "Neon Sign",
+  "Description": "Glowing sign for a short word, pick the text and the neon color",
+  "Type": "neonsign",
+  "Category": "lights",
+  "Textures": {
+    "Active": {
+      "All": "neonSignEdge",
+      "Up": "neonSign",
+      "Down": "neonSignEdge"
+    }
+  },
+  "Sign": {
+    "MaxLines": 2,
+    "MaxLineLength": 6,
+    "DefaultText": "NEON",
+    "PixelsPerBlock": 96,
+    "Margin": 10,
+    "ViewDistance": 128
+  },
+  "Neon": {
+    "DefaultColor": "pink"
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"Probability": 100, "MinRolls": 2, "MaxRolls": 3, "Pick": [{"ID": "titanium_ingot", "Weight": 10, "MinCount": 2, "MaxCount": 6}, {"ID": "cobalt_ingot", "Weight": 10, "MinCount": 3, "MaxCount": 8}, {"ID": "thulium_ingot", "Weight": 4, "MinCount": 1, "MaxCount": 3}, {"ID": "uranium_ingot", "Weight": 2, "MinCount": 1, "MaxCount": 2}, {"ID": "obscurium_dust", "Weight": 1, "MinCount": 1, "MaxCount": 2}]},
+  {"Probability": 30, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "titanium_drill_bit", "Weight": 2}, {"ID": "triple_iron_drill", "Weight": 2, "MaxPerStructure": 2}, {"ID": "thulium_drill", "Weight": 1, "MaxPerStructure": 2}, {"ID": "emp_gun", "Weight": 1, "MaxPerStructure": 1}, {"ID": "station_locator", "Weight": 2, "MaxPerStructure": 2}]},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "old_data_drive", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "emergency_beacon_core", "Weight": 2, "MinCount": 1, "MaxCount": 1}]}
+]

@@ -1,0 +1,16 @@
+{
+  "ID": "miner_vest",
+  "Type": "equipment",
+  "Slot": "Chest",
+  "Health": 2,
+  "ExplosionProtection": 1,
+  "ShotProtection": 2,
+  "Name": "Miner Vest",
+  "Description": "Padded work vest of the outpost miners, with straps and pockets for tools and samples",
+  "Category": "armor",
+  "Sprite": "miner_vest",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_chest.obj",
+  "ArmorTexture": "Models/Armor/armor_miner.png"
+}

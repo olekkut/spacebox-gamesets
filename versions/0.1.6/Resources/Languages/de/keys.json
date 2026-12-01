@@ -1,0 +1,29 @@
+{
+  "keys": {
+    "leftcontrol": "Strg",
+    "rightcontrol": "Strg rechts",
+    "leftshift": "Umschalt",
+    "rightshift": "Umschalt rechts",
+    "leftalt": "Alt",
+    "rightalt": "Alt Gr",
+    "escape": "Esc",
+    "enter": "Eingabe",
+    "tab": "Tab",
+    "space": "Leertaste",
+    "backspace": "Rücktaste",
+    "delete": "Entf",
+    "insert": "Einfg",
+    "home": "Pos1",
+    "end": "Ende",
+    "pageup": "Bild auf",
+    "pagedown": "Bild ab",
+    "up": "Pfeil hoch",
+    "down": "Pfeil runter",
+    "left": "Pfeil links",
+    "right": "Pfeil rechts",
+    "capslock": "Feststell",
+    "printscreen": "Druck",
+    "pause": "Pause",
+    "menu": "Menü"
+  }
+}

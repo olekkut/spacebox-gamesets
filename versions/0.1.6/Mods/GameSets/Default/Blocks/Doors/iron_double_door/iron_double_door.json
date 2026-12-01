@@ -1,0 +1,41 @@
+{
+  "ID": "iron_double_door",
+  "Name": "Iron Double Door",
+  "Description": "Double sliding door, its halves part to both sides",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 1,
+  "Mass": 3,
+  "Durability": 40,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Right",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Split": true,
+    "Speed": 1.6,
+    "OpenTime": 3,
+    "AutoClose": true,
+    "OpenSound": "ironDoorOpen2",
+    "CloseSound": "ironDoorClose2"
+  },
+  "Size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "ironMedium",
+      "Forward": "doubleDoorIron",
+      "Back": "doubleDoorIron"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

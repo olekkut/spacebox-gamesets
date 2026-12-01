@@ -1,0 +1,31 @@
+{
+  "ID": "thulium_bomb",
+  "Name": "Thulium Bomb",
+  "Description": "Explodes when shot",
+  "Type": "explosive",
+  "Explosive": {
+    "Radius": 3,
+    "Penetration": 10,
+    "Damage": 50,
+    "DamageFalloff": true,
+    "PushStrength": 15,
+    "PushRadiusMultiplier": 2,
+    "ChainDelay": 0.15,
+    "DropBlocks": false,
+    "DestroyStorageItems": false
+  },
+  "Category": "explosives",
+  "Mass": 8,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "thuliumBombSide",
+      "Up": "thuliumBombTop",
+      "Down": "thuliumBombTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

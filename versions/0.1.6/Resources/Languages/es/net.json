@@ -1,0 +1,99 @@
+{
+  "net": {
+    "address": {
+      "empty": "Introduce la dirección de un servidor",
+      "invalid": "La dirección no es válida",
+      "port_range": "El puerto debe estar entre 1 y {0}"
+    },
+    "auth": {
+      "invalid_account": "No se pudo crear la cuenta",
+      "locked_out": "Demasiadas contraseñas incorrectas, inténtalo de nuevo en unos minutos",
+      "name_taken": "Ese nombre ya está en uso",
+      "password_long": "La contraseña puede tener como máximo {0} caracteres",
+      "password_short": "La contraseña necesita al menos {0} caracteres",
+      "passwords_differ": "Las contraseñas no coinciden",
+      "reserved_name": "Este nombre pertenece a un administrador del servidor. Crea primero su cuenta desde la red local del servidor",
+      "timed_out": "Se agotó el tiempo de inicio de sesión",
+      "too_many_attempts": "Demasiadas contraseñas incorrectas",
+      "wrong_password": "Contraseña incorrecta"
+    },
+    "connect": {
+      "checking_gameset": "Comprobando GameSet",
+      "connecting": "Conectando a {0}:{1}",
+      "connecting_hidden": "Conectando al servidor",
+      "create_account": "Crea una cuenta en este servidor",
+      "downloading_gameset": "Descargando GameSet del servidor",
+      "failed_title": "Error de conexión",
+      "gameset_ready": "GameSet listo",
+      "joined_world": "Te has unido al mundo «{0}»",
+      "joining_as": "Conectado, entrando como {0}",
+      "loading_world": "Cargando mundo",
+      "lost_while_loading": "Se perdió la conexión con el servidor durante la carga",
+      "password_required": "El servidor pide tu contraseña",
+      "quick_join": "Uniéndote a {0}:{1}",
+      "server_restarting": "El servidor se está reiniciando, reconectando...",
+      "server_starting": "El servidor se está iniciando, espera...",
+      "start_failed": "No se pudo iniciar la conexión",
+      "still_starting": "Aún se está iniciando, reintentando ({0}/{1})"
+    },
+    "disconnect": {
+      "connection_failed": "No se pudo contactar con el servidor",
+      "disconnected": "Desconectado",
+      "host_unreachable": "El servidor no es accesible",
+      "invalid_protocol": "Protocolo no válido (versión del juego distinta)",
+      "network_unreachable": "La red no es accesible",
+      "peer_not_found": "No se encontró el servidor",
+      "peer_to_peer": "Conexión entre pares",
+      "reconnect": "Reconectado desde otro lugar",
+      "rejected": "El servidor rechazó la conexión (versión del juego incorrecta o servidor lleno)",
+      "remote_close": "El servidor cerró la conexión",
+      "server_restarting": "El servidor se está reiniciando",
+      "server_stopped": "El servidor se ha detenido",
+      "timeout": "Se agotó el tiempo de conexión",
+      "title": "Desconectado",
+      "unknown_host": "Servidor desconocido"
+    },
+    "duration": {
+      "days": "{0} d",
+      "days_hours": "{0} d {1} h",
+      "hours": "{0} h",
+      "hours_minutes": "{0} h {1} min",
+      "minutes": "{0} min",
+      "under_minute": "menos de un minuto"
+    },
+    "join": {
+      "not_whitelisted": "No estás en la lista blanca de este servidor",
+      "save_being_edited": "El servidor está actualizando tus datos guardados, vuelve a unirte en unos segundos",
+      "server_full": "El servidor está lleno",
+      "version_differs": "El servidor usa la versión {0} y tú tienes la {1}. Ambos necesitan la misma versión del juego.",
+      "version_mismatch": "Versiones distintas: servidor {0}, cliente {1}"
+    },
+    "kick": {
+      "connected_again": "Te has vuelto a conectar desde otra ventana",
+      "inventory_out_of_sync": "Inventario desincronizado, vuelve a unirte",
+      "join_timed_out": "Se agotó el tiempo para unirse",
+      "player_deleted": "Tus datos de jugador en este servidor se han eliminado",
+      "too_many_connections": "Demasiadas conexiones desde tu dirección"
+    },
+    "password": {
+      "changed": "Contraseña cambiada",
+      "enter_current": "Introduce tu contraseña actual",
+      "expired": "El cambio de contraseña ha caducado, inténtalo de nuevo",
+      "failed": "No se pudo cambiar la contraseña",
+      "new_differ": "Las contraseñas nuevas no coinciden",
+      "no_account": "No hay ninguna cuenta con este nombre",
+      "no_accounts": "Este servidor no tiene cuentas de jugador",
+      "same_as_current": "La contraseña nueva es igual a la actual",
+      "too_fast": "Espera un momento antes de volver a intentarlo",
+      "wait_answer": "Espera la respuesta del servidor",
+      "wrong_current": "La contraseña actual es incorrecta"
+    },
+    "moderation": {
+      "banned": "Te han baneado de este servidor",
+      "banned_for": "Te han baneado de este servidor durante {0} más",
+      "kicked": "Te han expulsado del servidor",
+      "kicked_for": "Te han expulsado del servidor: {0}",
+      "with_reason": "{0}. Motivo: {1}"
+    }
+  }
+}

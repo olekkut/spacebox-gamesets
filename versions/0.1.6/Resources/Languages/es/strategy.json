@@ -1,0 +1,64 @@
+{
+  "strategy": {
+    "hud": {
+      "mothership": "Nave nodriza: {0}%",
+      "enemy_mothership": "Nave nodriza enemiga: {0}%",
+      "army": "Ejército: {0}",
+      "miners": "Mineros: {0}",
+      "population": "Unidades: {0}/{1}",
+      "speed": "Velocidad x{0}",
+      "enemies": "Enemigos: {0}",
+      "selected": "Seleccionados: {0}",
+      "help": "Destruye el núcleo de la nave nodriza enemiga y mantén viva la tuya · los mineros extraen solos, clic der. en un asteroide los envía · clic izq. seleccionar · arrastrar recuadro · Mayús añadir · Ctrl+A ejército · clic der. mover / atacar · T y clic izq. avanzar atacando · H mantener posición · Ctrl+0-9 asignar grupo, 0-9 seleccionar, dos veces centrar · J ir a la alerta · minimapa: clic izq. vista, clic der. mover · solo nave nodriza: clic der. punto de reunión, Ctrl+clic der. mover · Z X C V B N comprar · Tab velocidad · WASD, borde o botón central desplazar · rueda o R/F zoom · Q/E girar · Espacio centrar · Esc menú",
+      "attack_move_hint": "Avanzar atacando: haz clic en un punto (clic der. cancela)",
+      "groups": "Grupos {0}",
+      "groups_hint": "Ctrl+0-9 asigna un grupo"
+    },
+    "resources": {
+      "iron": "Hierro",
+      "aluminium": "Aluminio",
+      "titanium": "Titanio",
+      "ice": "Hielo",
+      "iron_short": "Fe",
+      "aluminium_short": "Al",
+      "titanium_short": "Ti",
+      "ice_short": "Hie"
+    },
+    "units": {
+      "miner": "Minero",
+      "assault_trooper": "Fusilero",
+      "impulse_trooper": "Soldado de impulso",
+      "interceptor": "Interceptor",
+      "corvette": "Corbeta",
+      "frigate": "Fragata",
+      "mothership": "Nave nodriza",
+      "storage": "Almacén"
+    },
+    "buy": {
+      "title": "Producción de la nave nodriza",
+      "idle": "Cola vacía",
+      "waiting": "Límite de unidades alcanzado",
+      "building": "Construyendo {0}: {1}s · cola {2}/{3}",
+      "tooltip": "{0}, se construye en {1}s",
+      "hint": "Los mineros colocan almacenes cerca de asteroides lejanos"
+    },
+    "menu": {
+      "title": "En pausa",
+      "resume": "Continuar",
+      "restart": "Reiniciar",
+      "main_menu": "Menú principal"
+    },
+    "result": {
+      "victory": "Victoria",
+      "defeat": "Derrota",
+      "victory_summary": "Nave nodriza enemiga destruida · tiempo {0} · unidades destruidas {1} · perdidas {2}",
+      "defeat_summary": "Tu nave nodriza fue destruida · tiempo {0} · unidades destruidas {1} · perdidas {2}"
+    },
+    "alert": {
+      "mothership": "¡Nave nodriza bajo ataque! (J)",
+      "storage": "¡Almacén bajo ataque! (J)",
+      "miners": "¡Mineros bajo ataque! (J)",
+      "army": "¡Unidades bajo ataque! (J)"
+    }
+  }
+}

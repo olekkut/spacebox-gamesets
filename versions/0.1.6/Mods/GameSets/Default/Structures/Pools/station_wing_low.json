@@ -1,0 +1,73 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_workshop_wing_a_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_workshop_wing_b_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_workshop_wing_g_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_storage_wing_a_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_storage_wing_b_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_storage_wing_g_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_hydroponics_wing_a_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_hydroponics_wing_b_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_hydroponics_wing_c_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_hydroponics_wing_g_dark",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_mess_wing_a_dark",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_mess_wing_b_dark",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_mess_wing_g_dark",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_security_wing_a_dark",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_security_wing_b_dark",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_wreck_wing_a_dark",
+      "Weight": 1
+    },
+    {
+      "Structure": "station_wreck_wing_b_dark",
+      "Weight": 1
+    }
+  ],
+  "Fallback": "station_seal"
+}

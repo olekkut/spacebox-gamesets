@@ -1,0 +1,20 @@
+[
+  {
+    "ID": "swarm_shell_fragment",
+    "Probability": 100,
+    "MinCount": 3,
+    "MaxCount": 5
+  },
+  {
+    "ID": "swarm_gland",
+    "Probability": 50,
+    "MinCount": 1,
+    "MaxCount": 2
+  },
+  {
+    "ID": "swarm_needle_spine",
+    "Probability": 100,
+    "MinCount": 4,
+    "MaxCount": 8
+  }
+]

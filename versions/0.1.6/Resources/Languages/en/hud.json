@@ -1,0 +1,67 @@
+{
+  "hud": {
+    "pins": {
+      "craft": "Craft",
+      "craft_tip": "Craft it now",
+      "ready": "Ready",
+      "unpin": "Unpin"
+    },
+    "waypoint_beacon": {
+      "label": "{0} (beacon)",
+      "unnamed": "Beacon"
+    },
+    "spawn_waypoint": {
+      "label": "Spawn"
+    },
+    "ship_marker": {
+      "unnamed": "Ship",
+      "transponder": "{0}  {1}",
+      "radar": "Radar contact: {0}  {1}"
+    },
+    "bar": {
+      "health": "HEALTH",
+      "oxygen": "OXYGEN",
+      "power": "POWER",
+      "air": "Air",
+      "infinite": "Infinite"
+    },
+    "chat": {
+      "help": "Tab completes, Up/Down selects",
+      "placeholder": "Message or /command",
+      "link_title": "Open link?",
+      "link_message": "{0}\n\nOnly open links from people you trust.",
+      "link_open": "Open",
+      "link_copy": "Copy",
+      "link_cancel": "Cancel"
+    },
+    "spectating": "Spectating {0}  -  Esc to return",
+    "players": {
+      "title": "Players",
+      "title_count": "Players ({0})",
+      "kick": "Kick",
+      "mute": "Mute",
+      "unmute": "Unmute",
+      "ban": "Ban",
+      "ban_title": "Ban player?",
+      "ban_text": "Ban {0}? They will not be able to join again.",
+      "host_suffix": " (host)",
+      "you_suffix": " (you)",
+      "muted_suffix": " [muted]",
+      "ping": "{0} ms"
+    },
+    "repair": {
+      "repairing": "Repairing... {0}",
+      "cannot": "Cannot be repaired",
+      "not_needed": "No repair needed",
+      "durability": "Durability {0}%  ({1}/{2})"
+    },
+    "structure_edit": {
+      "title": "Editing structure {0}",
+      "hint": "/genstruct commit saves it into the GameSet  -  /genstruct editor goes back to the editor"
+    },
+    "distance": {
+      "meters": "{0:0} m",
+      "kilometers": "{0:0.0} km"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "needle_gun",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_ingot",
+      "Quantity": 6
+    },
+    {
+      "Item": "swarm_shell_fragment",
+      "Quantity": 4
+    },
+    {
+      "Item": "swarm_gland",
+      "Quantity": 1
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    }
+  ]
+}

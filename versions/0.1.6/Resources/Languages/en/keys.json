@@ -1,0 +1,29 @@
+{
+  "keys": {
+    "leftcontrol": "Ctrl",
+    "rightcontrol": "Right Ctrl",
+    "leftshift": "Shift",
+    "rightshift": "Right Shift",
+    "leftalt": "Alt",
+    "rightalt": "Right Alt",
+    "escape": "Esc",
+    "enter": "Enter",
+    "tab": "Tab",
+    "space": "Space",
+    "backspace": "Backspace",
+    "delete": "Delete",
+    "insert": "Insert",
+    "home": "Home",
+    "end": "End",
+    "pageup": "PageUp",
+    "pagedown": "PageDown",
+    "up": "Up",
+    "down": "Down",
+    "left": "Left",
+    "right": "Right",
+    "capslock": "CapsLock",
+    "printscreen": "PrintScreen",
+    "pause": "Pause",
+    "menu": "Menu"
+  }
+}

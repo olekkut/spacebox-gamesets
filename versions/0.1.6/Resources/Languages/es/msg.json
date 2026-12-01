@@ -1,0 +1,265 @@
+{
+  "msg": {
+    "waypoint": {
+      "detached": "El punto de ruta «{0}» perdió su nave y se queda en su última posición conocida",
+      "no_pin_target": "Apunta a una nave o estación, o acércate a una, para fijarle un punto de ruta"
+    },
+    "waypoint_beacon": {
+      "owned": "Esta baliza de ruta pertenece a {0}"
+    },
+    "hardcore": {
+      "no_commands": "Los comandos están desactivados en los mundos extremos",
+      "no_multiplayer": "Los mundos extremos son solo para un jugador"
+    },
+    "airlock": {
+      "docked": "Atracado. Alt + Usar: desatracar",
+      "undocked": "Sin atracar. Atraca frente a otra esclusa a 2 bloques o menos",
+      "released": "Desatracado. La esclusa vuelve a atracar cuando las naves se separen",
+      "armed": "Atraque permitido de nuevo",
+      "docking": "Atracando... no te quedes en el hueco",
+      "suppressed": "Desatracado. Separa las naves o pulsa Alt + Usar para volver a atracar",
+      "misaligned": "No se puede atracar: no está alineada. Pon la esclusa recta y centrada frente a la otra, a 2 bloques o menos",
+      "size_mismatch": "No se puede atracar: las esclusas tienen tamaños distintos",
+      "too_fast": "No se puede atracar: te acercas demasiado rápido, baja de 5 m/s",
+      "blocked": "No se puede atracar: las naves se solaparían. Quita los bloques que estorban",
+      "busy": "No se puede atracar: una nave ya está atracada en otro sitio o ninguna puede moverse",
+      "claim_closed": "No se puede atracar: el dueño de este territorio ha desactivado el atraque",
+      "link_lost": "Atraque perdido: las naves ya no están conectadas",
+      "docked_notice": "Atracado: se comparten aire, energía y tuberías",
+      "doorway_occupied": "No se puede desatracar: hay alguien en la esclusa"
+    },
+    "locator": {
+      "waypoint": "Estación",
+      "found": "Señal de estación encontrada a {0:0} m, punto de ruta «{1}» añadido",
+      "none": "No hay señal de estación en el alcance"
+    },
+    "death_beacon": {
+      "waypoint": "Muerte",
+      "marked": "Tu baliza de muerte marcó el lugar: punto de ruta «{0}»",
+      "full": "Ya tienes {0} puntos de ruta, el máximo: tu baliza de muerte no pudo marcar el lugar y la conservas"
+    },
+    "block": {
+      "cannon_console": "Consola de cañones",
+      "no_power": "Sin energía",
+      "press_to_use": "Pulsa {0} para usar",
+      "ship_console": "Consola de nave",
+      "use_button": "botón"
+    },
+    "bulk_edit": {
+      "cannot_fill": "Este bloque no se puede usar para rellenar un área",
+      "outside": "La selección está fuera de la entidad",
+      "too_large": "La selección es demasiado grande (más de {0} bloques)",
+      "unknown_block": "ID de bloque desconocido {0}"
+    },
+    "camera_point": {
+      "speed": "Velocidad: {0}"
+    },
+    "claim": {
+      "admin_protected": "Este lugar ya está protegido por un administrador",
+      "disabled": "Los territorios están desactivados en este servidor",
+      "entered": "Has entrado en el territorio protegido de {0}",
+      "expiring": "A tu baliza de territorio le quedan {0} de protección. Paga con lingotes para conservarla.",
+      "limit": {
+        "one": "Ya tienes {0} baliza de territorio",
+        "other": "Ya tienes {0} balizas de territorio"
+      },
+      "near_spawn": "No se pueden reclamar territorios a menos de {0} m del punto de aparición",
+      "ship_has_beacon": "Esta nave ya tiene una baliza de territorio",
+      "too_close": "Demasiado cerca del territorio de {0}",
+      "not_inside": "No estás dentro de un territorio",
+      "only_owner": "Solo el dueño de este territorio o un administrador puede cambiarlo",
+      "doors_already_public": "Las puertas de este territorio ya son públicas",
+      "doors_already_private": "Las puertas de este territorio ya son privadas",
+      "doors_now_public": "Las puertas del territorio de {0} ahora son públicas: cualquier jugador puede abrirlas y cerrarlas",
+      "doors_now_private": "Las puertas del territorio de {0} ahora son privadas: solo los jugadores permitidos pueden abrirlas y cerrarlas",
+      "doors_public": "públicas",
+      "doors_private": "privadas",
+      "info_active": "Territorio de {0}: quedan {1}, miembros: {2}, puertas: {3}",
+      "info_inactive": "Territorio de {0}: inactivo, miembros: {1}, puertas: {2}"
+    },
+    "copy_paste": {
+      "copied": {
+        "one": "{0} bloque copiado.",
+        "other": "{0} bloques copiados."
+      },
+      "paste_hint": "Clic izq. pega, R gira, clic der. selecciona otra área",
+      "pasted": {
+        "one": "{0} bloque pegado",
+        "other": "{0} bloques pegados"
+      },
+      "select_hint": "Selecciona un área con clic izq. y der.; Intro la copia"
+    },
+    "dispenser": {
+      "empty": "La máquina expendedora está vacía",
+      "stock_hint": "{0} + usar: abrir el surtido"
+    },
+    "fill": {
+      "fill_with": "Rellenar con: {0}",
+      "multiblock": "Los bloques de varias celdas no sirven para rellenar",
+      "pick_hint": "Alt + clic en un bloque para elegir el relleno",
+      "select_corners": "Primero selecciona dos esquinas: clic izq. y der."
+    },
+    "gift": {
+      "cannot_give": "Este objeto no se puede dar",
+      "inventory_full": "El inventario está lleno",
+      "no_answer": "El jugador no respondió",
+      "not_owned": "No tienes este objeto",
+      "player_dead": "El jugador está muerto",
+      "target_left": "El jugador se ha ido",
+      "to_yourself": "No puedes darte objetos a ti",
+      "too_far": "Demasiado lejos",
+      "unknown_player": "Jugador desconocido"
+    },
+    "magnet": {
+      "off": "Imán: desactivado",
+      "on": "Imán: activado"
+    },
+    "rotation": {
+      "fixed": "Orientación fija: {0} gira, {1} voltea, {2} vuelve a la automática",
+      "auto": "Orientación automática: los bloques siguen la superficie y tu vista"
+    },
+    "mouse": {
+      "lmb": "Clic izq.",
+      "rmb": "Clic der.",
+      "mmb": "Clic central"
+    },
+    "npc": {
+      "press_to_open": "Haz clic derecho para abrir"
+    },
+    "paste": {
+      "area_too_large": "El área puede tener como máximo {0} bloques por lado",
+      "claim_beacon": "Las balizas de territorio no se pueden pegar",
+      "invalid_block": "Bloque no válido al pegar",
+      "invalid_size": "Tamaño de pegado no válido",
+      "no_blocks": "No hay bloques en el área seleccionada",
+      "too_many_blocks": "Demasiados bloques para copiar (máximo {0})"
+    },
+    "protection": {
+      "denied": "Este lugar está protegido: solo los administradores pueden construir, romper o mover cosas aquí"
+    },
+    "respawn": {
+      "checking": "Comprobando reconstructores de ADN...",
+      "no_dna": "Ningún reconstructor de ADN tiene tu muestra de ADN",
+      "no_power": "El reconstructor de ADN no tiene energía",
+      "no_reconstructor": "No hay ningún reconstructor de ADN construido",
+      "requesting": "Contactando con el reconstructor de ADN..."
+    },
+    "saved_world": {
+      "converted": "Guardado con {0}, convertido en memoria para verlo",
+      "damaged": "El archivo del mundo está vacío o dañado",
+      "unreadable": "No se pudo leer el archivo del mundo: {0}",
+      "unsupported": "La versión {0} no es compatible"
+    },
+    "ship": {
+      "seat_taken": "Esta consola ya está en uso.",
+      "no_fuel": "Esta nave no tiene combustible: construye un tanque de combustible y pon hidrógeno líquido dentro"
+    },
+    "ship_binding": {
+      "camera_bound": "Cámara: vinculada",
+      "camera_not_bound": "Cámara: sin vincular",
+      "cannot_bind": "No se puede vincular a esta consola",
+      "group": "Grupo {0} ({1})",
+      "not_bound": "Sin vincular"
+    },
+    "ship_export": {
+      "done": "Exportado a {0}",
+      "duplicate": "Ya exportado como {0}",
+      "exporting": "Exportando {0}...",
+      "failed": "Error al exportar: {0}",
+      "no_blocks": "No tiene bloques que exportar",
+      "nothing_near": "No hay ninguna nave, base ni asteroide a menos de {0} bloques"
+    },
+    "ship_library": {
+      "delete_failed": "No se pudo eliminar: {0}",
+      "deleted": "{0} eliminado",
+      "mode_denied": "Tu modo de juego no puede colocar estructuras guardadas"
+    },
+    "ship_place": {
+      "build_failed": "No se pudo construir la estructura",
+      "damaged": "Los datos de la estructura están dañados: {0}",
+      "data_missing": "Faltan los datos de la estructura",
+      "in_claim": "Ese lugar está reclamado por otro jugador",
+      "in_protected": "Ese lugar está protegido por un administrador",
+      "instructions": "Colocando «{0}»: clic izquierdo para colocar, {1} / {2} para girar, {3} / {4} para inclinar, {5} / {6} para rotar ({7}: {8} grados), {9} para alinear contigo, rueda del ratón para la distancia, clic derecho o Escape para cancelar",
+      "invalid_position": "Posición no válida",
+      "mode_denied": "Tu modo de juego no puede colocar estructuras guardadas (los administradores sí)",
+      "no_blocks": "La estructura no tiene bloques",
+      "not_loaded": "Ese lugar no está cargado",
+      "outside_size": "La estructura tiene chunks fuera del tamaño permitido",
+      "overlaps_blocks": "La estructura se solaparía con otros bloques",
+      "overlaps_player": "La estructura se solaparía contigo",
+      "placed": "Estructura colocada",
+      "placed_missing": "Estructura colocada sin los bloques que este mundo no tiene: {0}",
+      "placing": "Colocando la estructura...",
+      "too_far": "Ese lugar está demasiado lejos",
+      "too_large": "La estructura es demasiado grande",
+      "wait": "Espera un momento antes de colocar otra estructura"
+    },
+    "ship_viewer": {
+      "already_exported": "Esta nave ya está exportada como {0}",
+      "exporting": "Exportando...",
+      "gameset_failed": "No se pudo cargar el GameSet «{0}»: {1}",
+      "gameset_missing": "El GameSet «{0}» no está instalado; se muestra con el GameSet Predeterminado",
+      "loading_gameset": "Cargando el GameSet «{0}»...",
+      "read_failed": "No se pudo leer el archivo: {0}"
+    },
+    "slot": {
+      "arms": "Brazos",
+      "boots": "Botas",
+      "chest": "Pecho",
+      "dna": "ADN",
+      "item": "Objeto",
+      "filter": "Filtro",
+      "filter_hint": "Haz clic aquí con un objeto para añadirlo como filtro. El modo decide qué hace la tubería con los objetos que coinciden.\nEl objeto se queda contigo, la ranura solo lo recuerda.",
+      "sorter_filter_hint": "Haz clic aquí con objetos para elegir qué clasifica esta cara.\nLos objetos se quedan contigo, las ranuras solo los recuerdan.",
+      "recipe": "Receta",
+      "recipe_hint": "Haz clic aquí con el objeto que quieres fabricar para elegir la receta.\nLa ensambladora lo fabrica con lo que hay en las ranuras de entrada.\nEl objeto se queda contigo, la ranura solo lo recuerda.",
+      "ghost_clear_hint": "Vaciar: clic izquierdo con la mano vacía o clic derecho.",
+      "flashlight": "Linterna",
+      "fuel": "Combustible",
+      "helmet": "Casco",
+      "input": "Entrada",
+      "legs": "Piernas",
+      "output": "Salida",
+      "payment": "Pago",
+      "power_generator": "Generador",
+      "scanner": "Radar",
+      "shoulders": "Hombros",
+      "water": "Agua"
+    },
+    "weapon": {
+      "no_ammo": "¡Sin munición!",
+      "no_power": "Sin energía para cargar"
+    },
+    "world_edit": {
+      "area_denied": "Tu modo de juego no puede borrar ni rellenar áreas",
+      "entity_in_way": "Otra nave o asteroide está en medio",
+      "paste_denied": "Tu modo de juego no puede pegar bloques"
+    },
+    "world_upgrade": {
+      "early_build": "Este mundo se guardó con una versión temprana de 0.1.2 (anterior a diciembre de 2025), así que no se puede convertir",
+      "legacy_format": "Este mundo usa el formato de guardado anterior a 0.1.2 (un convertidor antiguo solo cambió su número de versión), así que no se puede convertir",
+      "newer_version": "El mundo es de una versión del juego más nueva ({0}) que este juego ({1})",
+      "too_old": "Creado con {0}; la versión más antigua que se puede convertir es {1}"
+    },
+    "door": {
+      "needs_key": "Bloqueada. Necesitas una tarjeta de acceso",
+      "blocked": "La puerta no tiene ningún lado libre para abrirse",
+      "needs_power": "Bloqueada. Sin energía",
+      "keycard_used": "Tarjeta usada. La puerta ya está desbloqueada"
+    },
+    "item": {
+      "broke": "¡{0} se ha roto y ha desaparecido!",
+      "worn_out": "A {0} casi no le queda durabilidad. Repáralo pronto o se romperá para siempre"
+    },
+    "seat": {
+      "stand_up": "Pulsa {0} para levantarte",
+      "taken": "Alguien ya está sentado aquí",
+      "jump_key": "Espacio"
+    },
+    "player": {
+      "flight_on": "Volando: pulsa saltar dos veces para aterrizar",
+      "flight_off": "Caminando: pulsa saltar dos veces para volar"
+    }
+  }
+}

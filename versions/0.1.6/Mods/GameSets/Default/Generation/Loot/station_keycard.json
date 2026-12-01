@@ -1,0 +1,14 @@
+[
+  {
+    "ID": "station_keycard",
+    "Probability": 80,
+    "MinCount": 1,
+    "MaxCount": 1
+  },
+  {
+    "ID": "old_data_drive",
+    "Probability": 40,
+    "MinCount": 1,
+    "MaxCount": 1
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "ID": "parasite_claw",
+  "Name": "Parasite Claw",
+  "Description": "A hard bone claw torn from a mineral parasite. Sharp enough for a blade",
+  "Sprite": "parasite_claw",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

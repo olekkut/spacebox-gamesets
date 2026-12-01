@@ -1,0 +1,54 @@
+[
+  {
+    "Probability": 100,
+    "MinRolls": 1,
+    "MaxRolls": 3,
+    "Pick": [
+      { "ID": "titanium_ingot", "Weight": 12, "MinCount": 1, "MaxCount": 4 },
+      { "ID": "thulium_ingot", "Weight": 5, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "uranium_ingot", "Weight": 2, "MinCount": 1, "MaxCount": 2 },
+      { "ID": "aluminium_panels", "Weight": 12, "MinCount": 2, "MaxCount": 6 },
+      { "ID": "iron_panels", "Weight": 10, "MinCount": 2, "MaxCount": 5 },
+      { "ID": "microchip", "Weight": 10, "MinCount": 1, "MaxCount": 4 },
+      { "ID": "polymer_fiber", "Weight": 6, "MinCount": 1, "MaxCount": 4 },
+      { "ID": "iron_lens", "Weight": 4, "MinCount": 1, "MaxCount": 2 },
+      { "ID": "cobalt_lens", "Weight": 4, "MinCount": 1, "MaxCount": 2 }
+    ]
+  },
+  {
+    "Probability": 70,
+    "MinRolls": 1,
+    "MaxRolls": 2,
+    "Pick": [
+      { "ID": "med_kit", "Weight": 4, "MinCount": 1, "MaxCount": 2 },
+      { "ID": "energy_cell", "Weight": 15, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "liquid_hydrogen", "Weight": 8, "MinCount": 1, "MaxCount": 2 },
+      { "ID": "thulium_energy_cell", "Weight": 4, "MinCount": 1, "MaxCount": 1 },
+      { "ID": "beer", "Weight": 6, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "ration_pack", "Weight": 8, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "stim_injector", "Weight": 2, "MinCount": 1, "MaxCount": 2 }
+    ]
+  },
+  {
+    "Probability": 25,
+    "MinRolls": 1,
+    "MaxRolls": 1,
+    "Pick": [
+      { "ID": "smg", "Weight": 4, "MaxPerStructure": 2 },
+      { "ID": "repair_tool", "Weight": 5 },
+      { "ID": "iron_scanner", "Weight": 4 },
+      { "ID": "picture_space_station", "Weight": 3 },
+      { "ID": "picture_star_whale", "Weight": 2 },
+      { "ID": "picture_derelict_dusk", "Weight": 2 },
+      { "ID": "railgun", "Weight": 1, "MaxPerStructure": 2 },
+      { "ID": "spotlight_large", "Weight": 3 },
+      { "ID": "death_beacon", "Weight": 2 }
+    ]
+  },
+  {
+    "ID": "used_can",
+    "Probability": 50,
+    "MinCount": 1,
+    "MaxCount": 3
+  }
+]

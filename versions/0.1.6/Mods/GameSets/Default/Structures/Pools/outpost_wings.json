@@ -1,0 +1,29 @@
+{
+  "Pieces": [
+    {
+      "Structure": "outpost_quarters",
+      "Weight": 3
+    },
+    {
+      "Structure": "outpost_workshop",
+      "Weight": 3
+    },
+    {
+      "Structure": "outpost_storage",
+      "Weight": 3
+    },
+    {
+      "Structure": "outpost_mine",
+      "Weight": 3
+    },
+    {
+      "Structure": "outpost_comms",
+      "Weight": 2
+    },
+    {
+      "Structure": "outpost_collapsed",
+      "Weight": 1
+    }
+  ],
+  "Fallback": "outpost_cap"
+}

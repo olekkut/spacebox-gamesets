@@ -1,0 +1,41 @@
+{
+  "ID": "titanium_double_door",
+  "Name": "Titanium Double Door",
+  "Description": "Double sliding door, its halves part to both sides",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 80,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Right",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Split": true,
+    "Speed": 2.4,
+    "OpenTime": 3,
+    "AutoClose": true,
+    "OpenSound": "titaniumDoorOpen3",
+    "CloseSound": "titaniumDoorClose3"
+  },
+  "Size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "titMedium",
+      "Forward": "doubleDoorTitanium",
+      "Back": "doubleDoorTitanium"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

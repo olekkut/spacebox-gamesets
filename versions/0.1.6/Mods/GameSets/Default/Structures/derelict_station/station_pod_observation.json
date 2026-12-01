@@ -1,0 +1,58 @@
+{
+  "Id": "station_pod_observation",
+  "Size": [
+    9,
+    9,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "aluminium_block_light"
+    },
+    {
+      "Block": "air",
+      "MobPost": true
+    },
+    {
+      "Block": "flower_jar",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "dead_plant",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "reinforced_window"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "light_blue",
+      "Direction": "Down",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Underlay": "concrete",
+  "Blocks": "0x100 1x3 2 1x3 0 1 3x7 1x2 3x6 4 1x2 3x6 4 1 3x7 4 2 3x7 4 1 3x7 4 1x2 3x6 4 1 2 3x6 4 2 1 3x5 5 3 1 0 1 2 1x3 2 1 0x2 1x3 2 1x3 0 1 3x7 1x2 3x7 1x2 3x6 6 1 3x8 2 3x8 1 3x8 1x2 3x6 7 1 2 3x7 2 1 3x7 1 0 1 2 1x3 2 1 0x2 1x2 8 2 1 8 1 0 1 3x7 1x2 9 3x6 1x2 3x7 8 2 3x7 2 1 3x7 1x2 3x7 1x2 3x7 8 2 3x7 2 1 3x7 1 0 1 2 8 1x2 8 1 0x2 1x2 8 2 1 8 1 0 1 3x7 1x2 3x7 1x2 3x7 8 2 3x7 2 1 3x7 1x2 3x7 1x2 3x7 8 2 3x7 2 1 3x7 1 0 1 2 8 1x2 8 1 0x2 1x2 8 2 1 8 1 0 1 3x7 1x2 3x7 1x2 3x7 8 2 3x7 2 1 3x7 1x2 3x7 1x2 3x7 8 2 3x7 2 1 3x7 1 0 1 2 8 1x2 8 1 0x2 1x3 2 1x3 0 1 3x7 1x2 3x7 1x2 3x7 1 2 3x7 2 1 3x7 1x2 3x7 1x2 3x7 1 2 3x7 2 1 3x7 1 0 1 2 1x3 2 1 0x2 1x3 2 1x3 0 1 3x7 1x2 3x7 1x2 3x7 1 2 3x7 2 1 3x3 10 3x3 1x2 3x7 1x2 3x7 1 2 3x7 2 1 3x7 1 0 1 2 1x3 2 1 0x100"
+}

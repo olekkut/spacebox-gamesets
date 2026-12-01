@@ -1,0 +1,20 @@
+{
+  "common": {
+    "ok": "ОК",
+    "cancel": "Отмена",
+    "back": "Назад",
+    "save": "Сохранить",
+    "close": "Закрыть",
+    "delete": "Удалить",
+    "reset": "Сбросить",
+    "duration": {
+      "days": "{0} д",
+      "days_hours": "{0} д {1} ч",
+      "hours": "{0} ч",
+      "hours_minutes": "{0} ч {1} мин",
+      "minutes": "{0} мин",
+      "hours_minutes_padded": "{0} ч {1:00} мин",
+      "minutes_seconds": "{0} мин {1:00} с"
+    }
+  }
+}

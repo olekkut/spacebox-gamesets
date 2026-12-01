@@ -1,0 +1,24 @@
+{
+  "ID": "light_rock_polished",
+  "Name": "Polished Light Rock",
+  "Description": "Smooth polished rock slab",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "lightRockPolished"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

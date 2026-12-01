@@ -1,0 +1,23 @@
+{
+  "ID": "dense_ice_rock_tiles",
+  "Name": "Dense Ice Rock Tiles",
+  "Description": "Rock tiles for floors and walls",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 11,
+  "Textures": {
+    "Active": {
+      "All": "denseIceRockTiles"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "ID": "concrete_ribbed",
+  "Name": "Ribbed Concrete",
+  "Description": "Concrete with deep vertical ribs that throw hard shadows",
+  "Category": "building",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 40,
+  "Textures": {
+    "Active": {
+      "All": "concreteRibbed"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

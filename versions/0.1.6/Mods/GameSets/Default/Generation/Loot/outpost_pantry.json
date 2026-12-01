@@ -1,0 +1,8 @@
+[
+  {"ID": "water", "Probability": 100, "MinCount": 1, "MaxCount": 3},
+  {"ID": "ration_pack", "Probability": 75, "MinCount": 1, "MaxCount": 3},
+  {"ID": "beer", "Probability": 50, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 40, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "ice_shard", "Weight": 5, "MinCount": 2, "MaxCount": 6}, {"ID": "med_kit", "Weight": 2, "MinCount": 1, "MaxCount": 1}, {"ID": "compressed_oxygen", "Weight": 3, "MinCount": 1, "MaxCount": 1}]},
+  {"ID": "used_can", "Probability": 60, "MinCount": 1, "MaxCount": 4},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "coolant_canister", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}]}
+]

@@ -1,0 +1,24 @@
+{
+  "ID": "heavy_rock_bricks",
+  "Name": "Heavy Rock Bricks",
+  "Description": "Rock bricks for asteroid bases",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 5,
+  "Mass": 10,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "heavyRockBricks"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

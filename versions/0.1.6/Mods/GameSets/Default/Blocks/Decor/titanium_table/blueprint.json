@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "titanium_table",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "titanium_panels",
+      "Quantity": 1
+    },
+    {
+      "Item": "titanium_ingot",
+      "Quantity": 1
+    }
+  ]
+}

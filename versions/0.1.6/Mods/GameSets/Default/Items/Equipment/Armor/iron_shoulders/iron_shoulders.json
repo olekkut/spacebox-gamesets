@@ -1,0 +1,17 @@
+{
+  "ID": "iron_shoulders",
+  "Type": "equipment",
+  "Slot": "Shoulders",
+  "Health": 4,
+  "ExplosionProtection": 6,
+  "ShotProtection": 6,
+  "Name": "Iron Shoulders Armor",
+  "Description": "Sturdy iron armor",
+  "Category": "armor",
+  "Sprite": "iron_shoulders",
+  "MaxStack": 1,
+  "Durability": 168,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_shoulders.obj",
+  "ArmorTexture": "Models/Armor/armor_iron.png"
+}

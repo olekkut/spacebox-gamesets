@@ -1,0 +1,41 @@
+{
+  "ID": "ship_console_large",
+  "Name": "Large Ship Console",
+  "Description": "Wide pilot seat with many more key groups. Flies the ship and fires bound blocks",
+  "Type": "shipconsole",
+  "Console": {
+    "Buttons": 12,
+    "Power": 25,
+    "Weapons": false,
+    "Flight": true
+  },
+  "Size": {
+    "x": 2,
+    "y": 1,
+    "z": 1
+  },
+  "Category": "ships",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 7,
+  "Textures": {
+    "Active": {
+      "All": "shipConsoleWalls",
+      "Up": "shipConsoleLargeTop",
+      "Down": "shipConsoleBottom",
+      "Forward": "shipConsoleLargeWalls",
+      "Back": "shipConsoleLargeWalls"
+    },
+    "Inactive": {
+      "All": "shipConsoleWallsOff",
+      "Up": "shipConsoleLargeTopOff",
+      "Down": "shipConsoleBottomOff",
+      "Forward": "shipConsoleLargeWallsOff",
+      "Back": "shipConsoleLargeWallsOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

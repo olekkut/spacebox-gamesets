@@ -1,0 +1,11 @@
+{
+  "ID": "swarm_egg_spawner",
+  "Name": "Swarm Egg",
+  "Description": "Use it on a wall to plant a swarm egg",
+  "Type": "mob_spawner",
+  "Sprite": "swarmEggSpawner",
+  "Mob": "swarm_egg",
+  "UseCooldown": 0.5,
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

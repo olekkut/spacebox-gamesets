@@ -1,0 +1,21 @@
+{
+  "ID": "iron_stairs",
+  "Name": "Iron Stairs",
+  "Description": "Steps of riveted iron plate to walk up in gravity",
+  "Category": "building",
+  "Model": "stairs",
+  "Rotatable": true,
+  "Upright": true,
+  "Steps": true,
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 30,
+  "Textures": {
+    "Active": {
+      "All": "ironMedium"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy"
+  }
+}

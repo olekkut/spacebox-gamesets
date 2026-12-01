@@ -1,0 +1,17 @@
+{
+  "ID": "chitin_boots",
+  "Type": "equipment",
+  "Slot": "Boots",
+  "Health": 2,
+  "ExplosionProtection": 2,
+  "ShotProtection": 3,
+  "Name": "Chitin Boots",
+  "Description": "Light shell armor that soaks up blasts",
+  "Category": "armor",
+  "Sprite": "chitin_boots",
+  "MaxStack": 1,
+  "Durability": 66,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_boots.obj",
+  "ArmorTexture": "Models/Armor/armor_chitin.png"
+}

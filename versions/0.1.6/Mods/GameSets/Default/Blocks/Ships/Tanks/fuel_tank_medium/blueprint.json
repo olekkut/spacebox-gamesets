@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "fuel_tank_medium",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "aluminium_panels",
+      "Quantity": 7
+    },
+    {
+      "Item": "glass",
+      "Quantity": 2
+    },
+    {
+      "Item": "plastic",
+      "Quantity": 2
+    }
+  ]
+}

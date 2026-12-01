@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "armored_iron_crate",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "basic_iron_crate",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_panels",
+      "Quantity": 6
+    }
+  ]
+}

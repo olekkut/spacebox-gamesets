@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "gyroscope_standard",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "gyroscope_light",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_panels",
+      "Quantity": 6
+    },
+    {
+      "Item": "energy_cell",
+      "Quantity": 2
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    }
+  ]
+}

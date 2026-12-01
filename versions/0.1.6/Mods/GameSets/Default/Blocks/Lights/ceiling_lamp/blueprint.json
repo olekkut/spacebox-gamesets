@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "ceiling_lamp",
+    "Quantity": 2
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 1
+    },
+    {
+      "Item": "glass",
+      "Quantity": 1
+    },
+    {
+      "Item": "energy_cell",
+      "Quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "parasite_repellent",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_ingot",
+      "Quantity": 6
+    },
+    {
+      "Item": "glowing_gland",
+      "Quantity": 2
+    },
+    {
+      "Item": "digestive_sac",
+      "Quantity": 2
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    }
+  ]
+}

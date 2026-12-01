@@ -1,0 +1,36 @@
+{
+  "ID": "enhanced_assembler",
+  "Name": "Enhanced Assembler",
+  "Description": "A faster assembler",
+  "Type": "assembler",
+  "Category": "logistics",
+  "Mass": 2,
+  "Durability": 10,
+  "Assembler": {
+    "CraftTime": 2.0,
+    "Power": 30,
+    "InputSlots": 8,
+    "OutputSlots": 4
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "enhancedAssemblerSide",
+      "Up": "enhancedAssemblerTop",
+      "Down": "bottom"
+    },
+    "Inactive": {
+      "All": "enhancedAssemblerSideOff",
+      "Up": "enhancedAssemblerTop",
+      "Down": "bottom"
+    }
+  },
+  "Sounds": {
+    "Working": "disassemblerLoop",
+    "Finished": "disassemblerDone"
+  }
+}

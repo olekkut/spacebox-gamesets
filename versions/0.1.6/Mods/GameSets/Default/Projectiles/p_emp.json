@@ -1,0 +1,28 @@
+{
+    "Speed": 28,
+    "MaxTravelDistance": 40,
+    "Length": 0.9,
+    "Thickness": 0.16,
+    "Color": {
+        "r": 90,
+        "g": 200,
+        "b": 255
+    },
+    "Damage": 4,
+    "DamageBlocks": 0,
+    "Penetration": 0,
+    "RicochetAngle": 0,
+    "PossibleRicochets": 0,
+    "MaximumBlocksCanDestroy": 1,
+    "DropBlock": false,
+    "ImpactSphere": true,
+    "ImpactExplosionRadius": 0,
+    "ImpactSound": "empImpact",
+    "Emp": {
+        "StunSeconds": 4,
+        "NetworkMinSeconds": 4,
+        "NetworkMaxSeconds": 7,
+        "PlayerPowerDrain": 35,
+        "PlayerJamSeconds": 4
+    }
+}

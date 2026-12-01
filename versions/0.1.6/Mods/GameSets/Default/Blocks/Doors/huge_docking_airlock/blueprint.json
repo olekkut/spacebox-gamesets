@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "huge_docking_airlock",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 22
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 3
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "ore_sense_injector",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "swarm_needle_spine",
+      "Quantity": 1
+    },
+    {
+      "Item": "digestive_sac",
+      "Quantity": 1
+    },
+    {
+      "Item": "glowing_gland",
+      "Quantity": 1
+    },
+    {
+      "Item": "glass",
+      "Quantity": 1
+    }
+  ]
+}

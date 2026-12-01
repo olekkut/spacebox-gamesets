@@ -1,0 +1,13 @@
+{
+  "ID": "ration_pack",
+  "Name": "Ration Pack",
+  "Description": "Foil-wrapped food ration that heals a little",
+  "Sprite": "ration_pack",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "use",
+  "UseCooldown": 1,
+  "HealAmount": 20,
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

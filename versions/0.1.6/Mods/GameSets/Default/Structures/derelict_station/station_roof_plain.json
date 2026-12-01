@@ -1,0 +1,24 @@
+{
+  "Id": "station_roof_plain",
+  "Size": [
+    17,
+    6,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "light_red",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Blocks": "0x18 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x15 0x18 1 .x287 1 .x1156"
+}

@@ -1,0 +1,20 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "back": "Back",
+    "save": "Save",
+    "close": "Close",
+    "delete": "Delete",
+    "reset": "Reset",
+    "duration": {
+      "days": "{0}d",
+      "days_hours": "{0}d {1}h",
+      "hours": "{0}h",
+      "hours_minutes": "{0}h {1}m",
+      "minutes": "{0}m",
+      "hours_minutes_padded": "{0}h {1:00}m",
+      "minutes_seconds": "{0}m {1:00}s"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ID": "thulium_drill",
+  "Name": "Thulium Drill",
+  "Description": "A rare high-end drill with a thulium bit. Mines what a titanium drill mines, a bit faster",
+  "Type": "drill",
+  "Category": "drills",
+  "Sprite": "thulium_drill",
+  "MaxStack": 1,
+  "Durability": 7000,
+  "RepairMaterials": [
+    { "Item": "thulium_ingot", "Quantity": 3 },
+    { "Item": "titanium_ingot", "Quantity": 2 },
+    { "Item": "titanium_drill_bit", "Quantity": 2 },
+    { "Item": "microchip", "Quantity": 1 }
+  ],
+  "PowerUsage": 3,
+  "ModelDepth": 3,
+  "Range": 6,
+  "Tier": 5,
+  "Damage": 17,
+  "DrillColor": {
+    "r": 222,
+    "g": 206,
+    "b": 120
+  }
+}

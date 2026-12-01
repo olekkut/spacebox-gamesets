@@ -1,0 +1,99 @@
+{
+  "net": {
+    "address": {
+      "empty": "Enter a server address",
+      "invalid": "The address is not valid",
+      "port_range": "Port must be between 1 and {0}"
+    },
+    "auth": {
+      "invalid_account": "Could not create the account",
+      "locked_out": "Too many wrong passwords, try again in a few minutes",
+      "name_taken": "Name is already taken",
+      "password_long": "The password can have at most {0} characters",
+      "password_short": "The password needs at least {0} characters",
+      "passwords_differ": "The passwords do not match",
+      "reserved_name": "This name belongs to a server admin. Create its account from the server's local network first",
+      "timed_out": "Login timed out",
+      "too_many_attempts": "Too many wrong passwords",
+      "wrong_password": "Wrong password"
+    },
+    "connect": {
+      "checking_gameset": "Checking GameSet",
+      "connecting": "Connecting to {0}:{1}",
+      "connecting_hidden": "Connecting to the server",
+      "create_account": "Create an account on this server",
+      "downloading_gameset": "Downloading GameSet from the server",
+      "failed_title": "Connection failed",
+      "gameset_ready": "GameSet ready",
+      "joined_world": "Joined world '{0}'",
+      "joining_as": "Connected, joining as {0}",
+      "loading_world": "Loading world",
+      "lost_while_loading": "Lost the connection to the server while loading",
+      "password_required": "The server asks for your password",
+      "quick_join": "Joining {0}:{1}",
+      "server_restarting": "The server is restarting, reconnecting...",
+      "server_starting": "The server is starting, please wait...",
+      "start_failed": "Could not start the connection",
+      "still_starting": "Still starting, trying again ({0}/{1})"
+    },
+    "disconnect": {
+      "connection_failed": "Could not reach the server",
+      "disconnected": "Disconnected",
+      "host_unreachable": "Server is unreachable",
+      "invalid_protocol": "Invalid protocol (different game version)",
+      "network_unreachable": "Network is unreachable",
+      "peer_not_found": "Server was not found",
+      "peer_to_peer": "Peer to peer connection",
+      "reconnect": "Reconnected from another place",
+      "rejected": "Connection rejected by the server (wrong game version or server is full)",
+      "remote_close": "The server closed the connection",
+      "server_restarting": "The server is restarting",
+      "server_stopped": "The server was stopped",
+      "timeout": "Connection timed out",
+      "title": "Disconnected",
+      "unknown_host": "Unknown host"
+    },
+    "duration": {
+      "days": "{0}d",
+      "days_hours": "{0}d {1}h",
+      "hours": "{0}h",
+      "hours_minutes": "{0}h {1}m",
+      "minutes": "{0}m",
+      "under_minute": "less than a minute"
+    },
+    "join": {
+      "not_whitelisted": "You are not on the whitelist of this server",
+      "save_being_edited": "The server is updating your saved data, join again in a few seconds",
+      "server_full": "The server is full",
+      "version_differs": "The server runs version {0}, you have {1}. Both need the same game version.",
+      "version_mismatch": "Version mismatch: server {0}, client {1}"
+    },
+    "kick": {
+      "connected_again": "You connected again from another window",
+      "inventory_out_of_sync": "Inventory out of sync, please join again",
+      "join_timed_out": "Join timed out",
+      "player_deleted": "Your player data on this server was deleted",
+      "too_many_connections": "Too many connections from your address"
+    },
+    "password": {
+      "changed": "Password changed",
+      "enter_current": "Enter your current password",
+      "expired": "The password change expired, try again",
+      "failed": "Could not change the password",
+      "new_differ": "The new passwords do not match",
+      "no_account": "There is no account with this name",
+      "no_accounts": "This server has no player accounts",
+      "same_as_current": "The new password is the same as the current one",
+      "too_fast": "Wait a moment before trying again",
+      "wait_answer": "Wait for the server's answer",
+      "wrong_current": "The current password is wrong"
+    },
+    "moderation": {
+      "banned": "You are banned from this server",
+      "banned_for": "You are banned from this server for {0} more",
+      "kicked": "You were kicked from the server",
+      "kicked_for": "You were kicked from the server: {0}",
+      "with_reason": "{0}. Reason: {1}"
+    }
+  }
+}

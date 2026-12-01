@@ -1,0 +1,29 @@
+{
+  "keys": {
+    "leftcontrol": "Ctrl",
+    "rightcontrol": "Правый Ctrl",
+    "leftshift": "Shift",
+    "rightshift": "Правый Shift",
+    "leftalt": "Alt",
+    "rightalt": "Правый Alt",
+    "escape": "Esc",
+    "enter": "Enter",
+    "tab": "Tab",
+    "space": "Пробел",
+    "backspace": "Backspace",
+    "delete": "Delete",
+    "insert": "Insert",
+    "home": "Home",
+    "end": "End",
+    "pageup": "PageUp",
+    "pagedown": "PageDown",
+    "up": "Вверх",
+    "down": "Вниз",
+    "left": "Влево",
+    "right": "Вправо",
+    "capslock": "Caps Lock",
+    "printscreen": "Print Screen",
+    "pause": "Pause",
+    "menu": "Menu"
+  }
+}

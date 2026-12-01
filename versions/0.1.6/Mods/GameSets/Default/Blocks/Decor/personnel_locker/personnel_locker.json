@@ -1,0 +1,39 @@
+{
+  "ID": "personnel_locker",
+  "Name": "Personnel Locker",
+  "Description": "Tall steel locker for the crew's personal things",
+  "Type": "modular",
+  "Components": [
+    "storage"
+  ],
+  "Category": "storage",
+  "TextureFit": true,
+  "Size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "PowerToDrill": 2,
+  "Mass": 5,
+  "Durability": 11,
+  "StorageSize": {
+    "x": 3,
+    "y": 3
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "personnelLockerSide",
+      "Forward": "personnelLockerFront",
+      "Up": "personnelLockerTop",
+      "Down": "personnelLockerTop"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

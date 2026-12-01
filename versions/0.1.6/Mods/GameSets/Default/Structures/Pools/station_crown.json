@@ -1,0 +1,13 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_crown_bridge",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_crown_observatory",
+      "Weight": 1
+    }
+  ],
+  "Fallback": "station_crown_hatch"
+}

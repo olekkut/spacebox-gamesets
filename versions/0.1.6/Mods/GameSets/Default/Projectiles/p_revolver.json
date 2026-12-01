@@ -1,0 +1,16 @@
+{
+    "Speed": 20,
+    "MaxTravelDistance": 60,
+    "Length": 0.5,
+    "Thickness": 0.06,
+    "Color": {
+        "r": 255,
+        "g": 190,
+        "b": 110
+    },
+    "Damage": 5,
+    "DamageBlocks": 3,
+    "Penetration": 4,
+    "RicochetAngle": 30,
+    "PossibleRicochets": 2
+}

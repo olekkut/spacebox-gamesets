@@ -1,0 +1,33 @@
+{
+  "ID": "cobalt_mining_bomb",
+  "Name": "Cobalt Mining Bomb",
+  "Description": "Blows a small hole when shot. Handy for mining",
+  "Type": "explosive",
+  "Explosive": {
+    "Radius": 3,
+    "Penetration": 10,
+    "Damage": 30,
+    "DamageFalloff": true,
+    "PushStrength": 15,
+    "PushRadiusMultiplier": 2,
+    "ChainDelay": 0.15,
+    "DropBlocks": true,
+    "OreDropChance": 1,
+    "RockDropChance": 0.25,
+    "DestroyStorageItems": false
+  },
+  "Category": "explosives",
+  "Mass": 8,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "cobaltMiningBombSide",
+      "Up": "cobaltMiningBombTop",
+      "Down": "cobaltMiningBombTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"Probability": 100, "MinRolls": 2, "MaxRolls": 4, "Pick": [{"ID": "iron_ore", "Weight": 12, "MinCount": 4, "MaxCount": 16}, {"ID": "aluminium_ore", "Weight": 12, "MinCount": 4, "MaxCount": 16}, {"ID": "cobalt_dust", "Weight": 6, "MinCount": 2, "MaxCount": 8}, {"ID": "iron_ingot", "Weight": 10, "MinCount": 2, "MaxCount": 8}, {"ID": "aluminium_ingot", "Weight": 10, "MinCount": 2, "MaxCount": 8}, {"ID": "titanium_ore", "Weight": 4, "MinCount": 2, "MaxCount": 6}, {"ID": "sand", "Weight": 5, "MinCount": 4, "MaxCount": 12}, {"ID": "ice_shard", "Weight": 4, "MinCount": 2, "MaxCount": 8}, {"ID": "ration_pack", "Weight": 4, "MinCount": 1, "MaxCount": 3}]},
+  {"ID": "used_can", "Probability": 30, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "bent_hull_plate", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "coolant_canister", "Weight": 8, "MinCount": 1, "MaxCount": 2}]}
+]

@@ -1,0 +1,13 @@
+{
+  "ID": "picture_star_angler",
+  "Name": "Star Angler",
+  "Description": "A picture to hang in a picture frame",
+  "Type": "picture",
+  "Category": "pictures",
+  "Sprite": "picture_star_angler",
+  "Picture": "Pictures/star_angler.png",
+  "Width": 2,
+  "Height": 1,
+  "MaxStack": 1,
+  "ModelDepth": 1.0
+}

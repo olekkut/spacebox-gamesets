@@ -1,0 +1,9 @@
+{
+  "ID": "cracked_power_cell",
+  "Name": "Cracked Power Cell",
+  "Description": "A dead power cell with a cracked casing",
+  "Sprite": "cracked_power_cell",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

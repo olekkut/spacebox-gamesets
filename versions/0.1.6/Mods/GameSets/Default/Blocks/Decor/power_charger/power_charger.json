@@ -1,0 +1,35 @@
+{
+  "ID": "power_charger",
+  "Name": "Power Charger",
+  "Description": "Wall station that recharges your suit energy while you hold the use key on it. It goes dark when its supply runs out",
+  "Type": "charger",
+  "Category": "decor",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "chargerSide",
+      "Up": "powerChargerOn",
+      "Down": "chargerBack"
+    },
+    "Inactive": {
+      "All": "chargerSide",
+      "Up": "powerChargerOff",
+      "Down": "chargerBack"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  },
+  "Drop": "iron_panels",
+  "DropQuantity": 1,
+  "Charger": {
+    "Resource": "power",
+    "Capacity": 100,
+    "Rate": 20,
+    "StartSound": "chargerHealthStart",
+    "ChargeSound": "chargerHealthLoop",
+    "EmptySound": "chargerDeny"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 3, "Pick": [{"ID": "energy_cell", "Weight": 20, "MinCount": 1, "MaxCount": 3}, {"ID": "iron_panels", "Weight": 12, "MinCount": 2, "MaxCount": 5}, {"ID": "aluminium_panels", "Weight": 12, "MinCount": 2, "MaxCount": 5}, {"ID": "microchip", "Weight": 8, "MinCount": 1, "MaxCount": 3}, {"ID": "cobalt_ingot", "Weight": 8, "MinCount": 2, "MaxCount": 5}, {"ID": "polymer_fiber", "Weight": 6, "MinCount": 1, "MaxCount": 3}, {"ID": "uranium_rods", "Weight": 2, "MinCount": 1, "MaxCount": 1}]},
+  {"Probability": 40, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "repair_tool", "Weight": 5}, {"ID": "thulium_energy_cell", "Weight": 3, "MinCount": 1, "MaxCount": 1}, {"ID": "iron_generator", "Weight": 2}, {"ID": "spotlight_small", "Weight": 4}, {"ID": "thulium_drill", "Weight": 1, "MaxPerStructure": 2}]},
+  {"ID": "used_can", "Probability": 30, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "broken_servo", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "burnt_wiring_bundle", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "coolant_canister", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "cracked_power_cell", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "damaged_circuit_board", "Weight": 5, "MinCount": 1, "MaxCount": 1}]},
+  {"ID": "powerful_cobalt_power_block", "Probability": 20, "MinCount": 1, "MaxCount": 1}
+]

@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "light_pink",
+    "Quantity": 2
+  },
+  "Ingredients": [
+    {
+      "Item": "light_white",
+      "Quantity": 2
+    },
+    {
+      "Item": "glass",
+      "Quantity": 1
+    },
+    {
+      "Item": "cobalt_dust",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_dust",
+      "Quantity": 1
+    }
+  ]
+}

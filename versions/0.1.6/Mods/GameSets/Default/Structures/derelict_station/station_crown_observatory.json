@@ -1,0 +1,91 @@
+{
+  "Id": "station_crown_observatory",
+  "Size": [
+    11,
+    14,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "ladder",
+      "Direction": "Left",
+      "Rotation": "Right"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "station_quarters",
+      "Chance": 55,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "armored_iron_crate",
+      "Direction": "Left",
+      "Loot": "station_armored"
+    },
+    {
+      "Block": "reinforced_window"
+    },
+    {
+      "Block": "flower_jar",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cactus_jar",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "picture_frame_iron_2x2",
+      "Direction": "Back",
+      "Rotation": "Half",
+      "Picture": "picture_spiral_galaxy"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "light_blue",
+      "Direction": "Down",
+      "Chance": 65,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "concrete"
+    },
+    {
+      "Block": "titanium_block_medium"
+    },
+    {
+      "Block": "light_red",
+      "Chance": 85,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_white",
+      "Chance": 90,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Blocks": "0x60 1 0x61 2x2 3 2x2 3 2x2 3 0 2 4x9 2x2 4x8 0 2 3 4x8 0 3 2 4x8 0 2x2 4x4 1 3 4x2 0 2 3 4x8 0 3 2 4x8 0 2x2 4x8 0 2 3 5 4x7 6 3 0 2x2 3 2x2 3 2x2 3 0x2 2x2 7 2x2 3 7 2 3 0 2 4x9 2x2 4x9 2 7 4x8 8 7 2 4x9 2x2 4x5 3 4x3 2 3 4x9 3 7 4x8 9 7 2 4x9 2 3 4x9 3 0 2x2 7 2x2 3 7 2 3 0x2 2x2 7 2x2 3 7 2 3 0 2 4x9 2x2 10 4x8 2 7 4x9 7 2 4x9 2x2 4x9 2 3 4x9 3 7 4x9 7 2 4x9 2 3 4x4 11 4x4 3 0 2x2 7 2x2 3 7 2 3 0x2 2x2 7 2x2 3 7 2 3 0 2 4x9 2x2 4x9 2 7 4x9 7 2 4x9 2x2 12 4x8 2 3 4x9 3 7 4x9 7 2 4x9 2 3 4x9 3 0 2x2 7 2x2 3 7 2 3 0x2 2x2 3 2x2 3 2x2 3 0 2 4x9 2x2 4x9 2 3 4x9 3 2 4x9 2x2 4x9 2 3 4x9 3 2 4x9 2x2 4 13 4x7 2 3 4x9 3 0 2x2 3 2x2 3 2x2 3 0x13 14x9 0x2 14x9 0x2 14x2 7 14x3 7 14x2 0x2 14x9 0x2 14x9 0x2 14x9 0x2 14x2 7 14x3 7 14x2 0x2 14x9 0x2 14x9 0x24 4x9 0x2 4x9 0x2 4x9 0x2 4x3 15 4x5 0x2 4x9 0x2 4x9 0x2 4x9 0x2 4x9 0x2 4x9 0x12 16 .x9 16 .x37 15 .x61 16 .x9 16 .x48 15 .x120 15 .x120 17 .x314"
+}

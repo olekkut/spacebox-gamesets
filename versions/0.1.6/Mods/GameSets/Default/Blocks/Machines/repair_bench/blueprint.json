@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "repair_bench",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "crafting_table",
+      "Quantity": 1
+    },
+    {
+      "Item": "repair_tool",
+      "Quantity": 1
+    }
+  ]
+}

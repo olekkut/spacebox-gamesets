@@ -1,0 +1,25 @@
+{
+  "ID": "dense_ice_rock_pillar",
+  "Name": "Dense Ice Rock Pillar",
+  "Description": "Fluted rock column",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 11,
+  "Textures": {
+    "Active": {
+      "All": "denseIceRockPillarSide",
+      "Up": "denseIceRockPillarTop",
+      "Down": "denseIceRockPillarTop"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

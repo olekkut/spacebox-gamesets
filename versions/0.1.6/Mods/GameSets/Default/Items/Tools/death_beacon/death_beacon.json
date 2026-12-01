@@ -1,0 +1,10 @@
+{
+  "ID": "death_beacon",
+  "Name": "Death Beacon",
+  "Description": "Keep it in your hotbar or inventory. When you die, it is used up and marks the spot with a red waypoint",
+  "Type": "death_beacon",
+  "Category": "tools",
+  "Sprite": "death_beacon",
+  "MaxStack": 8,
+  "ModelDepth": 2.0
+}

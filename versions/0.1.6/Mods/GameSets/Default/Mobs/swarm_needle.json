@@ -1,0 +1,61 @@
+{
+    "Id": "swarm_needle",
+    "Name": "Swarm Needle",
+    "Behaviour": "homing",
+    "Model": "Resources/Models/Mobs/swarm_needle.obj",
+    "Texture": "Resources/Textures/Mobs/swarm_needle.png",
+    "Scale": 1.0,
+    "Radius": 0.12,
+    "Health": 5,
+    "MinDamage": 8,
+    "MaxDamage": 14,
+    "Speed": 8,
+    "ChaseSpeed": 8,
+    "FleeSpeed": 0,
+    "TurnSpeed": 20,
+    "SightRange": 0,
+    "FieldOfView": 0,
+    "HearingRange": 0,
+    "ForgetTime": 0,
+    "Loot": "swarm_needle",
+    "IgnoresGravity": true,
+    "Solid": false,
+    "Animation": "mechanical",
+    "Homing": {
+        "LaunchSpeed": 3,
+        "Acceleration": 8,
+        "TurnRate": 100,
+        "TurnAcceleration": 160,
+        "HitDistance": 0.8,
+        "LifeTime": 8,
+        "ArmTime": 0.3,
+        "Knockback": 3,
+        "Spread": 1.2
+    },
+    "Sounds": {
+        "Alert": "swarmNeedleLaunch",
+        "Hurt": "swarmNeedleHurt",
+        "Death": "swarmNeedleDeath",
+        "Volume": 0.6
+    },
+    "AlertParticles": {
+        "Color": { "r": 170, "g": 84, "b": 204 },
+        "Count": 12,
+        "Speed": 1.2,
+        "Size": 0.05,
+        "Life": 0.4,
+        "Radius": 0.15
+    },
+    "DeathParticles": {
+        "Color": { "r": 196, "g": 126, "b": 224 },
+        "Count": 24,
+        "Speed": 2.6,
+        "Size": 0.06,
+        "Life": 0.5,
+        "Radius": 0.15
+    },
+    "Spawn": {
+        "Enabled": false,
+        "DespawnDistance": 128
+    }
+}

@@ -1,0 +1,272 @@
+{
+  "input": {
+    "pad": {
+      "up": "Cruceta arriba",
+      "right": "Cruceta derecha",
+      "down": "Cruceta abajo",
+      "left": "Cruceta izquierda",
+      "ls_up": "Stick izq. arriba",
+      "ls_down": "Stick izq. abajo",
+      "ls_left": "Stick izq. izquierda",
+      "ls_right": "Stick izq. derecha",
+      "rs_up": "Stick der. arriba",
+      "rs_down": "Stick der. abajo",
+      "rs_left": "Stick der. izquierda",
+      "rs_right": "Stick der. derecha",
+      "unknown": "Mando ?",
+      "xbox": {
+        "a": "A",
+        "b": "B",
+        "x": "X",
+        "y": "Y",
+        "lb": "LB",
+        "rb": "RB",
+        "lt": "LT",
+        "rt": "RT",
+        "back": "Vista",
+        "start": "Menú",
+        "guide": "Xbox",
+        "l3": "LS",
+        "r3": "RS"
+      },
+      "playstation": {
+        "a": "Equis",
+        "b": "Círculo",
+        "x": "Cuadrado",
+        "y": "Triángulo",
+        "lb": "L1",
+        "rb": "R1",
+        "l2": "L2",
+        "r2": "R2",
+        "back": "Share",
+        "start": "Options",
+        "guide": "PS",
+        "l3": "L3",
+        "r3": "R3"
+      }
+    },
+    "hotbar_next": {
+      "name": "Siguiente ranura de la barra"
+    },
+    "hotbar_prev": {
+      "name": "Ranura anterior de la barra"
+    },
+    "forward": {
+      "name": "Adelante"
+    },
+    "backward": {
+      "name": "Atrás"
+    },
+    "left": {
+      "name": "Izquierda"
+    },
+    "right": {
+      "name": "Derecha"
+    },
+    "up": {
+      "name": "Arriba"
+    },
+    "down": {
+      "name": "Abajo"
+    },
+    "crouch": {
+      "name": "Agacharse",
+      "description": "Agacharse al caminar con gravedad"
+    },
+    "slow_walk": {
+      "name": "Caminar / volar despacio",
+      "description": "Mientras lo mantienes: camina despacio y en silencio con gravedad, vuela despacio sin gravedad"
+    },
+    "rollLeft": {
+      "name": "Rotar / asomarse a la izq.",
+      "description": "Sin gravedad rota la vista; con gravedad inclina la cámara para asomarte por una esquina"
+    },
+    "rollRight": {
+      "name": "Rotar / asomarse a la der.",
+      "description": "Sin gravedad rota la vista; con gravedad inclina la cámara para asomarte por una esquina"
+    },
+    "ship_dampeners": {
+      "name": "Amortiguadores inerciales",
+      "description": "Activa o desactiva los amortiguadores inerciales de la nave que pilotas"
+    },
+    "sprint": {
+      "name": "Correr",
+      "description": "Moverse más rápido"
+    },
+    "use": {
+      "name": "Usar",
+      "description": "Interactuar con bloques"
+    },
+    "use_alt": {
+      "name": "Uso alternativo",
+      "description": "Mantén pulsado al usar un bloque para su segunda función, como abrir el surtido de una máquina expendedora"
+    },
+    "block_place": {
+      "name": "Colocar bloque",
+      "description": "Colocar el bloque seleccionado"
+    },
+    "block_destroy": {
+      "name": "Destruir bloque",
+      "description": "Destruir el bloque seleccionado"
+    },
+    "block_rotate": {
+      "name": "Girar bloque",
+      "description": "Girar el bloque seleccionado"
+    },
+    "block_turn": {
+      "name": "Voltear bloque",
+      "description": "Orienta el bloque en la mano hacia el siguiente lado; R lo gira y la orientación se mantiene para los siguientes bloques"
+    },
+    "block_rotation_reset": {
+      "name": "Orientación automática del bloque",
+      "description": "Olvida la orientación elegida: los bloques vuelven a orientarse según la superficie y tu vista"
+    },
+    "magnet": {
+      "name": "Imán de bloques",
+      "description": "Modo imán al construir"
+    },
+    "shoot": {
+      "name": "Disparar",
+      "description": "Disparar con el arma"
+    },
+    "zoom": {
+      "name": "Zoom de cámara",
+      "description": "Mantén pulsado para acercar la vista"
+    },
+    "ping": {
+      "name": "Marcar",
+      "description": "Marca el lugar al que miras para los jugadores cercanos"
+    },
+    "flashlight": {
+      "name": "Linterna",
+      "description": "Encender/apagar"
+    },
+    "inventory": {
+      "name": "Inventario",
+      "description": "Abrir/cerrar el inventario"
+    },
+    "drop_item": {
+      "name": "Soltar objeto",
+      "description": "(de la mano)"
+    },
+    "storage_item_quick_transfer": {
+      "name": "Transferir objeto",
+      "description": "Transferencia rápida de objetos entre almacenes"
+    },
+    "storage_item_delete": {
+      "name": "Eliminar objeto",
+      "description": "Eliminar un objeto del almacén"
+    },
+    "chat": {
+      "name": "Chat",
+      "description": "Abrir el chat"
+    },
+    "chat_command": {
+      "name": "Comando de chat",
+      "description": "Abrir el chat con / para un comando"
+    },
+    "hotbar_1": {
+      "name": "Ranura 1 de la barra"
+    },
+    "hotbar_2": {
+      "name": "Ranura 2 de la barra"
+    },
+    "hotbar_3": {
+      "name": "Ranura 3 de la barra"
+    },
+    "hotbar_4": {
+      "name": "Ranura 4 de la barra"
+    },
+    "hotbar_5": {
+      "name": "Ranura 5 de la barra"
+    },
+    "hotbar_6": {
+      "name": "Ranura 6 de la barra"
+    },
+    "hotbar_7": {
+      "name": "Ranura 7 de la barra"
+    },
+    "hotbar_8": {
+      "name": "Ranura 8 de la barra"
+    },
+    "hotbar_9": {
+      "name": "Ranura 9 de la barra"
+    },
+    "hotbar_10": {
+      "name": "Ranura 10 de la barra"
+    },
+    "drop_stack": {
+      "name": "Soltar pila",
+      "description": "Mantén pulsado al soltar para soltar toda la pila"
+    },
+    "split_stack": {
+      "name": "Dividir pila",
+      "description": "Mantén pulsado y haz clic en una ranura para dividir la pila a la mitad"
+    },
+    "half_stack": {
+      "name": "Media pila",
+      "description": "Mantén pulsado y haz clic en el inventario creativo para tomar media pila"
+    },
+    "inputOverlay": {
+      "name": "Indicador de controles",
+      "description": "Indicador de controles"
+    },
+    "ships": {
+      "name": "Naves",
+      "description": "Abre la biblioteca de naves para colocar naves exportadas (creativo)"
+    },
+    "camera_view": {
+      "name": "Vista de cámara",
+      "description": "Cambia entre primera persona, vista desde atrás y desde delante del jugador"
+    },
+    "waypoints": {
+      "name": "Puntos de ruta",
+      "description": "Abre la lista de puntos de ruta"
+    },
+    "tutorial": {
+      "name": "Panel del tutorial",
+      "description": "Muestra u oculta las tareas del tutorial"
+    },
+    "ship_place_yaw_left": {
+      "name": "Girar nave a la izq.",
+      "description": "Gira a la izquierda la nave que estás colocando"
+    },
+    "ship_place_yaw_right": {
+      "name": "Girar nave a la der.",
+      "description": "Gira a la derecha la nave que estás colocando"
+    },
+    "ship_place_pitch_up": {
+      "name": "Inclinar nave arriba",
+      "description": "Inclina hacia arriba el morro de la nave que estás colocando"
+    },
+    "ship_place_pitch_down": {
+      "name": "Inclinar nave abajo",
+      "description": "Inclina hacia abajo el morro de la nave que estás colocando"
+    },
+    "ship_place_roll_left": {
+      "name": "Rotar nave a la izq.",
+      "description": "Rota a la izquierda la nave que estás colocando"
+    },
+    "ship_place_roll_right": {
+      "name": "Rotar nave a la der.",
+      "description": "Rota a la derecha la nave que estás colocando"
+    },
+    "ship_place_fine": {
+      "name": "Giro fino",
+      "description": "Mantén para girar en pasos pequeños"
+    },
+    "ship_place_align": {
+      "name": "Alinear nave",
+      "description": "Vuelve a alinear la nave con tu vista"
+    },
+    "category": {
+      "general": "General",
+      "movement": "Movimiento",
+      "interactions": "Interacción",
+      "inventory": "Inventario",
+      "other": "Otros",
+      "ship_placement": "Colocación de naves",
+      "default": "Predeterminado"
+    }
+  }
+}

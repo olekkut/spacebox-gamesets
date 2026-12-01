@@ -1,0 +1,157 @@
+{
+  "Id": "outpost_quarters",
+  "Size": [
+    16,
+    6,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "light_rock_tiles",
+      "Chance": 96,
+      "Otherwise": "light_rock"
+    },
+    {
+      "Block": "medium_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "light_rock_bricks",
+      "Chance": 90,
+      "Otherwise": "light_rock"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "bed",
+      "Direction": "Up",
+      "Rotation": "Left"
+    },
+    {
+      "Block": "aluminium_block_heavy"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "outpost_quarters",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "medium_rock_bricks",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_medium",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_medium"
+    },
+    {
+      "Block": "medium_rock",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "heavy_rock",
+      "Chance": 25,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_table"
+    },
+    {
+      "Block": "aluminium_block_light",
+      "Chance": 75,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "flower_jar",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cactus_jar",
+      "Chance": 45,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "aluminium_block_light"
+    },
+    {
+      "Block": "picture_frame_iron_1x1",
+      "Direction": "Left",
+      "Rotation": "Right",
+      "Picture": "picture_retro_cactus"
+    },
+    {
+      "Block": "aluminium_block_heavy",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "picture_frame_iron_2x1",
+      "Direction": "Left",
+      "Rotation": "Right",
+      "Picture": "picture_twin_moons"
+    },
+    {
+      "Block": "light_yellow",
+      "Direction": "Down",
+      "Chance": 65,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 55,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_rock_polished",
+      "Chance": 85,
+      "Otherwise": "light_rock"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "iron_chair",
+      "Direction": "Up",
+      "Rotation": "Left",
+      "Chance": 90,
+      "Otherwise": "air"
+    }
+  ],
+  "Blocks": ".x4 0x12 .x4 0x12 .x4 0x12 1x4 0x12 1x4 0x12 2x4 0x12 1x4 0x12 1x4 0x12 .x4 0x12 .x4 0x12 .x4 0x12 .x4 3x12 .x4 3 4 5 4 6 4 5 4 6 4 7 3 .x4 3 4x10 3 8 9 8x2 3 4x9 7 3 10 4x2 10x3 4x2 11 4x3 12 30 13 3 29 4x3 29 4x8 14 13 3 10 4x2 10x3 4x7 30 13 3 8 9 8x2 3 4x9 7 3 .x4 3 4x10 3 .x4 3 4 5 4 6 4 5 4 6 4 7 3 .x4 3x12 .x4 3x12 .x4 3 4x3 6 4x3 6 4x2 3 .x4 3 4x3 15 4x3 16 4x2 3 8 9 8x2 3 4x10 3 10 4x2 10x3 4x9 3 4x14 17 3 10 4x2 10x3 4x8 18 3 8 9 8x2 3 4x10 3 .x4 3 4x3 19 4x3 20 4x2 3 .x4 3 4x3 6 4x3 6 4x2 3 .x4 3x12 .x4 3x12 .x4 3 4 5 4 6 4 5 4 6 4x2 3 .x4 3 4x10 3 8 9 8x2 3 4x9 21 22 10 4x2 10x3 4x9 3 4 10 4 10 4 10 4x9 3 10 4x2 10x3 4x8 23 22 8 9 8x2 3 4x10 3 .x4 3 4x10 3 .x4 3 4 5 4 6 4 5 4 6 4x2 3 .x4 3x12 .x4 3x12 .x4 3 4x10 3 .x4 3 4x10 3 8 24 8x2 3 4x10 3 10 24 8 10x3 4x8 25 22 4 24 8 10 4 10 4x2 26 4x3 27 4x2 22 10 24 8 10x3 4x9 3 8 24 8x2 3 4x10 3 .x4 3 4x10 3 .x4 3 4x10 3 .x4 3x12 .x4 28x12 .x4 28x12 .x4 28x12 .x4 28x12 .x4 10 28x11 10 .x3 10 28x11 .x4 10 28x11 .x4 28x12 .x4 28x12 .x4 28x12 .x4 28x12"
+}

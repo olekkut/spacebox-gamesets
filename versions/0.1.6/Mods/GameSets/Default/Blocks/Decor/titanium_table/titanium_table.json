@@ -1,0 +1,18 @@
+{
+  "ID": "titanium_table",
+  "Name": "Titanium Table",
+  "Description": "A simple table with one central leg",
+  "Category": "decor",
+  "Model": "table",
+  "PowerToDrill": 1,
+  "Mass": 3,
+  "Durability": 12,
+  "Textures": {
+    "Active": {
+      "All": "titaniumTable"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ID": "light_orange",
+  "Name": "Ember Wall Torch",
+  "Description": "Wall light with an orange glow",
+  "Category": "lights",
+  "Model": "torch",
+  "LightColor": {
+    "r": 255,
+    "g": 106,
+    "b": 0
+  },
+  "Textures": {
+    "Active": {
+      "All": "torchOrange",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    },
+    "Inactive": {
+      "All": "torchOrangeOff",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

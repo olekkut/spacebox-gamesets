@@ -1,0 +1,26 @@
+{
+  "ID": "ice_rock_pillar",
+  "Name": "Icy Rock Pillar",
+  "Description": "Fluted rock column",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 9,
+  "Textures": {
+    "Active": {
+      "All": "iceRockPillarSide",
+      "Up": "iceRockPillarTop",
+      "Down": "iceRockPillarTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

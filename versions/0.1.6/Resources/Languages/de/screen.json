@@ -1,0 +1,87 @@
+{
+  "screen": {
+    "controls": {
+      "title": "STEUERUNG",
+      "close_hint": "[{0}] schließen",
+      "debug_category": "Debug",
+      "other_category": "Sonstiges",
+      "debug": {
+        "console": "Konsole",
+        "show_fps": "FPS anzeigen",
+        "visual_debug": "Visuelles Debugging",
+        "fps_limiter_off": "FPS-Begrenzung aus",
+        "hide_interface": "Oberfläche ausblenden",
+        "ui_debugger": "UI-Debugger",
+        "render_views": "Render-Debugansichten",
+        "fullscreen": "Vollbild",
+        "screenshot": "Screenshot",
+        "close_game": "Spiel schließen"
+      }
+    },
+    "death": {
+      "title": "DU BIST GESTORBEN",
+      "respawn": "Wiederbeleben",
+      "reconstruct": "Aus DNA rekonstruieren",
+      "hardcore_title": "SPIEL VORBEI",
+      "hardcore_summary": "Hardcore: Diese Welt ist für immer verloren.\nÜberlebt: {0}, {1} Blöcke abgebaut, {2} Gegenstände hergestellt.",
+      "main_menu": "Hauptmenü",
+      "cause": {
+        "recoil": "Vom Rückstoß der eigenen Waffe getötet",
+        "mob_shot": "Von einer Sicherheitsdrohne abgeschossen",
+        "ram": "Mit voller Geschwindigkeit in jemanden gekracht",
+        "asteroid_crash": "Mit voller Geschwindigkeit gegen einen Asteroiden geprallt",
+        "ship_crash": "Mit voller Geschwindigkeit gegen ein Schiff oder eine Station geprallt",
+        "health_crafting": "Zu viel eigene Gesundheit fürs Herstellen geopfert",
+        "power_explosion": "Von einem explodierenden Energieblock zerfetzt",
+        "tank_explosion": "Von einem explodierenden Tank zerfetzt",
+        "oxygen": "Der Sauerstoff ist ausgegangen",
+        "suffocation": "In einer Wand erstickt",
+        "fall": "Aus großer Höhe gestürzt",
+        "door_crush": "Von einer Tür zerquetscht",
+        "dock_crush": "Zwischen andockenden Schiffen zerquetscht",
+        "black_hole": "Von einem Schwarzen Loch verschluckt",
+        "command": "Durch einen Befehl getötet",
+        "command_hit": "Durch einen Befehl getroffen",
+        "eaten_by": "Gefressen von: {0}",
+        "killed_by": "Getötet von {0}",
+        "headshot_by": "Kopfschuss von {0}",
+        "shot_self": "Vom eigenen Schuss getroffen",
+        "shot_self_head": "Selbst in den Kopf geschossen",
+        "blown_up": "In die Luft gesprengt",
+        "wasted": "Erledigt",
+        "hull_breach": "Hüllenbruch erkannt",
+        "caught_bullet": "Eine Kugel abbekommen"
+      }
+    },
+    "dna": {
+      "title": "DNA-REKONSTRUKTOR",
+      "sequencing": "DNA WIRD SEQUENZIERT",
+      "skeleton": "SKELETT WIRD REKONSTRUIERT",
+      "muscle": "MUSKELGEWEBE WÄCHST",
+      "skin": "NERVENSYSTEM UND HAUT WERDEN WIEDERHERGESTELLT",
+      "complete": "REKONSTRUKTION ABGESCHLOSSEN"
+    },
+    "loading": {
+      "title": "Welt wird geladen",
+      "preparing": "Vorbereitung",
+      "asteroids": "Asteroiden werden erzeugt ({0})",
+      "chunks": "Chunks werden erzeugt ({0})",
+      "meshes": "Meshes werden erstellt ({0})",
+      "finishing": "Abschluss"
+    },
+    "tutorial_prompt": {
+      "start": "Starten",
+      "decline": "Nein, danke"
+    },
+    "welcome": {
+      "title": "Willkommen bei Spacebox!",
+      "text": "Das Spiel ist noch in Entwicklung und hat leider viele Fehler und unfertige Funktionen.\n\nWenn du Fehler findest, sag mir bitte unbedingt Bescheid!\n\nDrücke {0}, um die Steuerung zu sehen.\n\nViel Spaß beim Spielen!",
+      "play_tutorial": "Tutorial spielen",
+      "start": "Starten"
+    },
+    "upgrade": {
+      "failed": "Konvertierung fehlgeschlagen: {0}",
+      "unknown_error": "unbekannter Fehler"
+    }
+  }
+}

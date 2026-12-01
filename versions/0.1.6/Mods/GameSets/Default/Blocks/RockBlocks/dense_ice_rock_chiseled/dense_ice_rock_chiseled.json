@@ -1,0 +1,23 @@
+{
+  "ID": "dense_ice_rock_chiseled",
+  "Name": "Chiseled Dense Ice Rock",
+  "Description": "Decorative carved rock block",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 11,
+  "Textures": {
+    "Active": {
+      "All": "denseIceRockChiseled"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

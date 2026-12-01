@@ -1,0 +1,17 @@
+{
+  "ID": "chitin_chest",
+  "Type": "equipment",
+  "Slot": "Chest",
+  "Health": 6,
+  "ExplosionProtection": 5,
+  "ShotProtection": 7,
+  "Name": "Chitin Chest Armor",
+  "Description": "Light shell armor that soaks up blasts",
+  "Category": "armor",
+  "Sprite": "chitin_chest",
+  "MaxStack": 1,
+  "Durability": 154,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_chest.obj",
+  "ArmorTexture": "Models/Armor/armor_chitin.png"
+}

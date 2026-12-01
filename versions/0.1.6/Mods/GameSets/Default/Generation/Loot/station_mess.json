@@ -1,0 +1,8 @@
+[
+  {"ID": "beer", "Probability": 70, "MinCount": 1, "MaxCount": 4},
+  {"ID": "water", "Probability": 100, "MinCount": 1, "MaxCount": 3},
+  {"ID": "ration_pack", "Probability": 65, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 40, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "ice_shard", "Weight": 5, "MinCount": 2, "MaxCount": 6}, {"ID": "compressed_methane", "Weight": 3, "MinCount": 1, "MaxCount": 2}, {"ID": "plastic", "Weight": 3, "MinCount": 1, "MaxCount": 3}, {"ID": "picture_crew_mess", "Weight": 2}, {"ID": "picture_star_angler", "Weight": 2}]},
+  {"ID": "used_can", "Probability": 60, "MinCount": 1, "MaxCount": 4},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "burnt_wiring_bundle", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "coolant_canister", "Weight": 8, "MinCount": 1, "MaxCount": 2}]}
+]

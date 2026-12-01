@@ -1,0 +1,113 @@
+{
+  "Id": "outpost_comms",
+  "Size": [
+    13,
+    7,
+    9
+  ],
+  "Anchor": [
+    0,
+    1,
+    4
+  ],
+  "Palette": [
+    {
+      "Block": "medium_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "medium_rock_bricks",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "iron_table"
+    },
+    {
+      "Block": "iron_block_medium",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "targeting_display",
+      "Direction": "Left",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_block_medium"
+    },
+    {
+      "Block": "radar",
+      "Direction": "Left"
+    },
+    {
+      "Block": "cable_block",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "weapons_station_panel",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cobalt_power_block",
+      "Direction": "Back"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "outpost_comms",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "weapons_station_panel",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "aluminium_block_heavy",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "light_green",
+      "Direction": "Down",
+      "Chance": 60,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_red",
+      "Direction": "Down",
+      "Chance": 60,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "medium_rock_polished",
+      "Chance": 80,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "iron_chair",
+      "Direction": "Up",
+      "Rotation": "Half",
+      "Chance": 90,
+      "Otherwise": "air"
+    }
+  ],
+  "Blocks": ".x4 0x9 .x4 0x35 1x4 0x35 .x4 0x9 .x4 0x9 .x4 2x9 .x4 2 3 4x4 3x2 2x2 5 2x3 3x2 19x2 3x2 6 2 7 3x2 7x3 3x6 2 18 3x3 18 3x6 8 2 7 3x2 7x3 9x5 3 2x2 5 2x3 3x6 10 2 .x4 2 11 12 3x5 2 .x4 2x9 .x4 2x9 .x4 2 3x2 13 3x4 2x2 5 2x3 3x7 2 7 3x2 7x3 3x6 2 3x12 2 7 3x2 7x3 3x6 2x2 5 2x3 3x7 2 .x4 2 3x7 2 .x4 2x9 .x4 2x9 .x4 2 3x7 2x2 5 2x3 3x7 2 7 3x2 7x3 3x6 2 3 7 3 7 3 7 3x6 2 7 3x2 7x3 3x6 2x2 5 2x3 3x7 2 .x4 2 3x7 2 .x4 2x9 .x4 2x9 .x4 2 3x7 2x2 14 2x3 3x7 2 7 14 2 7x3 3x6 2 3 14 2 7 3 7 3x6 2 7 14 2 7x3 3x6 2x2 14 2x3 3x7 2 .x4 2 3x7 2 .x4 2x9 .x4 2x9 .x4 2 3x7 2 .x4 2 3x7 2 .x4 7 3x7 2 7 .x3 7 3 15 3x3 16 3 2 .x4 7 3x7 2 .x4 2 3x7 2 .x4 2 3x7 2 .x4 2x9 .x4 17x9 .x4 17x9 .x4 17x9 .x4 17x9 .x4 17x9 .x4 17x9 .x4 17x9 .x4 17x9 .x4 17x9"
+}

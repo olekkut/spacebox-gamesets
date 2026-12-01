@@ -1,0 +1,26 @@
+{
+  "Id": "outpost_cap",
+  "Size": [
+    2,
+    6,
+    5
+  ],
+  "Anchor": [
+    0,
+    1,
+    2
+  ],
+  "Palette": [
+    {
+      "Block": "heavy_rock_bricks"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "air"
+    }
+  ],
+  "Blocks": "0x14 1 0x9 2 0x9 2 0x9 2 0x15"
+}

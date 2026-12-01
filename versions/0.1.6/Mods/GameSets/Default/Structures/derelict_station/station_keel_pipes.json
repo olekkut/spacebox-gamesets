@@ -1,0 +1,33 @@
+{
+  "Id": "station_keel_pipes",
+  "Size": [
+    17,
+    9,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "light_red",
+      "Direction": "Down",
+      "Chance": 85,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "pipe_panel"
+    }
+  ],
+  "Blocks": ".x1011 0 .x270 1x3 .x14 1x3 .x14 1x3 .x252 1x3 .x14 1x3 .x14 1x3 .x252 1x3 .x14 1x3 .x14 1x3 .x178 2x15 .x36 2x15 .x8 1x3 .x14 1x3 .x14 1x3 .x8 2x15 .x36 2x15 .x104 3x15 .x36 3x15 .x8 1x3 .x14 1x3 .x14 1x3 .x8 3x15 .x36 3x15 .x52"
+}

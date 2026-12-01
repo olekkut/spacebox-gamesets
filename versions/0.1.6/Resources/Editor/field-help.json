@@ -1,0 +1,1244 @@
+{
+  "AsteroidBiteJSON": {
+    "Chance": "Percent chance of a big missing piece: half of them are a Pac-Man mouth (wedge to the center), half a round bite at the side.",
+    "MinSize": "Smallest bite (mouth angle or bite radius as a share of the asteroid radius).",
+    "MaxSize": "Largest bite."
+  },
+  "AsteroidCavitiesJSON": {
+    "MinCount": "Fewest round caves inside each asteroid.",
+    "MaxCount": "Most round caves inside each asteroid.",
+    "MinRadius": "Smallest cave radius in blocks.",
+    "MaxRadius": "Largest cave radius in blocks."
+  },
+  "AsteroidCratersJSON": {
+    "MinCount": "Fewest craters on the surface.",
+    "MaxCount": "Most craters on the surface.",
+    "MinSize": "Smallest crater radius as a share of the asteroid radius.",
+    "MaxSize": "Largest crater radius as a share of the asteroid radius."
+  },
+  "AsteroidDoubleJSON": {
+    "Chance": "Percent chance that a shaped asteroid is a double asteroid (two bodies with a neck). Checked after Torus.",
+    "MinSize": "Smallest body size, as a share of the space each body can use (0..1).",
+    "MaxSize": "Largest body size, as a share of the space each body can use (0..1).",
+    "Neck": "Neck thickness as a share of the smaller body (0.2-1). Thin necks can be cut by bites or tunnels; then only the bigger body stays."
+  },
+  "AsteroidJSON": {
+    "Id": "Unique asteroid type id, used by biomes and player spawn rules and saved in worlds. Don't rename it in released mods.",
+    "Name": "Name shown in the editor.",
+    "MinRadius": "Smallest radius in blocks. Each asteroid gets a random radius between MinRadius and MaxRadius.",
+    "MaxRadius": "Largest radius in blocks (up to 256).",
+    "DensityThreshold": "How full the asteroid is (0-255). Higher values carve more away and make it smaller and more broken; lower values make it fuller. Default 33-45.",
+    "NoiseOctaves": "Detail layers of the surface noise. More octaves add smaller bumps on top of big ones. 2-4 is typical.",
+    "NoiseScale": "Size of the surface bumps. Larger values make smaller, more frequent bumps; smaller values make broad lumps.",
+    "HasCavities": "Adds 1-3 small round caves inside (new worlds) when there is no Cavities section.",
+    "HasOreDeposits": "Turns ore veins on. Off = the layers only contain their fill block.",
+    "UsePerlinWorms": "Carves winding tunnels through the asteroid, using WormSettings.",
+    "WormSettings": "Tunnel settings: how many tunnels, how wide, how long and how curvy.",
+    "MinDistanceFromCenter": "Biomes only pick this asteroid type at least this far from the world center, in blocks. New worlds only.",
+    "MaxDistanceFromCenter": "Biomes only pick this asteroid type up to this distance from the world center, in blocks. 0 = no limit.",
+    "HollowCorePercent": "Makes the inside empty: 40 = the inner 40% of the depth is hollow. 0 = solid, max 90. New worlds only.",
+    "Cavities": "Round caves inside the asteroid: how many and how big (radius in blocks). New worlds only.",
+    "Shape": "Random forms for new worlds: stretched blobs with lobes, double asteroids, rings, bites and craters. Without it the asteroid is a noisy ball.",
+    "Layers": "Rock layers from the surface (first) to the core (last), each with its fill block, thickness share and ore veins.",
+    "Mobs": "Mobs that live in this asteroid type. A mob listed by any asteroid only spawns in asteroids that list it; unlisted mobs spawn everywhere."
+  },
+  "AsteroidLayerJSON": {
+    "Name": "Layer name for the editor.",
+    "FillBlockID": "Block that fills this layer, for example light_rock. Ore veins replace it.",
+    "Ratio": "Thickness share of this layer compared to the other layers (weights). 100/70/50 = the outer layer is the thickest.",
+    "Veins": "Ore veins that can grow inside this layer."
+  },
+  "AsteroidLobesJSON": {
+    "Chance": "Percent chance that a shaped asteroid gets lobes.",
+    "MinCount": "Fewest lobes.",
+    "MaxCount": "Most lobes.",
+    "MinSize": "Smallest lobe as a share of the asteroid radius (0.3 = 30%).",
+    "MaxSize": "Largest lobe as a share of the asteroid radius."
+  },
+  "AsteroidMobJSON": {
+    "Mob": "Id of the mob that lives in this asteroid type.",
+    "Chance": "Percent chance per spawn attempt on this asteroid. Lower = fewer mobs here.",
+    "MaxPerChunk": "Most mobs of this kind in one 32x32x32 block area. Empty = the value from the mob's Spawn section.",
+    "MaxPerEntity": "Most mobs of this kind on one asteroid. 0 = no limit (only MaxTotal of the mob counts).",
+    "Layers": "Layer numbers the mob may spawn in (0 = outer layer). Empty = all layers.",
+    "MinDepth": "Mob only spawns at least this deep: 0 = surface, 1 = core.",
+    "MaxDepth": "Mob only spawns up to this depth (0 = surface, 1 = core).",
+    "MaxLightLevel": "Brightest light the mob may spawn in (0 = complete darkness). Empty = the value from the mob's Spawn section.",
+    "Biomes": "Biome ids where this rule applies. Empty = all biomes.",
+    "MinDistanceFromCenter": "Rule only applies to asteroids at least this far from the world center, in blocks.",
+    "MaxDistanceFromCenter": "Rule only applies to asteroids up to this distance from the world center, in blocks. 0 = no limit."
+  },
+  "AsteroidShapeJSON": {
+    "Chance": "Percent of asteroids of this type that get a random form. The rest stay classic noisy balls. 70 = 7 of 10 asteroids are shaped.",
+    "Stretch": "How much the body may be squashed or stretched per axis (0 = round, 0.5 = up to 50% longer or shorter).",
+    "Warp": "Bends the whole outline with slow noise so it looks irregular instead of geometric (0-0.6).",
+    "Roughness": "Strength of the surface bumps (0-1). Low = smooth rocks, high = rugged and broken surfaces.",
+    "Lobes": "Extra bumps grown onto the main body.",
+    "Double": "Chance and size of double asteroids: two bodies joined by a neck.",
+    "Torus": "Chance and thickness of ring (donut) asteroids.",
+    "Bite": "Chance and size of a big missing piece: a Pac-Man mouth or a round bite.",
+    "Craters": "Round craters cut into the surface.",
+    "RemoveFloatingBlocks": "Keeps only the largest connected piece, so no loose blocks float around (asteroids up to 256 blocks across)."
+  },
+  "AsteroidTorusJSON": {
+    "Chance": "Percent chance that a shaped asteroid is a ring (donut). Checked first, before Double.",
+    "MinTube": "Thinnest ring tube, as a share of the asteroid radius.",
+    "MaxTube": "Thickest ring tube, as a share of the asteroid radius (max about 0.35)."
+  },
+  "AsteroidVeinJSON": {
+    "BlockId": "Ore block of this vein, for example iron_ore.",
+    "SpawnChance": "Chance per block of the layer to start a vein, out of 1 000 000. 10000 = 1% of the blocks start a vein.",
+    "MinVeinSize": "Fewest blocks in one vein.",
+    "MaxVeinSize": "Most blocks in one vein.",
+    "CanSpawnNearVoid": "Off = veins never start next to air, so the ore is hidden inside the rock.",
+    "MinDepth": "Vein only starts at least this deep: 0 = surface, 1 = core. 0.3 = not in the outer 30%. New worlds only.",
+    "MaxDepth": "Vein only starts up to this depth (0 = surface, 1 = core). New worlds only.",
+    "MinDistanceFromCenter": "Vein only appears in asteroids at least this far from the world center, in blocks (rare ores farther out). New worlds only.",
+    "MaxDistanceFromCenter": "Vein only appears in asteroids up to this distance from the world center, in blocks. 0 = no limit.",
+    "NearCavesOnly": "Vein only starts within 2 blocks of a cave or tunnel, so players find it while exploring. New worlds only.",
+    "BiomeMultipliers": "Changes the vein chance per biome in percent (biome id: percent). 200 = twice as common there, 0 = never."
+  },
+  "BiomeJSON": {
+    "Id": "Unique biome id, used in generator.json, asteroid mob rules and vein BiomeMultipliers.",
+    "Name": "Name shown in the debug overlay (F3) and the editor.",
+    "Description": "Short description for the editor.",
+    "SpawnChance": "Share of the biome noise this biome gets compared to the other allowed biomes (weights, not percent). 0 = never chosen.",
+    "DebugColor": "Color of this biome in the editor biome map and the debug overlay (RGB 0-255).",
+    "MinDistanceFromCenter": "The biome only appears at least this far from the world center (0,0,0), in blocks. New worlds only.",
+    "MaxDistanceFromCenter": "The biome only appears up to this distance from the world center, in blocks. 0 = no limit. New worlds only.",
+    "Density": "Percent of asteroid candidates kept in this biome. 100 = normal, 50 = half as many, 150 = denser. New worlds only.",
+    "MinDistanceBetweenAsteroids": "Extra spacing in blocks between asteroids in this biome. Only used when larger than the generator value. 0 = generator value.",
+    "RadiusMultiplier": "Scales the size of every asteroid in this biome. 1 = unchanged, 1.5 = half again as big.",
+    "OreMultiplier": "Scales the chance of every ore vein in asteroids of this biome. 1 = unchanged, 2 = twice as many veins.",
+    "WormSettings": "Replaces the tunnel settings of every asteroid in this biome. Leave empty to use each asteroid's own WormSettings.",
+    "Asteroids": "Asteroid types that appear in this biome with their weights (asteroid id: weight). Higher weight = more common."
+  },
+  "BlockJSON": {
+    "ID": "Unique block id inside this GameSet (lowercase, no spaces). Recipes, drops and saves refer to it; renaming it breaks existing worlds.",
+    "Name": "Name shown to players in tooltips, the inventory and crafting. Must not be empty or the block is skipped.",
+    "Description": "Short description shown in the tooltip. Keep it short and without numbers; stats are added to the tooltip automatically.",
+    "Type": "Behaviour of the block, e.g. block, storage, furnace, generator, cable, door, sign, frame, pipe, thruster, cannon. Default block = plain solid block. Unknown types skip the block.",
+    "Category": "Crafting category the block appears in. Must match a category name from the crafting categories; empty = not listed in the crafting window.",
+    "PowerToDrill": "Drill tier needed to mine this block in survival. A drill mines it only if its tier is at least this value. Default 1, range 0-255.",
+    "Mass": "Mass of one block (1-255, default 1). Adds to the mass of the asteroid or ship, so heavy blocks make ships slower to accelerate and turn.",
+    "Durability": "How much damage the block takes before it breaks, from bullets, cannons and explosions (1-255, default 1). For multi-cell blocks it is per cell: the whole block has the sum of all cells and breaks only when that pool is used up. Damaged blocks show cracks and can be repaired.",
+    "Efficiency": "Work speed multiplier for machines (furnace, crusher, disassembler and similar). 1 = normal, 2 = twice as fast, 0.5 = half. Shown as Speed % in the tooltip.",
+    "Textures": "Block textures for each face, with an optional second set used when the block is inactive (machine idle or without power).",
+    "Sounds": "Sounds played when the block is placed, destroyed, and walked on in gravity. Unknown sound names fall back to the defaults.",
+    "Drop": "Item or block id dropped when the block is mined. Default $self drops the block itself.",
+    "DropQuantity": "How many items drop when the block is mined (1-255, default 1).",
+    "FrontDirection": "Which side of the model counts as the front, as a direction vector (default up: 0,1,0). Used to orient the block, its textures and multi-cell size when placed.",
+    "IsTransparent": "If true, light and the faces of neighbouring blocks show through it (glass, windows, thin models). Default false = solid opaque block.",
+    "LightColor": "Light emitted by the block as RGB 0-255. Default black (0,0,0) = gives no light. With the light component the block only glows while powered.",
+    "SenseColor": "Outline colour of this block while an Ore Sense injector shows it, RGB 0-255. Default black (0,0,0) = a colour from the built-in palette.",
+    "StorageSize": "Inventory size as columns x rows of slots (default 3x3, minimum 1). Used by Type storage and by the storage component.",
+    "Size": "Size in cells for multi-cell blocks: X width, Y height, Z depth (1-16 each, default 1x1x1). Signs and frames set this from their own sections.",
+    "CellPixels": "Texture pixels per block cell on multi-cell blocks. 0 (default) = picked automatically so most textures fit; smaller textures repeat per cell.",
+    "TextureFit": "If true, each face texture is stretched once over the whole face of a multi-cell block instead of repeating. Default false.",
+    "Unbreakable": "If true, drills, weapons, explosions, collisions and mobs cannot break it; only creative players and commands remove it. Default false.",
+    "Model": "Shape of the block: a built-in shape name (e.g. slab) or an .obj file name from Models/Blocks without extension. Empty = normal cube.",
+    "Rotatable": "If true, a block with a Model turns around its up axis when placed: it faces the player and the rotate key turns it in 90 degree steps. Default false.",
+    "Upright": "If true, a block with a Model always stands upright (along the player's up axis) instead of on the clicked face, like a jar on a floor. Default false.",
+    "FacesPlayer": "If true, the block is placed with its front (FrontDirection) on the side nearest to the player, whatever surface was clicked.",
+    "Steps": "Marks stairs: a Rotatable model is placed with its low -Z side toward the player, so you can walk up from where you stand (other Rotatable models turn their +Z front to you). Players in gravity step up every ledge of at most half a block without it. Default false.",
+    "Climbable": "If true, the block works like a ladder: in gravity a player inside its cell climbs up with forward or jump and down with back or crouch instead of falling. Use a thin model such as sign_plate. Default false.",
+    "GlowsWhenDropped": "If true and the block has a LightColor, the block lights up its surroundings in that colour while it lies on the ground as a dropped item. Default false.",
+    "Seat": "Makes the block a seat: using it (right click) sits the player on it, facing the model's +Z side. One player per seat; moving, jumping or Shift stands up. Leave it out for blocks that are not seats.",
+    "OxygenGenerator": "Settings for an oxygen generator: which item fills its water tank and how fast water is used. Only used by Type oxygengenerator.",
+    "Door": "Settings for a sliding door: direction, speed, auto-close and sounds. Only used by Type door.",
+    "Airlock": "Settings for a docking airlock: docking range, pull time and how much free power it shares. Only used by Type airlock.",
+    "Sign": "Settings for a writable sign: width, text limits, colour, font and glow. Used by Type sign and neonsign (neon signs are always 1 block wide).",
+    "Neon": "Settings for a neon sign: the colour a newly placed sign glows in. Only used by Type neonsign.",
+    "Frame": "Settings for a picture frame: picture size and which picture items fit. Only used by Type frame.",
+    "Charger": "Settings for a wall charger: which stat it refills, its supply, the refill rate and its sounds. Only used by Type charger.",
+    "Cable": "Optional textures that make a cable change its look by its connections (port, straight, angle, hub). Only used by Type cable.",
+    "Generator": "Power output of the generator component. Used by Type generator and by blocks with the generator component.",
+    "Gravity": "Settings for a gravity generator: radius, strength, power use, fall damage and presets. Only used by Type gravity.",
+    "DnaReconstructor": "Settings for the respawn machine: DNA item used, power, revival time and sounds. Only used by Type dnareconstructor.",
+    "Explosive": "Explosion settings. Used by Type explosive (bombs). A Type generator with this section explodes when destroyed. Not set by default.",
+    "Pipe": "Settings for an item pipe: transfer speed, power, filter slots and which sides take and give items. Only used by Type pipe.",
+    "Sorter": "Settings for an item sorter: transfer speed, power, filter slots per side and which sides take items in (all other sides sort). Only used by Type sorter.",
+    "Disassembler": "Power use of the disassembler. Only used by Type disassembler.",
+    "RepairBench": "Power use of the repair bench. Only used by Type repairbench.",
+    "Processing": "Settings of the processing component: power use and recipe type. Used by Type furnace and crusher and by blocks with the processing component.",
+    "Components": "Extra behaviours combined on one block: processing, storage, generator, consumer, light, dispenser, assembler. Works on Type modular, furnace, crusher, generator and assembler; each component reads its own section (Processing, StorageSize, Generator, Consumer, Dispenser, Assembler). Default empty.",
+    "Consumer": "Power use of the consumer component, in EU. Only used by blocks with the consumer component.",
+    "Dispenser": "Sounds, cooldown and throw speed of the dispenser component. Only used by blocks with the dispenser component.",
+    "Assembler": "Craft time, power and slot counts of the assembler, which crafts crafting table blueprints by itself. Used by Type assembler and by blocks with the assembler component.",
+    "Thruster": "Settings for a ship thruster: force, power and free space in front of the nozzle. Only used by Type thruster.",
+    "Console": "Settings for a ship console: number of key groups, power and what it controls. Only used by Type shipconsole.",
+    "Cannon": "Settings for a ship cannon: projectile, reload, aiming limits and power. Only used by Type cannon.",
+    "ShipCamera": "Power use of a ship camera block. Only used by Type shipcamera.",
+    "Gyroscope": "Settings for a ship gyroscope: torque and power. Only used by Type gyroscope.",
+    "Spotlight": "Settings for a ship spotlight: power, range, cone angle, brightness and color. Only used by Type spotlight.",
+    "Tank": "Settings for a fuel tank: how much fuel it holds, which item fills it and how much one item is worth. Only used by Type tank.",
+    "FuelPort": "Settings for a fuel port: which item it takes and how much one item is worth. Only used by Type fuelport.",
+    "Repellent": "Settings of a repellent block (Type repellent): Radius and Mobs."
+  },
+  "BlueprintJSON": {
+    "Ingredients": "Items needed to craft the product. $health, $power or $oxygen ($air is the same) can be used to pay with the player's health, power or suit oxygen.",
+    "Product": "Item made and how many. In a blueprint.json in a block or item folder, Item defaults to that entry."
+  },
+  "SeatJSON": {
+    "Height": "Height of the seat surface above the bottom of the block, in blocks (0-1). The player's hips rest here. Default 0.5.",
+    "Offset": "Moves the sitting point toward the front (+) or back (-) of the seat, in blocks (-0.5 to 0.5). Default 0."
+  },
+  "CableJSON": {
+    "Port": "Texture name for a face where the cable connects to another electrical block. Texture name = file name without extension, global for the GameSet.",
+    "PortOff": "Texture for Port when there is no power. Empty = same as Port.",
+    "Straight": "Texture for a straight cable segment. If empty, the cable keeps its normal block textures and the other cable textures are ignored.",
+    "StraightOff": "Texture for Straight when there is no power. Empty = same as Straight.",
+    "Angle": "Texture for a cable bend (two connections at a right angle).",
+    "AngleOff": "Texture for Angle when there is no power. Empty = same as Angle.",
+    "Hub": "Texture used where three or more cables meet.",
+    "HubOff": "Texture for Hub when there is no power. Empty = same as Hub."
+  },
+  "CannonJSON": {
+    "Projectile": "Name of the projectile it fires, from the GameSet projectiles. Sets damage, speed and range.",
+    "ReloadTime": "Seconds between two shots of this cannon (minimum 0.05, default 1).",
+    "ShotSound": "Sound name played for each shot. Default ar.",
+    "BarrelLength": "Distance in blocks from the block centre to the muzzle where projectiles appear (minimum 0.5, default 1).",
+    "AimCone": "How far the barrel can turn away from its forward direction, in degrees (0-180, default 60). 0 = fixed forward.",
+    "TurnSpeed": "How fast the barrel turns towards the target, in degrees per second (1-3600, default 180).",
+    "Power": "Power used by the cannon, in EU (0-8000, default 15)."
+  },
+  "ConsumableItemJSON": {
+    "HealAmount": "Health restored when used, 0-255. Default: 0.",
+    "PowerAmount": "Power restored when used, 0-255. Default: 0.",
+    "OxygenAmount": "Oxygen restored when used, 0-255. Default: 0.",
+    "UseCooldown": "Seconds before the item can be used again. 0 = no wait. Default: 0.",
+    "Sound": "Sound played when used. Sound name = audio file name without extension, global for the GameSet. Default: default.",
+    "SoundVolume": "Volume of the use sound, 0-2 (1 = normal, 0.8 = 20% quieter). Other players hear it at the same volume. Default: 1.",
+    "Boost": "Timed effect when used (bio-mod injectors): Type, Seconds, Amount, Blocks. Empty = none."
+  },
+  "ConsumerJSON": {
+    "Power": "Electricity the block needs while it works, in EU (0-8000, default 20). Adds to other power use of the block."
+  },
+  "DispenserJSON": {
+    "Sound": "GameSet sound played at the block when it gives out an item (default vendingDispense).",
+    "EmptySound": "GameSet sound played when a player uses the block while its stock is empty (default vendingEmpty).",
+    "Cooldown": "Seconds between two items given out (0.1-10, default 0.6).",
+    "DropSpeed": "Speed of the item thrown out of the front face (0-10, default 1.6)."
+  },
+  "CraftingCategory": {
+    "Id": "Unique id of the crafting tab. Items with this Category are listed in it.",
+    "Name": "Tab name shown in the crafting window.",
+    "Icon": "Id of the item or block whose icon is shown on the tab.",
+    "Row": "Old field, only used when Group is empty: 2 puts the category into the Items group, anything else into Blocks. Use Group instead. Default: 0.",
+    "Group": "Group tab at the top of the crafting window (for example Blocks, Items, Ships) that lists this category. Empty = Blocks for row 1, Items for row 2. Default: empty."
+  },
+  "CraftingJSON": {
+    "Categories": "Tabs of the crafting window. Items join a tab through their Category.",
+    "Blueprints": "Crafting recipes: the ingredients needed and the product made at a crafting table."
+  },
+  "StartPresetJSON": {
+    "Id": "Unique id of the preset, the same as its folder and file name.",
+    "Name": "Name shown on the New World page.",
+    "Description": "Text shown under the name on the New World page.",
+    "Icon": "Picture of the preset, a PNG next to the JSON file (e.g. classic.png). Empty = no picture.",
+    "Recommended": "If true, the preset is marked as recommended and picked first. Default: false.",
+    "Order": "Position on the New World page; lower comes first. Default: 0.",
+    "GameMode": "Game mode the world starts in: survival, creative, spectator or hardcore (survival without respawn). Empty = the page keeps its choice.",
+    "StartItemsMode": "add: StartItems come on top of the GameSet start items; replace: only the StartItems are given. Default: add.",
+    "StartItems": "Items the player gets at the start (same fields as the spawn start items).",
+    "WorldSettings": "World settings that replace the defaults of the New World page, e.g. rules. Only the listed values change.",
+    "Start": "Where the player begins: asteroid (next to an asteroid) or ship (aboard a ship from the structure library). Default: asteroid."
+  },
+  "WorldRulesData": {
+    "Gameplay": "Gameplay rules of the world (the same as the server rules). Only the listed rules change.",
+    "FriendlyMobs": "If true, mobs only fight back when attacked. Default: false."
+  },
+  "ServerRules": {
+    "Pvp": "Players can hurt other players with weapons, drills, ship cannons and their explosions. Default: true.",
+    "Explosions": "If false, bombs and reactors only fizzle. Default: true.",
+    "ExplosionBlockDamage": "Explosions break blocks (needs Explosions). Default: true.",
+    "ExplosionPlayerDamage": "Explosions hurt players (needs Explosions). Default: true.",
+    "ExplosionsRespectClaims": "No explosion block damage inside active claims. Default: true.",
+    "KeepInventory": "If false, survival players drop all their items where they die. Default: true.",
+    "DeathDropMinutes": "Minutes the items dropped on death stay before they disappear (1-1440, used without KeepInventory). Default: 30.",
+    "ItemDespawnMinutes": "Minutes dropped items and drops of broken blocks stay before they disappear (1-1440). Default: 10.",
+    "MaxShipSpeed": "Highest ship speed in blocks per second (0-1000). 0 = no limit. Default: 0.",
+    "Fuel": "If false, thrusters and gyroscopes work without liquid hydrogen. Default: true.",
+    "Oxygen": "If false, survival players never run out of air. Default: true.",
+    "RammingDamage": "Players flying fast into players or mobs hurt themselves and other players; if false only mobs get hurt. Default: true.",
+    "ItemDurability": "If false, drills, weapons and armor never wear out or break. Default: true.",
+    "PlayerChatLinks": "Links that players write in the chat can be clicked; if false they show as plain text. Default: true.",
+    "SpawnWaypoint": "Every player sees a waypoint at the spawn point that they can hide but not delete. Default: true.",
+    "BlackHoles": "Gravity generators can be turned into black holes that collapse and destroy everything around them; if false the option is hidden. Default: true in single player and on a host, false on a dedicated server."
+  },
+  "DefaultItem": {
+    "ID": "Item or block id to give at the start.",
+    "Count": "How many to give, 1-255. 0 = skipped.",
+    "PutIn": "Where the item goes: auto (equipment slot if it fits, else the hotbar), hand (hotbar slot SlotId, selected), hotbar, inventory or equipment.",
+    "SlotId": "Hotbar slot for hand or hotbar (0 = first). -1 = first free slot."
+  },
+  "ProcessingJSON": {
+    "Power": "Power used by the processing component, in EU (0-8000, default 0 = no electricity needed). It only works while its network has enough power.",
+    "RecipeType": "Recipe group the machine uses (the Type of its recipes, e.g. furnace or crusher). Default empty = the block Type, so a modular block must set it."
+  },
+  "AssemblerJSON": {
+    "CraftTime": "Seconds one craft takes (0.1-600, default 2). The product appears at the end; the ingredients are taken at the same moment.",
+    "Power": "Power used while crafting, in EU (0-8000, default 30). 0 = works without electricity. Without enough power the craft pauses.",
+    "InputSlots": "Number of ingredient slots (1-16, default 8), shown in rows of 4. Players and pipes can put only ingredients of the chosen recipe here.",
+    "OutputSlots": "Number of product slots (1-8, default 4), shown in rows of 4. Nothing can be put in; players and pipes take the products out."
+  },
+  "DisassemblerJSON": {
+    "Power": "Power used while working, in EU (0-8000, default 40). Speed is set by Efficiency."
+  },
+  "RepairBenchJSON": {
+    "Power": "Power the repair bench needs, in EU (0-8000, default 15). Without power it can't repair."
+  },
+  "DisassemblyItemJSON": {
+    "Item": "Id of the item or block this exception is for.",
+    "Disabled": "If true, the item can't be disassembled at all. Default: false.",
+    "ReturnPercent": "Percent of the ingredients given back for this item, 0-100. Empty = DefaultReturnPercent. Ignored when Products are listed.",
+    "DurationSec": "Seconds one disassembly of this item takes. Empty = the source recipe's time or DefaultDurationSec.",
+    "InputQuantity": "How many of the item one run takes. Empty = the amount its recipe makes (1 when Products are listed).",
+    "Products": "Exact items given back, instead of calculating them from the crafting or machine recipe. Empty = calculated."
+  },
+  "DisassemblyJSON": {
+    "DefaultReturnPercent": "Percent of the crafting or recipe ingredients the disassembler gives back, 0-100. Default: 50.",
+    "DefaultDurationSec": "Seconds one disassembly takes when the source recipe has no duration and the item sets none. Default: 10.",
+    "UncraftableTimeMultiplier": "Disassembly time multiplier for items that no crafting or machine recipe makes (salvage, loot), 0.1-10. Default: 1.35.",
+    "Items": "Per-item exceptions: turn disassembly off, change return percent, time or input amount, or list exact products."
+  },
+  "DisassemblyProductJSON": {
+    "Item": "Item or block id given back. It can't be the disassembled item itself.",
+    "Quantity": "How many are given back per run, 1-255. 0 or less skips it. Default: 1."
+  },
+  "DnaReconstructorJSON": {
+    "DnaItem": "Id of the item used up for each revival. Default dna_ui.",
+    "Power": "Power used while working, in EU (0-8000, default 50).",
+    "ReconstructionTime": "Seconds a revival takes (1-30, default 5).",
+    "Sounds": "Sounds played during a revival: loop while working, a sound per stage, and one when the player appears."
+  },
+  "DnaReconstructorSoundsJSON": {
+    "Loop": "Sound name looped while a revival is in progress. Default dnaReconstructionLoop.",
+    "Stage": "Sound name played at each stage of the revival. Default dnaReconstructionStage.",
+    "Spawn": "Sound name played at the block when the player appears. Default dnaReconstructionSpawn.",
+    "Volume": "Volume of all three sounds (default 1 = normal)."
+  },
+  "AirlockJSON": {
+    "Range": "Largest gap in blocks between two facing airlocks that still docks (1-4, default 2).",
+    "PullSeconds": "Seconds the smaller ship needs to be pulled in after docking starts (0.2-10, default 1.5).",
+    "PowerShare": "Most free power in EU this airlock passes to the docked side when cables are connected on both airlocks (0-16000, default 300; 0 = no power sharing)."
+  },
+  "DoorJSON": {
+    "MoveDirection": "Side the door slides to when it opens: Up, Down, Left, Right, Forward or Back, relative to the block. Default Right. Needs free space there.",
+    "Speed": "Opening and closing speed in blocks per second (minimum 0.1, default 2).",
+    "OpenTime": "Seconds the door stays open before it closes by itself (default 3). Only used when AutoClose is on.",
+    "AutoClose": "Old switch, used when AutoCloseMode is empty: true = always, false = powered. Default true.",
+    "AutoCloseMode": "When the door closes by itself after OpenTime seconds: always, powered (only while it is connected to a powered electrical network) or never (closed by hand). Doors open by hand without power either way. Empty (default) = from AutoClose.",
+    "PowerUsage": "Power in EU the door draws while it is connected to an electrical network (0-65535). 0 (default) = it only checks for powered neighbours.",
+    "OpenInPlace": "Single-cell doors only: if true, the door opens inside its own cell (drawn as a thin panel at the edge, passable and not airtight) instead of sliding, so it needs no free cell next to it. Default false.",
+    "OpenSound": "Sound name played when the door opens. Empty (default) = no sound.",
+    "CloseSound": "Sound name played when the door closes. Empty (default) = no sound.",
+    "Key": "Item id that unlocks the door (for example station_keycard). A survival player must carry it to open the door; empty (default) = no key needed. Mobs never open locked doors.",
+    "NeedsPower": "If true, the door only opens while a powered electrical block (cable, machine, lamp) touches it. Default false.",
+    "Split": "Double door: if true, the door splits in the middle along MoveDirection and each half slides its own width to its side (one half the other way), so it needs free space on both sides. Needs a size of at least 2 along MoveDirection. Default false.",
+    "SlideDirections": "Sides the door may slide to (Up, Down, Left, Right, Forward, Back, relative to the block). When set, the door picks the first side whose cells are free when it opens (MoveDirection first, then this order), so blocks may be built around it and the same door opens sideways or up and down as space allows; double doors split along the chosen axis. Empty (default) = always MoveDirection with its cells kept free, like older doors."
+  },
+  "DrillItemJSON": {
+    "Tier": "Drill strength. It can only mine blocks whose drill power (hardness) is at most this tier; higher tiers also mine faster. Default: 0.",
+    "PowerUsage": "Player power used per mined block (and every second while drilling a creature). The drill stops when power is lower than this. Default: 0.",
+    "Range": "How far the drill reaches, in blocks. Default: 6.",
+    "Damage": "Damage per second dealt to creatures and other targets hit with the drill. Does not affect mining speed. Default: 1.",
+    "DrillColor": "Color of the drill's light while mining, RGB 0-255. Default: blue (100, 116, 255).",
+    "Sound": "Sound name of the drill's loop, played softly while the drill runs, slightly lower on harder blocks. Empty (default) or an unknown name = silent drill."
+  },
+  "EquipmentJSON": {
+    "Slot": "Equipment slot: Helmet, Shoulders, Chest, Arms, Legs, Boots, PowerGenerator, Flashlight or Scanner. An unknown slot skips the item.",
+    "Health": "Extra maximum health while worn. Bonuses of all worn items add up. Default: 0.",
+    "Power": "Extra maximum power while worn. Bonuses of all worn items add up. Default: 0.",
+    "ExplosionProtection": "Percent of explosion damage blocked, 0-100. Worn items add up, capped at 75% in total. Default: 0.",
+    "ShotProtection": "Percent of damage from bullets and bolts blocked (guards, other players' weapons), 0-100. Worn items add up, capped at 75% in total. Default: 0.",
+    "Flashlight": "Makes the item a flashlight when worn or held, with these light settings. Without it the player has no flashlight from this item.",
+    "Radar": "Makes the item a scanner when worn: sets how far object markers are shown and whether mass is shown.",
+    "ArmorModel": "Path of the .obj model drawn on the player's body, relative to the item folder or GameSet. Needs ArmorTexture too. Empty = not visible.",
+    "ArmorTexture": "Path of the PNG texture for ArmorModel, relative to the item folder or GameSet. Empty = armor not visible.",
+    "EquipSound": "Sound name played when the player equips the item. Empty (default) = no sound."
+  },
+  "ExplosiveJSON": {
+    "Radius": "Blast radius in blocks (1-32, default 4). Players and objects take damage inside it.",
+    "Penetration": "How much block durability the blast can break through along each ray (0-10000, default 100). Higher = deeper holes in strong blocks.",
+    "Damage": "Damage dealt to players and creatures in the radius (0-10000, default 50). Armor explosion protection reduces it.",
+    "DamageFalloff": "If true (default), damage drops to 0 towards the edge of the radius. If false, full damage everywhere in the radius.",
+    "PushStrength": "How hard the blast pushes players, drops and loose objects away (0-200, default 15). 0 = no push.",
+    "PushRadiusMultiplier": "Push reach as a multiple of Radius (1-8, default 2).",
+    "ChainDelay": "Seconds before another bomb caught in this blast explodes (0-5, default 0.15).",
+    "DropBlocks": "If true, destroyed blocks drop as items. Default false = they drop nothing.",
+    "OreDropChance": "With DropBlocks: chance (0-1) that an ore block (one with a SenseColor) drops its item. Default 1.",
+    "RockDropChance": "With DropBlocks: chance (0-1) that a plain block without a SenseColor (rock, ice, built blocks) drops its item. Default 1.",
+    "DestroyStorageItems": "If true, items inside destroyed storages and machines are lost. Default false = their contents drop."
+  },
+  "FaceTextures": {
+    "All": "Texture for every face that has no texture of its own. Texture name = file name without extension, global for the GameSet.",
+    "Up": "Texture for the top face. Empty = uses All.",
+    "Down": "Texture for the bottom face. Empty = uses All.",
+    "Left": "Texture for the left face. Empty = uses All.",
+    "Right": "Texture for the right face. Empty = uses All.",
+    "Forward": "Texture for the front face. Empty = uses All.",
+    "Back": "Texture for the back face. Empty = uses All."
+  },
+  "FallDamageJSON": {
+    "SafeHeight": "Fall height in blocks that causes no damage (default 3, like a fall of 3 blocks on Earth).",
+    "DamagePerBlock": "Damage per block fallen beyond SafeHeight (default 6 of 100 health, so a 20 block fall on Earth gravity kills). The fallen height is measured by the impact speed at this preset's gravity."
+  },
+  "FlashlightSettings": {
+    "Intensity": "Brightness of the flashlight beam. 1 = normal. Default: 1.",
+    "Range": "How far the beam reaches, in blocks. Default: 50.",
+    "InnerAngle": "Angle in degrees of the fully bright center of the beam. Default: 15.",
+    "OuterAngle": "Angle in degrees where the beam fades out completely; keep it larger than InnerAngle. Default: 25."
+  },
+  "GameModeJSON": {
+    "Id": "Number of the mode, saved in worlds and player files. 0 Survival, 1 Creative, 2 Spectator; 3-31 for new modes. Must be unique in the GameSet.",
+    "Key": "Short name for commands and the dashboard, e.g. gm explorer. Lower case, unique.",
+    "Name": "Name shown to players.",
+    "Base": "survival, creative or spectator: movement, inventory and interactions of the new mode. Ignored for ids 0-2.",
+    "Tag": "Up to 3 letters shown as a small tag before worlds of this mode in the world list. Empty = first letter of the name.",
+    "TagColor": "Tag colour as #RRGGBB. Empty = colour of the base mode.",
+    "Rules": "What players may do in this mode. Rules left empty use the base mode's value."
+  },
+  "GameModeRulesJSON": {
+    "BreakBlocks": "Players can break and drill blocks.",
+    "PlaceBlocks": "Players can place blocks.",
+    "UseWeapons": "Players can shoot weapons.",
+    "TakeDamage": "Players take damage (mobs, weapons, other players, explosions, falls, suffocation) and can die.",
+    "NeedOxygen": "Players use up oxygen outside air zones.",
+    "Collide": "Players bump into blocks and asteroids. Off = fly through everything (Spectator).",
+    "UseGravity": "Gravity generators pull the player down so they walk. Off = always float.",
+    "MobsAttack": "Mobs notice, chase and bite the player. Off = mobs ignore the player.",
+    "ConsumeItems": "Placing blocks, eating, repairing, spawning mobs and giving items use them up; the server checks the inventory. Off = items are never used up.",
+    "DropItemsOnDeath": "On death the inventory drops where the player died (unless the server keeps inventories).",
+    "UseItems": "Players can use and drop the items in their hotbar. Off = just watching.",
+    "CreativeInventory": "The inventory shows the creative window with every item for free.",
+    "InstantBreak": "Blocks break at once with any drill, like in Creative. Off = drilling takes time and drill power.",
+    "BreakUnbreakable": "Players can also break blocks that are normally unbreakable.",
+    "AreaTools": "Players can erase and fill whole areas with the creative area tools.",
+    "ShipLibrary": "Players can place saved ships from the ship library.",
+    "FreeFlashlight": "The flashlight works without a flashlight item.",
+    "ToggleFlight": "Double-tapping jump in a gravity zone switches to free flight and back, so players can build there without falling.",
+    "FullRadar": "The radar shows everything without a radar device.",
+    "CountStatistics": "Distance and other player statistics are counted.",
+    "StartItems": "New players get the GameSet's start items.",
+    "HotbarSlots": "Slots in each hotbar row (1-20). The first 10 slots are picked with the number keys, the rest with the mouse wheel.",
+    "HotbarRows": "Number of hotbar rows (1-3). Items in slots that do not exist in this mode move to the inventory or drop."
+  },
+  "GeneratorJSON": {
+    "MinAsteroidsInSector": "Fewest asteroid candidates placed in one sector (8192 blocks per side). Biome Density can keep fewer of them.",
+    "MaxAsteroidsInSector": "Most asteroid candidates placed in one sector. The real count is random between Min and Max, then filtered by biome Density.",
+    "RejectionSamples": "How many random tries the placer makes for each asteroid before it gives up. Higher fills crowded sectors better but takes longer.",
+    "MinDistanceBetweenAsteroids": "Minimum distance in blocks between asteroid centers in the whole sector. Biomes can ask for more with their own value.",
+    "BiomesMapNoiseFrequency": "Size of the biome regions. Smaller values make bigger regions (0.001 = regions of roughly a thousand blocks), larger values make many small patches.",
+    "Biomes": "Biome ids used in new worlds, in order. The order matters: each biome takes its SpawnChance share of the noise in this order.",
+    "FallbackBiome": "Biome used where none of the listed biomes is allowed at that distance from the world center. Empty = such places stay empty space.",
+    "PlayerSpawn": "Rules for the asteroid a new player starts next to.",
+    "Spacers": "Wandering spacers with loot, planned in every sector from the world seed.",
+    "Structures": "Generated structures (abandoned bases, stations): which structure files appear, where and how often. Only in worlds made with this version or newer."
+  },
+  "GravityGeneratorJSON": {
+    "Radius": "Reference radius in blocks: the default setting of a new generator and the radius at which it uses exactly Power. Default 32.",
+    "MinRadius": "Smallest radius in blocks players can set (1-1024, default 4).",
+    "MaxRadius": "Largest radius in blocks players can set (up to 1024, default 512).",
+    "Strength": "Reference gravity in m/s2: the default setting and the strength at which it uses exactly Power. Default 9.81.",
+    "MinStrength": "Weakest gravity players can set, in m/s2 (0.1-100, default 0.5).",
+    "MaxStrength": "Strongest gravity players can set, in m/s2 (up to 100, default 30).",
+    "Power": "Power used at the reference Radius and Strength, in EU (default 200). Use grows with the chosen radius; 0 while switched off.",
+    "StrengthPowerFactor": "How much the chosen strength changes power use (0..1, default 0.25). 0 = strength does not matter, 1 = use grows in direct proportion.",
+    "MaxRoomCells": "For room only mode: the largest room in cells that is filled completely (default 200000). In a bigger room gravity only reaches the cells near the generator, within its radius.",
+    "PlayerGravityScale": "How much stronger gravity pulls the walking player than the field strength (default 2.5, so jumps and falls feel quick). Fall damage heights use the same scaled gravity.",
+    "FallDamage": "Fall damage inside this field, used when no preset with its own fall damage is closest to the chosen strength.",
+    "EnabledOnPlace": "If true, a newly placed generator starts switched on. Default false = it starts off until a player turns it on.",
+    "InsideOnly": "If true, the generator starts in room only mode: gravity only reaches the air room around the generator within its radius and the doorways next to it, never through walls. Players can still change it in its window. Default false.",
+    "EnableSound": "Sound name played at the block when it is switched on. Default gravityGeneratorOn; empty = no sound.",
+    "DisableSound": "Sound name played at the block when it is switched off. Default gravityGeneratorOff; empty = no sound.",
+    "Presets": "Quick strength buttons in the generator window (default Moon, Mars, Earth, Jupiter). The preset nearest the chosen strength also picks fall damage.",
+    "BlackHole": "Optional Black hole option in the generator window: while it is selected the generator needs a huge amount of power and, once it gets it, collapses into a big explosion. Empty = no such option."
+  },
+  "GravityBlackHoleJSON": {
+    "Power": "Power the generator needs while Black hole is selected, in EU (default 9999).",
+    "Delay": "Seconds between getting enough power and the collapse (0-30, default 6). During this time it pulls players, creatures and items in.",
+    "CollapseSound": "Looping sound at the generator while it collapses; its pitch rises toward the end. Default blackHoleCollapse; empty = no sound.",
+    "ImplodeSound": "Sound played when the black hole swallows everything around it. Default blackHoleImplode; empty = no sound.",
+    "Explosion": "The blast: radius (up to 32), penetration, damage and push, like an explosive block."
+  },
+  "GravityPresetJSON": {
+    "Name": "Label of the preset button in the generator window.",
+    "Strength": "Gravity set by this preset, in m/s2. Kept inside the generator's min and max strength.",
+    "FallDamage": "Fall damage used while the chosen strength is nearest this preset. Empty = the generator's own FallDamage."
+  },
+  "ItemJSON": {
+    "Description": "Text shown in the item tooltip under its name. Leave empty for no description.",
+    "ID": "Unique item id: lower-case letters, digits and _, 2-64 characters, not starting with a digit. Renaming it later removes the item from existing worlds.",
+    "Name": "Name shown to players in tooltips, the inventory and the crafting window.",
+    "Type": "What the item does: item (plain material), weapon, drill, consumable, repair_tool, mob_spawner, picture or equipment. Each type adds its own settings. Default: item.",
+    "Category": "Id of the crafting category (tab) the item is listed in, from Crafting/categories.json. Empty or unknown = not shown in the crafting window.",
+    "Sprite": "Item icon. Sprite name = PNG file name without extension under Items/, global for the GameSet. The 3D hand model is also built from it.",
+    "MaxStack": "How many fit in one inventory slot, 1-255. Weapons, drills, equipment and pictures always stack to 1. Default: 1.",
+    "ModelDepth": "Thickness of the 3D model built from the sprite when held or dropped. 1 = normal, higher = thicker. Default: 1.",
+    "GlowColor": "Glow color of the item model when held or dropped (RGB 0-255). 0,0,0 = no glow.",
+    "BindsToOwner": "Stacks get the name of the player who crafts or picks them up, shown in the tooltip. Used by DNA samples: a DNA reconstructor only takes samples of its owner. Default: false.",
+    "Durability": "How much wear the item takes before it breaks; 0 = never wears out. Drills lose the block damage they deal, weapons 1 per shot, armor the share of each hit it absorbs. At 0 the item breaks and is removed; repair it at a repair bench before that. Default: 0. Items that wear out always stack to 1.",
+    "RepairMaterials": "Materials a repair bench uses for items without a crafting recipe (a full repair costs half of them). Items with a recipe use the recipe instead; without both they can only be repaired by combining two worn copies."
+  },
+  "LootEntry": {
+    "ID": "Item id that can drop. The table name is the file name in Generation/Loot (used by chests and mob Loot).",
+    "Probability": "Chance in percent (0-100) that this entry drops, rolled separately for each entry. Default: 100.",
+    "MinCount": "Smallest amount dropped. Default: 1.",
+    "MaxCount": "Largest amount dropped, capped at the item's stack size. Default: 1.",
+    "Weight": "Inside a Pick list: how often this entry is chosen compared to the others. 0 = never. Default: 1.",
+    "MinRolls": "Group entries only: fewest picks from the Pick list. Default: 1.",
+    "MaxRolls": "Group entries only: most picks from the Pick list. Default: 1.",
+    "MaxPerStructure": "Most of this item that all crates of one generated structure (station, outpost) can hold together; extra rolls give nothing. Use it for rare weapons and drills. 0 = no limit. Default: 0.",
+    "Pick": "Makes this entry a group: when its Probability hits, MinRolls-MaxRolls entries are chosen from this list by Weight. Leave ID empty."
+  },
+  "MobDeathParticlesJSON": {
+    "Color": "Particle color, RGB 0-255. Default: white.",
+    "Count": "Number of particles, 0-200. 0 = no death particles. Default: 0.",
+    "Speed": "Particle speed in blocks per second, 0-20. Default: 2.5.",
+    "Size": "Particle size in blocks, 0.01-2. Default: 0.12.",
+    "Life": "Seconds a particle lives, 0.1-5. Default: 0.9.",
+    "Radius": "Radius in blocks of the area the particles start in, 0-4. Default: 0.3."
+  },
+  "MobGunJSON": {
+    "Projectile": "Projectile file name from Projectiles without .json. Empty = no gun.",
+    "BurstCount": "Shots in one burst, 1-20. Default: 3.",
+    "ShotInterval": "Seconds between the shots of a burst. Default: 0.15.",
+    "BurstCooldown": "Seconds between bursts. Default: 1.2.",
+    "HeatPerShot": "Heat added by every shot, 0-1. At heat 1 the gun overheats. 0 = never overheats. Default: 0.1.",
+    "CoolRate": "Heat lost per second while not firing a burst. Default: 0.2.",
+    "OverheatTime": "Seconds the gun cannot fire after overheating; the guard keeps more distance meanwhile. Default: 3.",
+    "Spread": "Random aim error in degrees, 0-45. Default: 2.",
+    "Lead": "How much it aims ahead of a moving target. 0 = at the target, 1 = full lead. Default: 0.6.",
+    "Range": "Farthest distance in blocks it shoots at. Default: 20.",
+    "AimCone": "It fires only when the target is within this many degrees of where it faces. Default: 15.",
+    "MuzzleOffset": "Distance in blocks from the centre where shots start. Default: 0.5."
+  },
+  "MobCombatJSON": {
+    "MinRange": "If a target is closer than this (blocks), it backs off at once. Default: 5.",
+    "PreferredRange": "Distance in blocks it tries to keep while strafing around a target. Default: 9.",
+    "MaxRange": "Distance it keeps while its gun is overheated. Default: 15.",
+    "StrafeSpeed": "Speed in blocks per second while moving around a target. Default: 3.5.",
+    "RepositionInterval": "Seconds between picking a new spot around the target. Default: 1.6.",
+    "ThreatRadius": "A player shot that passes closer than this (blocks) counts as aimed at it and may make it dodge. Default: 2.5.",
+    "DodgeChance": "Percent chance (0-100) to dash sideways when a shot comes at it. Default: 0.",
+    "DodgeCooldown": "Seconds after a dodge before it can dodge again. Default: 2.5.",
+    "DodgeSpeed": "Dash speed in blocks per second. Default: 9.",
+    "DodgeTime": "Length of a dash in seconds. Default: 0.3.",
+    "SearchTime": "Seconds it searches the last known position of a lost target before it returns to its post. Default: 8.",
+    "StunDrift": "Random drift speed in blocks per second added when stunned, on top of the speed it already had. Default: 0.8.",
+    "StunDamping": "How fast a stunned creature loses its drift speed, per second (0 = keeps drifting, 0-20). Default: 0.35.",
+    "WakeTime": "Seconds the wake-up takes (power up, lift off the floor, turn, unfold the parts) before it can fight. Default: 1.8.",
+    "OpensDoors": "If true, it flies through closed doors while hunting and opens them on its way (not doors inside an active claim). Default: false.",
+    "AlertAlliesRange": "Creatures of the same kind within this many blocks are told about the player it spots, share sightings and attack from different sides. 0 = fights alone. Default: 0.",
+    "HearShotsRange": "Player shots fired within this many blocks wake it up and make it search where they came from. 0 = deaf to shots. Default: 0.",
+    "HearBlocksRange": "Blocks broken within this many blocks wake it up and make it search there, so drilling into rooms is noisy. 0 = deaf to it. Default: 0.",
+    "RushHealth": "Percent (0-100): when the player's health is at or below this, has no weapon in hand or is out of power, it rushes in to RushRange. 0 = only when unarmed or out of power. Default: 0.",
+    "RushRange": "Distance in blocks it closes to while rushing a weak player. Default: 3.",
+    "RetreatDamage": "Percent of its health (0-100) that, lost within 3 seconds, makes it fall back to cover for RetreatTime before returning. 0 = never retreats. Default: 0.",
+    "RetreatTime": "Seconds it stays back after a retreat. Default: 2.",
+    "InterceptRange": "Creatures listed in HostileMobs that fly at it, or come closer than 40% of this many blocks, are shot first, even while it fights a player (e.g. swarm needles). 0 = off. Default: 0.",
+    "NeedleInterceptRange": "Shootable homing shots of players (weapon Homing with Health) that home on this mob, fly at it or come closer than 40% of this many blocks are shot first, before players and creatures, while the mob is awake. 0 = off. Default: 0.",
+    "NeedleReactionTime": "Seconds a needle must be seen before the mob turns to shoot it (0-5). Higher = more needles get through. Default: 0.",
+    "NeedleInterceptChance": "Chance in percent (0-100) that the mob tries to shoot a needle at all; needles it decides to ignore fly on. Default: 100.",
+    "NeedleSpread": "Extra aim spread in degrees (0-45) when the mob shoots at a needle. Default: 0."
+  },
+  "MobBeamJSON": {
+    "Range": "Length of the mob's flashlight beam in blocks. Players inside the lit cone are seen even in the dark.",
+    "Angle": "Half angle of the beam cone in degrees.",
+    "Intensity": "Brightness of the beam light.",
+    "Offset": "How far in front of the mob center the beam starts, in blocks.",
+    "DarkLevel": "The beam turns on while the block light at the mob is below this level (0-1) and the mob is awake.",
+    "Color": "Beam color."
+  },
+  "MobGlowJSON": {
+    "EyeModel": "Path of the .obj of the eye part, relative to the GameSet folder, falling back to the game folder. Empty = no eye glow.",
+    "ThrusterModel": "Path of the .obj of the thruster glow. Empty = none.",
+    "DormantColor": "Eye colour while it rests at its post (the eye stays at a faint glow of this colour).",
+    "SearchColor": "Eye colour while it moves, searches or returns.",
+    "AlertColor": "Eye colour while it fights.",
+    "ThrusterColor": "Colour of the thruster glow at full power."
+  },
+  "MobJSON": {
+    "Variants": "Different looks of the creature. Each creature picks one by weight from its spawn seed, so every player sees the same look. Empty = only Model and Parts.",
+    "Beam": "Optional flashlight beam the mob turns on when it is awake in the dark (security guard drones).",
+    "Id": "Unique creature id, used by spawner items, asteroid Mobs lists and commands.",
+    "Name": "Name shown to players. Empty = the Id is used.",
+    "Behaviour": "AI behaviour of the creature: parasite (crawls, eats blocks, bites), guard (flying drone that guards a post and shoots), egg (grows on a wall and launches creatures) or homing (flies at a target like a rocket). An unknown value skips the creature.",
+    "Model": "Path of the .obj model, relative to the GameSet folder, falling back to the game folder.",
+    "Texture": "Path of the PNG texture for the model, relative to the GameSet folder, falling back to the game folder.",
+    "Scale": "Size of the model and its hit area. 1 = original size. Minimum 0.05. Default: 1.",
+    "Radius": "Radius of the collision sphere in blocks, 0.1-0.49. Default: 0.4.",
+    "Health": "Hit points. Minimum 1. Default: 20.",
+    "MinDamage": "Smallest damage of one bite on a player. Default: 5.",
+    "MaxDamage": "Largest damage of one bite; each bite rolls between MinDamage and MaxDamage. Default: 10.",
+    "AttackRange": "Distance in blocks from which it can bite. Minimum 0.5. Default: 1.6.",
+    "AttackCooldown": "Seconds between bites. Minimum 0.1. Default: 1.2.",
+    "Speed": "Normal movement speed in blocks per second (wandering, going to food). Default: 2.5.",
+    "ChaseSpeed": "Speed in blocks per second while chasing a player. Default: 4.",
+    "FleeSpeed": "Speed in blocks per second while running away from a player. Default: 5.",
+    "TurnSpeed": "How quickly it turns to face its direction. Higher = faster turns. Default: 6.",
+    "SightRange": "Distance in blocks at which it notices players inside its field of view. Default: 14.",
+    "FieldOfView": "Viewing angle in degrees, 0-360. Players outside it are noticed only within HearingRange. Default: 140.",
+    "HearingRange": "Players closer than this (in blocks) are noticed from any direction. Default: 4.",
+    "ForgetTime": "Seconds after losing sight of a player before it gives up. Default: 4.",
+    "FleeChance": "Percent of spawned creatures (0-100) that are timid and run away from players instead of attacking. Default: 0.",
+    "DarkSightRange": "Distance in blocks at which it notices a player who has the flashlight off and stands in the dark (half when the player crouches). Players with the light on, in lit places or in the mob's beam are noticed at SightRange. 0 = light makes no difference. Default: 0.",
+    "SneakNoticeRange": "Distance in blocks within which it notices a player who sneaks with slow walk (Alt); farther sneaking players are ignored until the mob is hurt. 0 = sneaking makes no difference. Default: 0.",
+    "WatchChance": "Percent chance (0-100) that it only watches a player it notices instead of attacking; it still attacks when it is hurt. Default: 0.",
+    "ReturnDistance": "After fleeing, it flies back to where it lived when it is farther away than this many blocks. 0 = never returns. Default: 0.",
+    "EatTime": "Seconds it takes to eat one block. Minimum 0.1. Default: 3.",
+    "FoodSearchRadius": "Distance in blocks it searches for edible blocks when hungry, 1-32. Default: 8.",
+    "MealIntervalMin": "Seconds between meals when a player is within MealNearDistance. Default: 60.",
+    "MealIntervalMax": "Seconds between meals when the nearest player is near MealFarDistance. Default: 600.",
+    "MealNearDistance": "Player distance in blocks below which it gets hungry fastest (MealIntervalMin). Default: 24.",
+    "MealFarDistance": "Player distance in blocks beyond which it never gets hungry, so far-away creatures don't eat the world. Default: 96.",
+    "EdibleBlocks": "Block ids it eats. Empty = natural asteroid blocks. Also used by RequiresNaturalBlocks for spawning.",
+    "Loot": "Loot table dropped on death: a file name from Generation/Loot without .json. Empty = no drop.",
+    "Spawn": "Global natural spawn rules for this creature. Asteroid Mobs lists can limit it to certain asteroids and override some limits.",
+    "Sounds": "Sounds the creature plays (idle, alert, bite, hurt, death, eat) and their volume.",
+    "DeathParticles": "Particle burst shown when the creature dies. Count 0 = none.",
+    "Electronic": "If true, EMP projectiles (projectile Emp section) stun it: it drifts without control, cannot move or shoot and its eye goes dark. Default: false.",
+    "IgnoresGravity": "If true, gravity generator fields do not pull it (flying robots). Default: false.",
+    "HostileMobs": "Ids of creatures it attacks on sight (guard behaviour). Empty = only players.",
+    "Gun": "Ranged weapon of the guard behaviour: projectile, bursts and overheating. Empty Projectile = no gun.",
+    "Combat": "Ranged fighting of the guard behaviour: distances it keeps, strafing, dodging, searching and stun drift.",
+    "Glow": "Unlit parts drawn over the model: an eye that changes colour with the creature's state and thrusters that flicker.",
+    "StunParticles": "Spark bursts shown again and again while it is stunned by an EMP. Count 0 = none.",
+    "Animation": "How the model moves: organic (breathes, squashes when bitten or hurt), pulse (slow living pulse, faster while hunting, squeezes when it launches, swells before it bursts) or mechanical (keeps its size, unfolds its Parts when it wakes, jolts when hit). Default: organic.",
+    "Parts": "Extra models drawn with the creature's texture: they fold away while it is dormant (mechanical animation), e.g. gun arms, or grip like claws that open and snap shut when it bites or eats (Trigger grip, organic animation).",
+    "Anchored": "If true, it never moves or gets pushed: an egg behaviour creature grows on the nearest wall or ceiling and faces away from it (model +Z). Default: false.",
+    "Solid": "If false, other bodies and players pass through it; it can still be shot. Use it for flying missiles. Default: true.",
+    "AlertParticles": "Particle burst shown when it starts hunting (an egg noticing a player, a needle leaving its egg). Count 0 = none.",
+    "LaunchParticles": "Particle burst at the launch point (Launcher.Offset along its front) every time it launches a creature. Count 0 = none.",
+    "Launcher": "Egg behaviour: the creature it launches at a target, how many and how fast. After the last one the egg bursts and dies.",
+    "Homing": "Homing behaviour: how the creature flies at its target like a small rocket, hits it and dies.",
+    "BaitBlocks": "Block ids it is lured to: a hungry mob goes for the nearest one within BaitRadius on its asteroid or ship and eats it. Bait blocks also count as edible.",
+    "BaitRadius": "How far a hungry mob notices bait blocks, 1-64 blocks. Default: 32."
+  },
+  "MobLauncherJSON": {
+    "Mob": "Id of the creature it launches, usually one with the homing behaviour (e.g. swarm_needle). Empty = launches nothing.",
+    "Count": "Creatures launched in its life, 0-32. After the last one it bursts and dies. Default: 5.",
+    "FirstDelay": "Seconds between noticing a target and the first launch. Default: 1.",
+    "Interval": "Seconds between two launches. Default: 2.",
+    "BurstDelay": "Seconds it swells after the last launch before it bursts. Default: 1.",
+    "Offset": "Distance in blocks from its centre along its front (model +Z) where launched creatures appear. Default: 0.5.",
+    "BurstRange": "When a player it targets comes this close (blocks), it stops launching and starts to burst. 0 = only after the last launch. Default: 0.",
+    "BurstRadius": "Blocks around it that its burst reaches. Default: 3.",
+    "BurstDamage": "Damage of the burst to a player at its centre; half of it at the edge of BurstRadius. 0 = no damage. Default: 0.",
+    "BurstKnockback": "Speed in blocks per second the burst pushes players away. Default: 0.",
+    "UnfiredDrop": "Item id it drops on death for the creatures it has not launched yet: with N left it drops between max(1, N/3) and N of it, on top of its Loot. Empty = nothing extra. Default: empty."
+  },
+  "MobHomingJSON": {
+    "LaunchSpeed": "Speed in blocks per second when it leaves the launcher. Default: 3.",
+    "Acceleration": "Blocks per second it gains every second until it reaches ChaseSpeed. Default: 10.",
+    "TurnRate": "Degrees per second it can turn toward its target. Lower = easier to dodge. Default: 120.",
+    "HitDistance": "Distance in blocks to a creature target at which it hits, deals MinDamage-MaxDamage and dies. Players are hit when the mob Radius touches their body sphere (0.45 around the torso). Default: 0.8.",
+    "LifeTime": "Seconds before it falls apart on its own. Default: 8.",
+    "ArmTime": "Seconds after launch before touching a block destroys it. Default: 0.3.",
+    "TurnAcceleration": "Degrees per second it gains in turn speed every second, up to TurnRate; it eases out of the turn as it lines up. Higher = sharper turns, 0 = turns at TurnRate at once. Default: 0.",
+    "Knockback": "Speed in blocks per second a hit player is pushed along its flight direction. Default: 0.",
+    "Spread": "Blocks it aims beside its target at a random point, closing in over the last 8 blocks, so creatures fly different paths. Default: 0."
+  },
+  "MobPartJSON": {
+    "Model": "Path of the .obj of the part, authored around its pivot, relative to the GameSet folder, falling back to the game folder.",
+    "Pivot": "Position of the part's pivot in the creature's model space when unfolded (blocks; +Z = forward, +Y = up).",
+    "FoldedOffset": "Offset in blocks added to the pivot while folded.",
+    "FoldedRotation": "Rotation in degrees (X, Y, Z) of the part while folded.",
+    "Rotation": "Rest rotation in degrees (X, Y, Z) of the part around its pivot; the other rotations turn the part around its own axes after it, so one claw model can be placed around a mouth. Default: none.",
+    "OpenRotation": "Grip parts: rotation in degrees (X, Y, Z, own axes) when the grip is fully open, before a bite or a chew.",
+    "ClosedRotation": "Grip parts: rotation in degrees (X, Y, Z, own axes) when the grip snaps shut.",
+    "Trigger": "What moves the part: unfold (default, comes out of its folded pose when the creature wakes up), hang (only while it is awake and has free space below it, e.g. tentacles) or grip (always out; opens and snaps shut when it bites or eats, twitches while idle, e.g. claws).",
+    "Sway": "Swinging of the part in degrees while it is out, 0-45. Default: 0."
+  },
+  "MobVariantJSON": {
+    "Model": "Body .obj of this look, relative to the GameSet folder, falling back to the game folder. Empty = the creature's Model.",
+    "Weight": "How often this look is picked compared with the other variants. 0 = never.",
+    "Parts": "Extra moving parts of this look, added to the creature's own Parts."
+  },
+  "MobVectorJSON": {
+    "X": "X value.",
+    "Y": "Y value.",
+    "Z": "Z value."
+  },
+  "MobSoundsJSON": {
+    "Idle": "Sound played now and then while awake (never while dormant, waking, eating or stunned). Sound name = audio file name without extension, global for the GameSet. Empty = silent.",
+    "Alert": "Sound played when it starts hunting a player. Empty = none.",
+    "Bite": "Sound played when it bites. Empty = none.",
+    "Hurt": "Sound played when it takes damage. Empty = none.",
+    "Death": "Sound played when it dies. Empty = none.",
+    "Eat": "Sound played while eating a block. Empty = none.",
+    "IdleIntervalMin": "Shortest wait between idle sounds in seconds (at least 0.5). Default: 6.",
+    "IdleIntervalMax": "Longest wait between idle sounds in seconds. Default: 16.",
+    "Volume": "Volume of all its sounds. 1 = normal. Default: 1.",
+    "Shoot": "Sound played for every shot of its gun. Empty = none.",
+    "Stunned": "Sound played when an EMP stuns it. Empty = none.",
+    "Wake": "Sound played when it wakes up from dormancy. Empty = none.",
+    "Recover": "Sound played when it powers back on after an EMP stun. Empty = none."
+  },
+  "MobSpawnJSON": {
+    "Patrols": "Extra creatures per generated structure that patrol a loop through the lowest floor of its main piece instead of resting at a post. Default: 0.",
+    "PatrolSpeed": "Speed of patrolling creatures as a share of Speed, 0.1-2. Default: 0.7.",
+    "Enabled": "If true, the creature spawns naturally near players. Spawner items work either way. Default: false.",
+    "MaxPerChunk": "Most creatures of this kind in one 32-block chunk. Asteroid Mobs entries can override it. Default: 1.",
+    "MaxTotal": "Most creatures of this kind alive in the world at once. Default: 16.",
+    "MaxLightLevel": "Spawns only where light is at most this level, 0-15. 0 = darkness only. Asteroid Mobs entries can override it. Default: 0.",
+    "RequiresNaturalBlocks": "If true, spawns only next to a block it can eat (EdibleBlocks, or natural asteroid blocks), so not inside player bases. Default: true.",
+    "Interval": "Seconds between spawn attempts. Default: 5.",
+    "Chance": "Chance in percent (0-100) that a spawn attempt is made. Default: 30.",
+    "MinPlayerDistance": "Never spawns closer than this to a player, in blocks. Default: 16.",
+    "MaxPlayerDistance": "Spawns only in asteroids within this distance of a player, in blocks. Default: 48.",
+    "DespawnDistance": "Creatures farther than this from every player (in blocks) are removed. Default: 128.",
+    "Structures": "Generated structure ids (e.g. derelict_station). If set, it spawns only inside these structures, a fixed number per structure, and killed ones never come back.",
+    "MinPerStructure": "Fewest creatures in one structure listed in Structures. The count per structure is picked from the structure's seed. Default: 2.",
+    "MaxPerStructure": "Most creatures in one structure listed in Structures. Default: 4.",
+    "StructureRange": "Structure creatures appear once a player is closer than the structure's radius plus this many blocks. Default: 24.",
+    "RequiresCave": "If true, spawns only in caves: walls must be found within CaveRadius blocks in all six directions, so never in open space or on the surface. Default: false.",
+    "CaveRadius": "Blocks searched in each direction for a cave wall when RequiresCave is on. Default: 12."
+  },
+  "LocatorItemJSON": {
+    "Range": "Farthest distance in blocks at which a station is found; the search covers the current sector and its neighbours. Default: 12000.",
+    "Sound": "GameSet sound played when the locator is used (also heard by nearby players). Empty: no sound."
+  },
+  "MobSpawnerItemJSON": {
+    "Mob": "Id of the creature to spawn, from the Mobs folder. Using the item spawns it where you look; in survival one item is used up.",
+    "UseCooldown": "Seconds between two spawns. Default: 0.5."
+  },
+  "ModConfig": {
+    "ModId": "Unique id of the GameSet, saved in worlds. Block and item ids get it as prefix (default:iron). Without it the folder name is used. Don't change it after release.",
+    "ModName": "Name shown in the GameSet list in Create World and the menus.",
+    "Description": "Short description shown in the GameSet list.",
+    "Author": "Author name shown in the GameSet list.",
+    "Version": "Version text of the GameSet, shown to players. Default: 0.",
+    "OxygenConsumeInterval": "Seconds between oxygen losses while the player is outside breathable air. 0 = oxygen is never used up. Default: 10.",
+    "Extends": "What this GameSet is built on. \"empty\" = a GameSet of its own built on Empty. Any other id = an extension of that GameSet; \"*\" = an extension for any GameSet; a list [\"default\", \"my_set\"] = an extension for those GameSets.",
+    "Includes": "Ids of other extensions that load before this one and are added to the world automatically. Only for extensions.",
+    "OptionalIncludes": "Ids of extensions this one works with but does not need. They are not added to the world; when the world uses them too, they load first and the content in With/<id>/ is loaded as well. Only for extensions.",
+    "ItemsOnStart": "Items given to a new player in survival. Equipment goes to a free equipment slot. Extension start items are added to these.",
+    "MinBaseVersion": "Extensions: lowest Version of the base GameSet this extension works with. Older bases are refused. Empty = any.",
+    "MaxBaseVersion": "Extensions: highest Version of the base GameSet this extension works with. Newer bases are refused. Empty = no limit."
+  },
+  "Modlighting": {
+    "AmbientColor": "Base light color of the world (Optional/lighting.json), RGB 0-255. Darker values make unlit areas darker. Default: white.",
+    "FogColor": "Color of the distance fog, RGB 0-255. Default: black.",
+    "FogDensity": "Fog strength, 0-100. 0 = no fog, 100 = everything black. Default: 10.",
+    "CaveAmbient": "How much of the ambient light reaches enclosed places inside asteroids (caves, tunnels, dug rooms), 0-100 %. Lamps and flashlights are not affected. Default: 25."
+  },
+  "OxygenGeneratorJSON": {
+    "WaterItem": "Id of the item that fills the water tank. Default water.",
+    "TankCapacity": "How many water items the tank holds (minimum 1, default 30).",
+    "WaterConsumeInterval": "Seconds of work per water item used from the tank (default 120). Water is only used while it is filling a room.",
+    "WaterFillInterval": "Seconds to move one water item from the slot into the tank (default 1, minimum 0.05).",
+    "EmptySound": "Sound name played at the block when the tank runs dry. Default oxygenGeneratorEmpty; empty = no sound.",
+    "Volume": "Air budget of one running generator in blocks (default 137000, 1-10000000). A sealed room gets air while its volume is at most the sum of the budgets of the running generators inside it.",
+    "GaugeTop": "First row (texture pixels from the top, default 0) of the water gauge in the wall textures. Together with GaugeBottom it generates 5 fill steps between the Empty and Active textures (EmptyInactive and Inactive when unpowered) at load.",
+    "GaugeBottom": "Last row of the water gauge (default 0 = no gauge, the generator only shows its Active and Inactive looks)."
+  },
+  "ChargerJSON": {
+    "Resource": "What the charger refills: health or power. Default health.",
+    "Capacity": "Supply in health or power points before the charger goes dark and shows its Inactive textures (1-1000). Default 75.",
+    "Rate": "Points given per second while the player holds use (1-200). Default 20.",
+    "StartSound": "GameSet sound played when charging starts.",
+    "ChargeSound": "GameSet sound looped while charging.",
+    "EmptySound": "GameSet sound played when the charger is empty or the player is already full."
+  },
+  "PictureFrameJSON": {
+    "Width": "Width of the frame in blocks (1-4, default 1). Sets the block size.",
+    "Height": "Height of the frame in blocks (1-4, default 1). Sets the block size.",
+    "Pictures": "List of picture item ids that can be placed in this frame. Other pictures are refused.",
+    "ViewDistance": "Distance in blocks up to which the picture is drawn (4-256, default 64)."
+  },
+  "PictureItemJSON": {
+    "Picture": "PNG file of the artwork, relative to the GameSet folder (usually Pictures/name.png). The Sprite is only the small inventory icon.",
+    "Width": "Width of the picture in blocks (1-4). It only fits frames of the same size.",
+    "Height": "Height of the picture in blocks (1-4). It only fits frames of the same size."
+  },
+  "PipeJSON": {
+    "TransferInterval": "Seconds between moved items: the pipe moves one item per interval (0.05-60, default 1).",
+    "Power": "Power used by the pipe, in EU (0-1000, default 5).",
+    "OutputSides": "Sides the pipe pushes items to, relative to the block: Up, Down, Left, Right, Forward, Back. Default all but Down. Input sides are removed from this list.",
+    "InputSides": "Sides the pipe pulls items from, relative to the block: Up, Down, Left, Right, Forward, Back. Default Down.",
+    "FilterSlots": "Filter slots in the pipe window (1-9, default 6). The window's mode (Any, Only, All except) and match (Item, Kind, Category) decide which items the pipe moves."
+  },
+  "SorterJSON": {
+    "TransferInterval": "Seconds between sorted items: the sorter moves one item per interval (0.05-60, default 0.25).",
+    "Power": "Power used by the sorter, in EU (0-1000, default 10).",
+    "FilterSlots": "Filter slots per output side in the sorter window (1-9, default 6).",
+    "InputSides": "Sides the sorter takes items from, relative to the block: Up, Down, Left, Right, Forward, Back. Default Down. Every other side is an output with its own mode (Off, Only, All except, Rest) and filters."
+  },
+  "PlayerSpawnJSON": {
+    "MinAsteroidRadius": "New players only start next to asteroids at least this big (radius in blocks). 0 = any size.",
+    "ExcludedAsteroids": "Asteroid ids new players never start next to (for example ice asteroids without ores).",
+    "PreferredSpawnBiome": "Biome id new players prefer to start in. Empty or none = any biome. Ignored when no asteroid of that biome is nearby.",
+    "MinDistanceFromCenter": "New players start next to asteroids at least this far from the world center, in blocks. Ignored when none is found in the starting sector.",
+    "MaxDistanceFromCenter": "New players start next to asteroids up to this distance from the world center, in blocks. 0 = no limit.",
+    "HealthOnSpawn": "Health in percent of the maximum when a player starts or respawns (1-100).",
+    "PowerOnSpawn": "Power in percent of the maximum when a player starts or respawns (0-100).",
+    "OxygenOnSpawn": "Oxygen in percent of the maximum when a player starts or respawns (0-100)."
+  },
+  "PowerGeneratorJSON": {
+    "Power": "Power the generator produces for its electrical network, in EU (0-1600, default 50)."
+  },
+  "ProjectileJSON": {
+    "Speed": "Flight speed in blocks per second. Default: 5.",
+    "MaxTravelDistance": "Distance in blocks after which the projectile disappears. Default: 100.",
+    "Length": "Length of the visible tracer in blocks (visual only). Default: 1.",
+    "Thickness": "Thickness of the visible tracer in blocks (visual only). Default: 0.2.",
+    "Color": "Tracer color, RGB 0-255. Default: blue (0, 0, 255).",
+    "Look": "Mob id whose model is drawn instead of the tracer line, e.g. swarm_needle. The model points along the flight and glows in Color. Empty = the tracer line. Default: empty.",
+    "LookScale": "Size of the Look model compared to the mob (0.05-10). Default: 1.",
+    "Damage": "Damage to players and creatures on hit, 0-255. Default: 0.",
+    "DamageBlocks": "Durability damage to blocks, 0-255. Leftover damage carries on to the next block. 50 or more plays an explosion sound. Default: 0.",
+    "Penetration": "Strongest block durability it can damage, 0-255. Blocks with more durability stop it without damage. Default: 255.",
+    "RicochetAngle": "Hits flatter than this angle (degrees from the surface) bounce off instead of damaging. 0 = never ricochets. Needs PossibleRicochets.",
+    "PossibleRicochets": "How many times the projectile can bounce off surfaces (at most 5 are used). 0 = none. Default: 0.",
+    "MaximumBlocksCanDestroy": "How many blocks one shot can break through in a row while damage is left. Default: 1.",
+    "AfterDestroyBlockDeviation": "Largest random turn in degrees (0-180) of the flight after each block the projectile breaks through. 0 = keeps flying straight. Default: 0.",
+    "DropBlock": "If true, blocks destroyed by the projectile drop their item. Default: false.",
+    "ImpactSphere": "If true, a flash sphere and an explosion effect appear where the projectile ends (visual only). Default: false.",
+    "ImpactExplosionRadius": "Size in blocks of the explosion effect shown with ImpactSphere (visual only, no damage). 0 = no explosion effect. Default: 0.",
+    "ImpactSound": "GameSet sound played where the projectile ends (a hit or its maximum distance), heard up to 60 blocks away. Empty = none. Default: empty.",
+    "BreaksOnly": "Block ids this projectile can damage (e.g. window). Empty = any block its Penetration allows.",
+    "Emp": "Electromagnetic pulse: stuns creatures marked Electronic for StunSeconds and shuts down the power network of hit blocks for NetworkMinSeconds-NetworkMaxSeconds; PlayerPowerDrain and PlayerJamSeconds drain a hit player's power and stop it from recharging."
+  },
+  "ProjectileEmpJSON": {
+    "StunSeconds": "Seconds an Electronic creature is stunned on a hit, 0-60. 0 = no EMP. Default: 0.",
+    "NetworkMinSeconds": "Shortest time a hit block's power network is shut down, 0-60 seconds. Electrical blocks within one block of the hit stop working with their whole network. Default: 0.",
+    "NetworkMaxSeconds": "Longest time a hit block's power network is shut down, 0-60 seconds; the time is picked between min and max. 0 = power networks are not affected. Default: 0.",
+    "PlayerPowerDrain": "Power taken from a hit player, 0-100. Players in creative are not affected. Default: 0.",
+    "PlayerJamSeconds": "Seconds a hit player's power does not recharge, 0-30. A new hit does not extend a running block. Default: 0."
+  },
+  "RadarSettings": {
+    "Range": "How far away asteroid and ship markers are shown while this radar is equipped, in blocks (meters). Default 1000.",
+    "ShowMass": "If true, markers also show the mass of asteroids and ships. Default false."
+  },
+  "RecipeJSON": {
+    "Type": "Machine that runs this recipe, matching the machine block's Type (for example furnace or crusher). In Recipes/<machine>.json it comes from the file.",
+    "DurationSec": "Seconds the machine needs for one run. Default: 20.",
+    "Ingredient": "Item put into the machine and how many one run uses. Only one recipe per machine and ingredient. In recipes.json it defaults to the folder's entry.",
+    "Product": "Item the machine makes and how many per run."
+  },
+  "RecipejSONType": {
+    "Type": "Machine type for all recipes in this group, matching the machine block's Type (for example furnace or crusher).",
+    "Recipes": "Recipes this machine can process."
+  },
+  "RecipesJSON": {
+    "RecipeCatalog": "Machine recipe groups, one per machine type, each with its list of recipes."
+  },
+  "RepairMaterialJSON": {
+    "Item": "Id of the material item.",
+    "Quantity": "How many count as the full set; a full repair uses half of them. Default: 1."
+  },
+  "RepairToolItemJSON": {
+    "RepairTime": "Seconds to repair a fully damaged block. Damaged blocks heal proportionally faster.",
+    "PowerPerSecond": "Power used per second while repairing.",
+    "Range": "How far away blocks can be repaired, in blocks."
+  },
+  "SpotlightJSON": {
+    "Power": "Power used while the spotlight is on, in EU (0-8000, default 10). It only shines while powered.",
+    "Range": "How far the light reaches, in blocks (1-120, default 30).",
+    "BeamLength": "Longest visible beam in blocks (0-120, default 40). The beam never reaches further than Range; 0 hides it.",
+    "Angle": "Outer half angle of the light cone in degrees (2-80, default 22).",
+    "Intensity": "Brightness of the light (0-10, default 2).",
+    "Color": "Light color as r, g, b (0-255)."
+  },
+  "GyroscopeJSON": {
+    "Torque": "Turning force in N·m (0-1000000, default 400) the gyroscope adds to the ship's flight assist while powered. The torques of all powered gyroscopes on a ship add up; the assist cancels thruster imbalance and stops unwanted rotation up to that sum.",
+    "Power": "Power used by the gyroscope, in EU (0-8000, default 10). It only works while powered."
+  },
+  "ShipCameraJSON": {
+    "Power": "Power used by the camera, in EU (0-8000, default 15). It must be powered to view through it."
+  },
+  "ShipConsoleJSON": {
+    "Buttons": "Number of key groups players can bind ship parts to (1-16, default 8).",
+    "Power": "Power used by the console, in EU (0-8000, default 15). It must be powered to sit at it.",
+    "Weapons": "If true, the console only controls cannons (weapons station). Default false.",
+    "Flight": "If true (default), the console flies the ship: automatic thrusters and mouse steering. Ignored when Weapons is on."
+  },
+  "ShipPhysicsSettings": {
+    "MaxSpeed": "Highest speed of every ship in blocks per second, also for thrusters with a higher MaxSpeed. Each thruster has its own MaxSpeed below this. Minimum 0.1. Default: 20 (Default GameSet: 40).",
+    "MaxAngularSpeed": "Top turning speed of ships in radians per second (1.5 is about 86 degrees per second). Default: 1.5.",
+    "LinearDamping": "Speed a ship loses per second (blocks per second) when no thruster is firing. 0 = keeps drifting forever. Default: 0.25.",
+    "AngularDamping": "Turning speed a ship loses per second (radians per second) when no thruster is firing. 0 = keeps spinning. Default: 0.03.",
+    "AngularDrag": "Share of its turning speed a ship loses per second, also while thrusters fire (0-10). Limits how fast crooked thrusters can spin a ship. 0 = off. Default: 0.3.",
+    "LinearSnap": "Below this speed (blocks per second) a drifting ship stops completely. Default: 0.025.",
+    "AngularSnap": "Below this turning speed (radians per second) a drifting ship stops rotating. Default: 0.003.",
+    "MaxStep": "Longest physics step in seconds, 0.001-0.25. On slow frames ships move less instead of passing through blocks. Default: 0.05.",
+    "BoardDistance": "A player this close to a ship block (in blocks) starts moving with the ship. Minimum 0.5. Default: 2.5.",
+    "LeaveDistance": "A riding player farther than this from all ship blocks (in blocks) stops moving with it. At least BoardDistance + 0.5. Default: 5.",
+    "CollisionBounce": "How much a ship bounces back when it hits something, 0..1. 0 = no bounce, 1 = full bounce. Default: 0.2.",
+    "FuelPerThrust": "Fuel units a firing thruster burns per second for each unit of its Force, divided by the thruster's FuelEfficiency; at its top speed only for the part of the force that still brakes or turns the flight. With the default 0.0058 a Standard Thruster (360, efficiency 1) empties a Small Fuel Tank (1000 units) in about 8 minutes. 0 = thrusters need no fuel.",
+    "FuelPerTorque": "Fuel units the gyroscopes burn per second for each N·m of torque they use to turn or steady the ship. Default 0.0003. 0 = gyroscopes need no fuel."
+  },
+  "SignJSON": {
+    "Width": "Width of the sign in blocks (1-4, default 1). Wider signs should use one texture spanning all cells (see CellPixels).",
+    "MaxLines": "Maximum number of text lines players can write (1-16, default 4).",
+    "MaxLineLength": "Maximum characters per line (1-256, default 15).",
+    "DefaultText": "Text a newly placed sign shows. Empty by default.",
+    "TextColor": "Default text colour: a colour name like white, black or red, or a hex code like #2b2118 (default).",
+    "Align": "Default text alignment: left, center (default) or right.",
+    "PixelsPerBlock": "Resolution of the text image per block of sign width (32-256, default 96). Higher = sharper text.",
+    "Margin": "Empty border around the text in pixels of the text image (default 4, up to a quarter of PixelsPerBlock).",
+    "Glow": "If true, the text is always fully lit, even in the dark. Default false = lit like the surroundings.",
+    "ViewDistance": "Distance in blocks up to which the text is drawn (4-256, default 48).",
+    "Font": "Path to a .ttf font file for the text. Empty (default) = the built-in pixel font."
+  },
+  "NeonSignJSON": {
+    "DefaultColor": "Neon colour of a newly placed sign: pink (default), red, orange, yellow, green, cyan, blue, purple or white. Players can change it."
+  },
+  "SoundGroup": {
+    "Place": "Sound name played when the block is placed. Default blockPlaceDefault; unknown names use the default.",
+    "Destroy": "Sound name played when the block is destroyed. Default blockDestroyDefault; unknown names use the default.",
+    "Footsteps": "List of sound names for footsteps on this block in gravity, one picked at random. Empty = stone sounds on asteroid blocks, metal on others.",
+    "Working": "Sound name looped quietly at the machine while it works (furnaces and crushers while processing, disassemblers while busy, generators while producing power). Empty (default) = silent.",
+    "Finished": "Sound name played at the machine each time it finishes an item (processing machines and disassemblers). Empty (default) = none."
+  },
+  "SpacerSpawnJSON": {
+    "MinPerSector": "Fewest spacers planned in one sector (8192 blocks per side).",
+    "MaxPerSector": "Most spacers planned in one sector, never more than 10. 0 = no spacers.",
+    "Loot": "Loot table of the spacers (file name in Generation/Loot). Every spacer rolls it with its own seed.",
+    "ActivationDistance": "A spacer appears when a player comes this close to its place, in blocks.",
+    "DeactivationDistance": "A spacer disappears (and stops costing time) when every player is farther away than this, in blocks.",
+    "MinDistanceFromAsteroid": "Smallest gap in blocks between a spacer's place and the asteroid it floats next to.",
+    "MaxDistanceFromAsteroid": "Largest gap in blocks between a spacer's place and the asteroid it floats next to.",
+    "WanderRadius": "How far in blocks a spacer flies around its place.",
+    "Speed": "Flying speed of a spacer in blocks per second."
+  },
+  "SpawnParametersJSON": {
+    "GiveItemsOnStart": "Items every new player gets, with where they go (hand, hotbar, inventory, equipment). Extensions can add more in their config.json ItemsOnStart.",
+    "SpawnSettings": "Where new players start and with how much health, power and oxygen. Also used for respawns."
+  },
+  "StructureRuleJSON": {
+    "Structure": "Id of the structure to generate: the file name of a structure in the GameSet's Structures folder (without .json).",
+    "Placement": "Asteroid = built into a fitting asteroid (its air cells carve rooms into the rock), Space = floats alone in space.",
+    "Chance": "Percent chance (0-100) that a sector gets this structure at all.",
+    "MinPerSector": "Fewest copies tried in a sector that rolled the Chance.",
+    "MaxPerSector": "Most copies tried in a sector (at most 32). 0 = off. Fewer appear when no fitting asteroid or free space is found.",
+    "MinDistanceFromCenter": "Only generated at least this far from the world center (where players start), in blocks.",
+    "MaxDistanceFromCenter": "Only generated up to this distance from the world center, in blocks. 0 = no limit.",
+    "Biomes": "Biome ids where it may appear. Empty = every biome.",
+    "Asteroids": "Asteroid ids it may be built into (Placement Asteroid). Empty = every asteroid type.",
+    "MinAsteroidRadius": "Smallest asteroid radius in blocks it is built into (Placement Asteroid). Use about half the structure's size.",
+    "MinDepth": "How deep its center lies at least (Placement Asteroid): 0 = on the surface, 1 = in the core.",
+    "MaxDepth": "How deep its center lies at most (Placement Asteroid): 0 = on the surface, 1 = in the core.",
+    "Clearance": "Free space in blocks kept around it to asteroids and other structures (Placement Space). Default 48.",
+    "Fog": "Optional fog zone: while the camera is inside the structure radius plus Margin, the fog density fades to Density and back to the GameSet fog after leaving."
+  },
+  "StructureFogJSON": {
+    "Density": "Fog density inside the zone, same scale as the GameSet lighting FogDensity (default 100; 0 = no fog zone).",
+    "Margin": "Blocks beyond the structure radius where the fog zone already starts (default 24).",
+    "FadeSeconds": "Seconds the fog takes to fade in or out (default 6)."
+  },
+  "StructureJSON": {
+    "Id": "Id of the structure (its file name). Type a new id and press Rename: the file, pools, generator rules and mob spawns that use it follow.",
+    "Author": "Who built the structure (optional, shown nowhere in the game).",
+    "Size": "Size of the box in blocks [x, y, z], 1-256 on every axis.",
+    "Anchor": "Cell [x, y, z] of the box that is put on the slot position of the parent piece (and the center of a root piece). Default [0, 0, 0].",
+    "Palette": "Block kinds used by Blocks, by index (first entry = 0). Each entry: block id or air/keep, Direction, Rotation, Loot, Text, Picture, Color, Chance, Otherwise.",
+    "Slots": "Places where a random piece from a pool is attached (Position, Pool, Turn).",
+    "Underlay": "Optional block id put one block below every solid cell of the bottom layer, where no other piece of the layout is. Hides floors from below without making the box bigger (e.g. concrete).",
+    "Blocks": "Written by Edit in game, not typed by hand. Palette index of every cell, x fastest, then z, then y. 3x12 = twelve times index 3, . = keep what is there (rock or empty space)."
+  },
+  "StructurePaletteJSON": {
+    "Block": "Block id, air (carves rooms into rock) or keep (leaves the cell as it is).",
+    "Direction": "Direction the block faces, like when it is placed by a player. Turned with the structure.",
+    "Rotation": "Rotation of the block around its Direction. Turned with the structure.",
+    "Loot": "Loot table of Generation/Loot that fills this container block when it is generated. Every crate rolls its own seed.",
+    "Text": "Text of a sign block.",
+    "Picture": "Picture item id shown in a picture frame block (the frame must accept it).",
+    "Color": "Neon sign colour: pink, red, orange, yellow, green, cyan, blue, purple or white.",
+    "Chance": "Percent (0-100) that the cell gets this block; rolled per cell from the world seed. Default 100.",
+    "Otherwise": "Block id or air used when Chance misses. Empty: the cell stays as it was.",
+    "Damage": "Damage stage 1-6: the block is generated already cracked (6 = almost broken), for example a weak wall in front of a hidden room. Multi-cell blocks ignore it. Empty: intact.",
+    "MobPost": "On an air entry: a preferred hidden post for structure mobs (security guards), for example in a closet or behind crates. Needs a floor below.",
+    "Mob": "On an air entry: spawns this mob id exactly on the cell once a player comes near the structure, once per structure (a killed one stays dead). Example: mineral_parasite in a glass specimen room."
+  },
+  "StructureSlotJSON": {
+    "Position": "Cell [x, y, z] in this box where the anchor of the attached piece goes (may lie just outside the box, in front of a doorway).",
+    "Pool": "Pool of Structures/Pools that picks the attached piece.",
+    "Turn": "Extra quarter turns of the attached piece (0-3, added to the turn of this piece): 1 = +X becomes -Z, 2 = -X, 3 = +Z."
+  },
+  "StructurePoolJSON": {
+    "Pieces": "Structures one slot can pick from, each with a Weight. An empty Structure means nothing is attached.",
+    "Fallback": "Structure used when the picked piece would overlap another piece or the depth/piece limit is reached (for example a wall that closes the doorway)."
+  },
+  "StructurePoolPieceJSON": {
+    "Structure": "Id of a structure, or empty for nothing.",
+    "Weight": "How likely this piece is picked compared to the others of the pool.",
+    "MaxPerLayout": "Most pieces of this structure one generated layout may contain, counted over the whole layout; further picks use the pool Fallback. 0 = unlimited.",
+    "MinSides": "Fewest different turns (sides) this structure must face in one generated layout; when it faces fewer, other picks of this pool are replaced by it on the missing sides (for example airlocks on 2 sides of a station). 0 = no rule."
+  },
+  "TextureGroup": {
+    "Active": "Face textures used normally (and when a machine is working or powered).",
+    "Inactive": "Face textures used when the block is inactive (idle or without power) and for the build preview. Empty faces use the Active textures.",
+    "Empty": "Face textures of a fuel tank with no fuel in it, or of a powered oxygen generator with an empty water tank. Empty faces use the Active look when nothing is set here.",
+    "Full": "Face textures of a completely full fuel tank. Empty faces use the Active look when nothing is set here.",
+    "EmptyInactive": "Face textures of an unpowered oxygen generator with an empty water tank. Together with Inactive it gives the unpowered fill steps."
+  },
+  "TexturePackInfo": {
+    "Id": "Unique id of the pack, used in the settings to remember which packs are enabled. Empty: the folder name.",
+    "Name": "Name shown in Mods > Texture packs.",
+    "Description": "Short text shown under the name.",
+    "Author": "Who made the pack.",
+    "Version": "Version of the pack, shown next to its name."
+  },
+  "ThrusterJSON": {
+    "Force": "Thrust pushing the ship away from the nozzle face (0-100000, default 20). The effect depends on the ship's total block mass.",
+    "Power": "Power used by the thruster, in EU (0-8000, default 8).",
+    "NozzleLength": "Number of blocks in front of the nozzle that must stay free (0-16, default 0 = none).",
+    "MaxSpeed": "Top speed in blocks per second up to which this thruster can still speed the ship up in its direction (0-1000). A ship reaches the highest MaxSpeed of its working thrusters that push the way it flies, never more than MaxSpeed in ships.json. Above it the thruster only steers and brakes, and the ship slows down slowly. 0 (default) = the MaxSpeed of ships.json.",
+    "FuelEfficiency": "How far this thruster gets with its fuel (0.05-100, default 1). It burns Force x FuelPerThrust / FuelEfficiency fuel units per second while firing (less at its top speed, where only braking and sideways thrust burns), so 2 needs half the fuel for the same thrust.",
+    "Sound": "Looping engine sound (GameSet sound name) played at the ship while its thrusters fire, louder and deeper with more thrust. The strongest firing thruster picks the sound. Default thrusterLoop; empty = silent.",
+    "StartSound": "Sound played once when the engines start after a pause (default thrusterStart; empty = none).",
+    "StopSound": "Sound played once when the engines stop after a burn (default thrusterStop; empty = none)."
+  },
+  "TutorialChapterJSON": {
+    "Id": "Chapter id, unique in this tutorial (used for progress and rewards).",
+    "Title": "Chapter title shown in the tutorial panel.",
+    "Icon": "Item id or ui:name (UI texture) shown next to the chapter.",
+    "Optional": "Optional chapters can be skipped and do not block the tutorial.",
+    "Reward": "Items given when the chapter is finished. Never give an item that a task of the tutorial asks for.",
+    "Steps": "Steps in order. The player sees one step at a time."
+  },
+  "TutorialJSON": {
+    "Id": "Unique tutorial id. Progress is saved per id, so do not rename it after release.",
+    "Name": "Name shown in the tutorial menu.",
+    "Description": "Short description shown in the tutorial menu.",
+    "GameModes": "Game modes the tutorial is offered in (Survival, Creative). Empty = all.",
+    "Order": "Position in the tutorial list; lower comes first.",
+    "Chapters": "Chapters in order. Each chapter is a group of steps with an optional reward."
+  },
+  "TutorialRewardJSON": {
+    "Item": "Item id of the reward.",
+    "Count": "How many of the item are given."
+  },
+  "TutorialStepJSON": {
+    "Id": "Step id, unique in its chapter (used for progress and rewards).",
+    "Title": "Step title shown in the tutorial panel.",
+    "Text": "Explanation text. {key:action} shows the key of an input action, {item:id} the item name.",
+    "Hint": "Extra tip shown under the text. Same placeholders as Text.",
+    "Icon": "Item id or ui:name shown next to the step. Empty = the icon of the first task item.",
+    "Skippable": "Lets the player skip this step from the pause menu.",
+    "RequiresGameMode": "Only show this step in this game mode (Survival or Creative). Empty = always.",
+    "Delay": "Seconds before the step appears after the previous one.",
+    "ReadSeconds": "Seconds the step stays when it has no tasks before it completes by itself.",
+    "CompleteSound": "Sound played when the step is completed. Empty = the default sound.",
+    "Reward": "Items given when the step is finished.",
+    "Tasks": "What the player has to do to finish the step. All tasks are needed unless marked Optional."
+  },
+  "TutorialTaskJSON": {
+    "Type": "Task type, for example press, hold, look, move, mine, craft, place, process, equip, open_ui, toggle, stat, pilot, wait, all_of, any_of.",
+    "Label": "Text of the task line. Empty = a default text for the type. Placeholders like {key:action} and {item:id} work.",
+    "Icon": "Item id or ui:name shown on the task line. Empty = the task item.",
+    "Optional": "Optional tasks are shown as bonus and are not needed to finish the step.",
+    "Count": "How many times or how many items (mine, craft, place, process...).",
+    "Item": "Item or block id the task is about (mine, craft, place, process, equip...).",
+    "Block": "Block id for tasks about blocks, when different from Item.",
+    "Action": "Input action for press and hold tasks, for example forward or flashlight.",
+    "Seconds": "Seconds for hold (held in total) and wait (time before it continues).",
+    "Distance": "Blocks to move for move tasks.",
+    "Degrees": "Degrees to turn the camera for look tasks.",
+    "Stat": "Player statistic name for stat tasks (a property of the player statistics, for example BlocksPlaced).",
+    "Delta": "How much the statistic has to grow during the step for stat tasks.",
+    "Window": "Window that must be open for open_ui tasks: inventory, crafting, pause, ...",
+    "What": "Thing to switch for toggle tasks: magnet or flashlight.",
+    "State": "Required state for toggle tasks: true = on, false = off.",
+    "Flight": "For pilot tasks: true = flight console, false = weapon console, empty = either.",
+    "Slot": "Equipment slot for equip tasks, for example Helmet. Empty = any slot.",
+    "Machine": "Machine for process tasks (furnace or crusher). Empty = either.",
+    "Tasks": "Sub tasks for all_of (all needed) and any_of (one is enough)."
+  },
+  "WeaponItemJSON": {
+    "ReloadTime": "Seconds between two shots (minimum 0.05). 0.1 = 10 shots per second.",
+    "Spread": "Random spread of shots, 0-255. 0 = perfectly accurate, 255 = up to about 15 degrees off the aim. Default: 0.",
+    "PowerUsage": "Player power used per shot. The weapon can't fire while the power bar is lower than this. 0 = free. Default: 0.",
+    "AnimationPushback": "How far the held weapon model kicks back on each shot (visual only), 0-255. Default: 0.",
+    "Recoil": "How hard each shot pushes the player backwards, 0-255. Most noticeable in zero gravity. 0 = no recoil. Default: 0.",
+    "AnimationSpeed": "Speed of the shot kick animation. 1 = normal, higher = faster. Default: 1.",
+    "Projectile": "Projectile fired, by its file name without .json from the Projectiles folder (for example p_laser). Extensions can only use base GameSet projectiles.",
+    "ShotSound": "Sound played on each shot. Sound name = audio file name without extension, global for the GameSet.",
+    "Ammo": "Item id used up as ammo, one per shot, taken from the hotbar or inventory. Empty = no ammo needed.",
+    "Charge": "Makes the weapon charge: hold fire to charge, release to shoot. Power, damage, speed and recoil scale with the charge level. Not set = normal weapon.",
+    "ClickToFire": "If true, every shot needs its own click; holding the button fires only once. Ignored for weapons with Charge. Default: false.",
+    "Silent": "If true, mobs do not hear the shots of this weapon (guards are not woken or alerted by the sound); a hit still wakes the mob it hits. Default false.",
+    "ClickFireRateBonus": "For ClickToFire weapons: how much faster they can fire than ReloadTime says, in percent (0-400). 20 = 20% more shots when the player clicks fast. Default: 0.",
+    "Homing": "Makes every shot a homing needle: on firing it picks the target nearest to the crosshair inside Cone and Range (mobs first, then players when PvP is on) and turns towards it in flight. The server decides the target and the hits. Not set = shots fly straight."
+  },
+  "WeaponHomingJSON": {
+    "Speed": "Flight speed of the homing shot in blocks per second (1-200); replaces the projectile Speed. Default: 34.",
+    "TurnRate": "How fast the shot can turn towards its target, in degrees per second (0-3600). Lower values curve wider and miss targets that dodge. Default: 220.",
+    "Cone": "Largest angle in degrees between the crosshair and a target that can still be picked (0-90). Without a target in the cone the shot flies straight. Default: 22.",
+    "Range": "Largest distance in blocks of a target that can be picked (1-500). Default: 45.",
+    "LifeTime": "Seconds the shot flies before it is gone (0.1-30); together with Speed it replaces the projectile MaxTravelDistance. Default: 2.",
+    "Look": "Mob id whose model is drawn as the flying shot when the projectile has no Look of its own. Prefer the projectile Look. Empty = the projectile decides.",
+    "LookScale": "Size of the Look model compared to the mob (0.05-10). Default: 1.",
+    "Health": "Damage the flying shot takes before it is shot down by mobs (e.g. guards with NeedleInterceptRange) or other players (0-255). 0 = cannot be shot. Default: 0."
+  },
+  "WeaponChargeJSON": {
+    "MaxTime": "Seconds of holding fire until the charge is full (minimum 0.05). Default: 1.5.",
+    "MinCharge": "Smallest charge level (0-1) that still fires. Releasing earlier fizzles without a shot; power already drained while charging is lost. Default: 0.25.",
+    "DrainPerSecond": "Power drained every second while charging, until the charge is full (a full charge costs DrainPerSecond x MaxTime). When power runs out the charge stops at its level and releasing fires at that level. Charging starts only with enough power to reach MinCharge. 0 = no drain. Default: 0.",
+    "ChargeSound": "Looped sound played while charging; its pitch follows Pitch. Other players hear it too. Empty = silent.",
+    "FizzleSound": "Sound played when fire is released below MinCharge. Empty = silent.",
+    "Power": "Multiplier of PowerUsage paid when the shot fires, at the lowest (Min) and full (Max) charge. Set both to 0 when DrainPerSecond pays for the charge. Default: 1 and 1.",
+    "Damage": "Multiplier of the projectile Damage at the lowest (Min) and full (Max) charge. Default: 1 and 1.",
+    "BlockDamage": "Multiplier of the projectile DamageBlocks at the lowest (Min) and full (Max) charge. Default: 1 and 1.",
+    "Speed": "Multiplier of the projectile Speed at the lowest (Min) and full (Max) charge. Default: 1 and 1.",
+    "Recoil": "Multiplier of Recoil at the lowest (Min) and full (Max) charge. Default: 1 and 1.",
+    "Pitch": "Pitch of ChargeSound at the start (Min) and at full charge (Max). Default: 0.8 and 1.4."
+  },
+  "ChargeRangeJSON": {
+    "Min": "Value at the lowest charge (charge level 0).",
+    "Max": "Value at full charge (charge level 1)."
+  },
+  "WormSettingsJSON": {
+    "MinCount": "Fewest tunnels that start in each 32x32x32 block area of the asteroid.",
+    "MaxCount": "Most tunnels that start in each 32x32x32 block area.",
+    "DiameterInBlocks": "Tunnel width in blocks. 3 is player sized; 5+ makes large caves.",
+    "MaxTunnelLength": "Longest tunnel in blocks.",
+    "PathDeviation": "How curvy tunnels are: 0 = straight lines, 1 = they can turn in any direction.",
+    "StepSize": "Spacing between the carved spheres along a tunnel, as a share of the width. Smaller = smoother walls, larger = bumpier tunnels."
+  },
+  "ingredient": {
+    "Item": "Item or block id put into the machine. In recipes.json inside an entry folder it defaults to that entry.",
+    "Quantity": "How many one machine run uses, 1-255."
+  },
+  "ingridient": {
+    "Item": "Item or block id needed. $health, $power or $oxygen ($air is the same) pays with the player's health, power or suit oxygen.",
+    "Quantity": "How many are needed for one craft, 1-255."
+  },
+  "product": {
+    "Item": "Id of the item or block made. In blueprint.json or recipes.json inside an entry folder it can be left out for that entry.",
+    "Quantity": "How many are made per craft or machine run, 1-255."
+  },
+  "BlockTypes": {
+    "block": "Plain building block without any behaviour (hull, walls, decoration).",
+    "interactive": "Block the player can use with the use key; base type for simple usable blocks.",
+    "mineral": "Ore or rock found in asteroids. Gives its Drop item when mined; drill tier set by PowerToDrill.",
+    "crusher": "Machine that crushes items with the recipes in Recipes/crusher.json. Needs power.",
+    "furnace": "Machine that smelts items with the recipes in Recipes/furnace.json. Needs power.",
+    "analyzer": "Machine that analyzes items so the player learns new crafting blueprints.",
+    "disassembler": "Machine that takes items apart into their materials (disassembly.json). Needs power.",
+    "assembler": "Machine that crafts the crafting table blueprint of the item put into its recipe slot from the ingredients in its input slots; pipes feed it and take the products (Assembler section). Needs power.",
+    "repairbench": "Workbench that repairs drills, weapons and armor from the player's inventory: with part of their recipe materials or by combining two worn copies. Needs power.",
+    "craftingtable": "Opens the crafting window to craft blueprints.",
+    "radar": "Shows asteroids, ships and players around it in the radar window. Needs power.",
+    "cable": "Carries electricity between blocks and looks like a wire (Cable section).",
+    "generator": "Produces electricity for the blocks it is connected to (Generator section).",
+    "consumer": "Uses electricity, for example lamps; glows or works only while powered.",
+    "storage": "Container with item slots (Storage section).",
+    "oxygengenerator": "Turns water into breathable air inside closed rooms (OxygenGenerator section). Needs power.",
+    "door": "Sliding door that opens and closes when used (Door section).",
+    "airlock": "Docking airlock: a door that docks to another airlock facing it and locks the smaller ship to the larger one; shares air, items (pipes) and power (cables) while docked (Door and Airlock sections).",
+    "sign": "Plate with text players can edit (Sign section).",
+    "frame": "Picture frame that shows picture items (Frame section).",
+    "charger": "Wall charger that refills health or suit power while the player holds use on it, until its supply runs out (Charger section).",
+    "neonsign": "Glowing 1x1 sign with a short text in a neon colour players pick; it lights its surroundings (Sign and Neon sections).",
+    "gravity": "Gravity generator: players walk on floors near it while it is powered (Gravity section).",
+    "claim": "Claim beacon: protects the area for its owner while it is paid with items (multiplayer).",
+    "waypointbeacon": "Waypoint beacon: shows a waypoint that follows the block; its owner sets the name, colour and who sees it (only the owner, claim members or everyone). Needs no power.",
+    "dnareconstructor": "Respawn point that rebuilds the player after death (DnaReconstructor section).",
+    "explosive": "Bomb that explodes when hit or triggered (Explosive section).",
+    "pipe": "Moves items between neighbouring containers and machines (Pipe section).",
+    "sorter": "Sorts items from its input side to the other sides by per-side modes and filter items set in its window (Sorter section).",
+    "thruster": "Ship engine that pushes the ship (Thruster section).",
+    "shipconsole": "Seat to pilot a ship and bind its thrusters, cannons and cameras.",
+    "cannon": "Ship weapon that fires projectiles (Cannon section).",
+    "shipcamera": "Camera the pilot can look through from the ship console.",
+    "spotlight": "Ship spotlight: a powered lamp that shines a cone of light with a visible beam out of its front face; a console key group switches it on and off (Spotlight section).",
+    "gyroscope": "Ship gyroscope: while powered it gives the flight assist torque to keep the ship steady and steer smoothly (Gyroscope section).",
+    "invisible": "Solid block that is not drawn, e.g. an invisible barrier.",
+    "vent": "Airtight air vent: the sealed rooms touching any of its six sides share one air budget; a leaking or oversized room is cut off and never takes air from the others.",
+    "modular": "Block built only from Components (processing, storage, generator, consumer, light). Combine them freely, for example a furnace with a storage buffer or a lamp that needs power.",
+    "tank": "Fuel tank: holds liquid hydrogen (Tank section). All tanks on a ship share their fuel; without fuel the ship's thrusters and gyroscopes do not work. Explodes when destroyed with fuel inside (Explosive section).",
+    "fuelport": "Fuel port: a filler cap with one slot (FuelPort section). Fuel put into it fills all fuel tanks of its ship, so tanks can be built deep inside the hull. Opens the ship fuel window.",
+    "bait": "Block that mobs with this block in BaitBlocks seek out and eat when hungry (lure).",
+    "repellent": "Block that keeps the mobs in its Repellent settings away from its radius: they do not spawn there and flee out."
+  },
+  "ItemTypes": {
+    "item": "Plain item: materials, ingredients and other things without an action.",
+    "weapon": "Gun that fires projectiles, optionally using ammo.",
+    "drill": "Mining tool; its tier decides which blocks it can drill.",
+    "consumable": "Food, drinks and med kits that restore health, power or oxygen.",
+    "mob_spawner": "Places a creature where the player aims.",
+    "equipment": "Armor or device worn in an equipment slot; adds health, power or protection.",
+    "repair_tool": "Repairs damaged blocks.",
+    "picture": "Picture that can be put into picture frames.",
+    "locator": "Handheld scanner: using it finds the nearest derelict station (structures placed in space) and adds a waypoint; in survival one item is used up, nothing is used if no station is in range.",
+    "death_beacon": "Carried in the hotbar or inventory, it is used up when the player dies and leaves a red waypoint where it happened.",
+    "melee": "Close combat weapon (knife): left click hits a mob, player or spacer in reach."
+  },
+  "MobBehaviours": {
+    "parasite": "Crawls over asteroids, eats edible blocks and attacks players who come close.",
+    "guard": "Flying drone that sleeps on the floor at its post, wakes up when it sees, hears or is told about a player, hunts through corridors and doors with its allies, flanks, rushes weak players, retreats when hurt, strafes, dodges and fires bursts; searches, returns to its post and goes dormant again.",
+    "egg": "Grows on a cave wall and never moves; when it sees a player or a hostile creature it launches its Launcher creatures one after another, then bursts.",
+    "homing": "Flies at the target it was launched at like a small rocket, turning to follow it; hits for MinDamage-MaxDamage and dies, also when it touches a block or its LifeTime ends."
+  },
+  "TutorialTasks": {
+    "press": "Press an input action once (Action).",
+    "hold": "Hold an input action for a while (Action).",
+    "wait": "Wait a few seconds.",
+    "look": "Look around with the mouse.",
+    "move": "Fly a distance (Distance).",
+    "ship_travel": "Travel a distance inside a ship (Distance).",
+    "stat": "Raise a player statistic (Stat) by Delta.",
+    "place_block": "Place blocks (Block, Count).",
+    "destroy_block": "Break blocks (Block, Count).",
+    "pickup": "Pick up items (Item, Count).",
+    "craft": "Craft items (Item, Count).",
+    "pin_recipe": "Pin a recipe at the crafting table with right click (Item, or any recipe without it).",
+    "process": "Process items in a machine (Machine, Item, Count).",
+    "use_item": "Use an item (Item, Count).",
+    "use_block": "Use a block (Block, Count).",
+    "bind_ship_part": "Bind a ship part to a key at a ship console.",
+    "set_ship_key": "Give a key group a key in the ship console window (Count).",
+    "create_waypoint": "Create a waypoint.",
+    "have_item": "Have items in the inventory (Item, Count).",
+    "equip": "Equip an item, or anything in an equipment slot (Item or Slot).",
+    "open_ui": "Open a window (Window).",
+    "select_hotbar": "Select an item in the hotbar (Item).",
+    "toggle": "Switch the magnet or flashlight on or off (What, State).",
+    "pilot": "Sit at a ship console and pilot (Flight).",
+    "ship_camera": "Look through a ship camera.",
+    "enter_gravity": "Walk inside a gravity field.",
+    "all_of": "Finish all child tasks.",
+    "any_of": "Finish one of the child tasks."
+  },
+  "BlockComponents": {
+    "processing": "Machine that turns items with the recipes of Processing.RecipeType. Optional Processing.Power makes it need electricity. Opens the machine window.",
+    "storage": "Item slots of StorageSize. Next to processing it is a buffer: input is pulled from it and products are put into it.",
+    "generator": "Produces Generator.Power EU for the electrical network. Opens the generator window when no machine or storage is on the block.",
+    "consumer": "Uses Consumer.Power EU from the electrical network; the block counts as powered only while the network has enough power.",
+    "light": "The block glows with its LightColor only while powered (or while its machine runs when it uses no power).",
+    "assembler": "Crafts the crafting table blueprint of the item in its recipe slot from its input slots into its output slots, one craft per Assembler.CraftTime; pipes put in only ingredients and take only products. Opens the assembler window.",
+    "dispenser": "Use gives out one random item from the block's storage component as a drop in front of the block (needs storage). Crouch + use opens the storage to refill or empty it."
+  },
+  "TankJSON": {
+    "Capacity": "Fuel units the tank holds (1-10000000, default 1000). All tanks on a ship form one shared pool that thrusters and gyroscopes burn from.",
+    "FuelItem": "Id of the item that fills the tank. Default liquid_hydrogen. Items put into the tank slot are turned into fuel units at once.",
+    "UnitsPerItem": "Fuel units one fuel item adds (default 100). The tank takes an item only when it has room for all of its units.",
+    "GaugeTop": "First row (texture pixels from the top, default 0) of the gauge in the Empty and Full wall textures. Together with GaugeBottom it turns on the 5 fill steps that are generated at load.",
+    "GaugeBottom": "Last row of the gauge (default 0 = no gauge rows, the tank then only has its Empty, Active and Full looks). Rows of the gauge take the Full texture below the fill line and Empty above it; rows outside it always take Full."
+  },
+  "FuelPortJSON": {
+    "FuelItem": "Id of the item the port takes. Default liquid_hydrogen. Items put into the port fill the fuel tanks of its ship one after another.",
+    "UnitsPerItem": "Fuel units one item adds to the ship's tanks (default 100). An item is taken only when the tanks have room for all of its units."
+  },
+  "BoostJSON": {
+    "Type": "Effect: night_vision (see in the dark), regeneration (heals Amount health over Seconds), ore_sense (shows Blocks within Amount blocks).",
+    "Seconds": "How long the effect lasts, up to 3600. Using another one refreshes the time.",
+    "Amount": "Strength: night_vision brightness 0-1 (0 = 0.6), regeneration total health, ore_sense radius in blocks (1-32, 0 = 20).",
+    "Blocks": "ore_sense only: block ids to show, e.g. iron_ore."
+  },
+  "MeleeItemJSON": {
+    "Damage": "Damage of one hit on mobs, players (with PvP) and spacers. Default: 10.",
+    "Range": "Reach in blocks, 0.5-6. Default: 2.5.",
+    "Cooldown": "Seconds between hits, at least 0.15. Default: 0.5.",
+    "SwingSound": "Sound of a swing that hits nothing. Empty = silent.",
+    "HitSound": "Sound when the hit lands. Empty = silent."
+  },
+  "RepellentJSON": {
+    "Radius": "Radius in blocks (4-64) in which the listed mobs do not spawn and flee out. Default: 24.",
+    "Mobs": "Mob ids it keeps away. Empty = every mob."
+  }
+}

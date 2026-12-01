@@ -1,0 +1,22 @@
+{
+  "ID": "pistol",
+  "Name": "Pistol",
+  "Description": "A basic sidearm",
+  "Type": "weapon",
+  "Category": "weapons",
+  "Sprite": "weapon1",
+  "MaxStack": 1,
+  "Durability": 600,
+  "ModelDepth": 1.5,
+  "ReloadTime": 0.6,
+  "ClickToFire": true,
+  "ClickFireRateBonus": 20,
+  "Spread": 50,
+  "AnimationPushback": 18,
+  "Recoil": 1,
+  "AnimationSpeed": 0.5,
+  "PowerUsage": 3,
+  "Projectile": "p_pistole",
+  "ShotSound": "pistole3",
+  "Ammo": ""
+}

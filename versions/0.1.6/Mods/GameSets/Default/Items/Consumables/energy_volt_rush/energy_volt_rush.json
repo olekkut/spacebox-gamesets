@@ -1,0 +1,14 @@
+{
+  "ID": "energy_volt_rush",
+  "Name": "Volt Rush",
+  "Description": "Energy drink that recharges your suit",
+  "Sprite": "energyVoltRush",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "canOpen",
+  "UseCooldown": 0.8,
+  "PowerAmount": 40,
+  "HealAmount": 2,
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

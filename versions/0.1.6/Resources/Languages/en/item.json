@@ -1,0 +1,24 @@
+{
+  "item": {
+    "eraser_tool": {
+      "name": "Eraser Tool",
+      "description": "LMB - select block 1\nRMB - select block 2\nMMB - reset\nEnter - confirm"
+    },
+    "camera_point": {
+      "name": "Camera Point",
+      "description": "LMB - remove last point\nMMB - remove all points\nRMB - add point\nEnter - start\nAlt+Scroll - set speed"
+    },
+    "fill_tool": {
+      "name": "Fill Tool",
+      "description": "LMB - select block 1\nRMB - select block 2\nAlt+LMB - pick the block to fill with\nMMB - reset\nEnter - fill empty cells"
+    },
+    "copy_tool": {
+      "name": "Copy Tool",
+      "description": "LMB / RMB - select corners\nEnter - copy\nThen: LMB - paste, R - rotate, RMB - new selection"
+    },
+    "mover_tool": {
+      "name": "Mover Tool",
+      "description": "Hold LMB on an asteroid or ship to grab it and move it with your view\nMouse wheel - closer / farther"
+    }
+  }
+}

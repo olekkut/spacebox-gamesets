@@ -1,0 +1,46 @@
+{
+  "inventory": {
+    "title": "Inventory",
+    "combine_tip": "Combine same stacks",
+    "sort_tip": "Sort by kind: tools, equipment, consumables, materials, then blocks",
+    "move_all_to_storage_tip": "Move everything to the storage",
+    "move_all_to_inventory_tip": "Move everything to the inventory",
+    "storage": {
+      "title": "Storage",
+      "rename": "Rename",
+      "save_name_tip": "Save the name"
+    },
+    "equipment": {
+      "title": "Equipment",
+      "protection": "Protection: shots {0}%, explosions {1}%",
+      "preview_tip": "Drag to rotate, double-click to reset\nDrop equipment here to wear it"
+    },
+    "creative": {
+      "title": "Creative",
+      "search": "Search items",
+      "search_tip": "Name, id or category; case and word order do not matter",
+      "nothing_found": "Nothing found for \"{0}\"",
+      "all_types": "ALL\nTYPES",
+      "show_all": "Show all items ({0})",
+      "all_sets": "ALL",
+      "show_all_sets": "Game and all mods ({0})",
+      "show_type": "Show {0} ({1})",
+      "type": {
+        "item": "Items",
+        "blockitem": "Blocks",
+        "camerapointitem": "Camera Points",
+        "consumableitem": "Consumables",
+        "copytoolitem": "Copy Tools",
+        "creativetoolitem": "Creative Tools",
+        "drillitem": "Drills",
+        "equipmentitem": "Equipment",
+        "erasertoolitem": "Erasers",
+        "filltoolitem": "Fill Tools",
+        "mobspawneritem": "Mob Spawners",
+        "pictureitem": "Pictures",
+        "repairtoolitem": "Repair Tools",
+        "weaponitem": "Weapons"
+      }
+    }
+  }
+}

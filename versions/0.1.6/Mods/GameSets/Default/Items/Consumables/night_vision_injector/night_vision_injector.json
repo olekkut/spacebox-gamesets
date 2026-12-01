@@ -1,0 +1,17 @@
+{
+  "ID": "night_vision_injector",
+  "Name": "Night Vision Injector",
+  "Description": "Lets you see in the dark for a minute",
+  "Sprite": "nightVisionInjector",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 1.5,
+  "Boost": {
+    "Type": "night_vision",
+    "Seconds": 60,
+    "Amount": 0.6
+  },
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

@@ -1,0 +1,8 @@
+{
+  "preset.classic.name": "Klassisch",
+  "preset.classic.description": "Überleben mit der einfachen Startausrüstung: ein Bohrer, ein Schmelzofen, eine Werkbank, eine Taschenlampe und eine Ladung komprimierten Sauerstoff. So ist das Spiel gedacht.",
+  "preset.rich_explorer.name": "Reicher Entdecker",
+  "preset.rich_explorer.description": "Überleben mit guter Startausrüstung: ein Eisenbohrer, eine Pistole, Eisenrüstung, ein Radar, eine bessere Taschenlampe, Essen, Medizin und ein Vorrat an Barren.",
+  "preset.ship_start.name": "Start im Schiff",
+  "preset.ship_start.description": "Überleben, das an Bord eines Schiffs aus deiner Strukturbibliothek beginnt. Das Schiff wird neben einem Asteroiden gebaut und du startest darin mit der einfachen Startausrüstung."
+}

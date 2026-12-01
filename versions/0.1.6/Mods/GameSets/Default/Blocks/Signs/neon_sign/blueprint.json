@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "neon_sign",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "glass",
+      "Quantity": 4
+    },
+    {
+      "Item": "energy_cell",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_panels",
+      "Quantity": 1
+    }
+  ]
+}

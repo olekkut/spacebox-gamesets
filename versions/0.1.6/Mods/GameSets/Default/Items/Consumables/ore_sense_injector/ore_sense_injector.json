@@ -1,0 +1,26 @@
+{
+  "ID": "ore_sense_injector",
+  "Name": "Ore Sense Injector",
+  "Description": "Shows ore near you for a short time",
+  "Sprite": "oreSenseInjector",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 1.5,
+  "Boost": {
+    "Type": "ore_sense",
+    "Seconds": 20,
+    "Amount": 20,
+    "Blocks": [
+      "aluminium_ore",
+      "iron_ore",
+      "titanium_ore",
+      "thulium_ore",
+      "uranium_ore",
+      "obscurium_ore",
+      "cobaltite_rock"
+    ]
+  },
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

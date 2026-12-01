@@ -1,0 +1,14 @@
+{
+  "ID": "soda_lime_comet",
+  "Name": "Lime Comet",
+  "Description": "Sour lime soda with a comet on the can. Heals a little",
+  "Sprite": "sodaLimeComet",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "canOpen",
+  "UseCooldown": 0.8,
+  "HealAmount": 6,
+  "OxygenAmount": 4,
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

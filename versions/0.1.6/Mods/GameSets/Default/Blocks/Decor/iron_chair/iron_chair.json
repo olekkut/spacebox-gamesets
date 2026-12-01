@@ -1,0 +1,23 @@
+{
+  "ID": "iron_chair",
+  "Name": "Iron Chair",
+  "Description": "A simple iron chair. Put it next to a table",
+  "Category": "decor",
+  "Model": "chair",
+  "Rotatable": true,
+  "Upright": true,
+  "Seat": {
+    "Height": 0.48
+  },
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 8,
+  "Textures": {
+    "Active": {
+      "All": "ironChair"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

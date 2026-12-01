@@ -1,0 +1,20 @@
+{
+  "ID": "cactus_jar",
+  "Name": "Cactus Jar",
+  "Description": "A cactus under glass: the jar keeps air and moisture in, so it lives even in vacuum",
+  "Category": "decor",
+  "Model": "cactus_jar",
+  "Rotatable": true,
+  "Upright": true,
+  "Mass": 1,
+  "Durability": 2,
+  "Textures": {
+    "Active": {
+      "All": "cactusJar"
+    }
+  },
+  "Sounds": {
+    "Place": "placeGlass",
+    "Destroy": "blockDestroyGlass"
+  }
+}

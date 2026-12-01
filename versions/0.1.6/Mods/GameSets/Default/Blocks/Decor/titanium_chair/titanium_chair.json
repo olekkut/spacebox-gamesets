@@ -1,0 +1,23 @@
+{
+  "ID": "titanium_chair",
+  "Name": "Titanium Chair",
+  "Description": "A simple titanium chair. Put it next to a table",
+  "Category": "decor",
+  "Model": "chair",
+  "Rotatable": true,
+  "Upright": true,
+  "Seat": {
+    "Height": 0.48
+  },
+  "PowerToDrill": 1,
+  "Mass": 3,
+  "Durability": 12,
+  "Textures": {
+    "Active": {
+      "All": "titaniumChair"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

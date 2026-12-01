@@ -1,0 +1,11 @@
+{
+  "Product": {
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "medium_rock",
+      "Quantity": 1
+    }
+  ]
+}

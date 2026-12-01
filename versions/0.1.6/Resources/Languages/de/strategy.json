@@ -1,0 +1,64 @@
+{
+  "strategy": {
+    "hud": {
+      "mothership": "Mutterschiff: {0}%",
+      "enemy_mothership": "Feindliches Mutterschiff: {0}%",
+      "army": "Armee: {0}",
+      "miners": "Bergleute: {0}",
+      "population": "Einheiten: {0}/{1}",
+      "speed": "Tempo x{0}",
+      "enemies": "Gegner: {0}",
+      "selected": "Ausgewählt: {0}",
+      "help": "Zerstöre den Kern des feindlichen Mutterschiffs und halte deines am Leben · Bergleute bauen selbst ab, RMT auf einen Asteroiden schickt sie dorthin · LMT auswählen · Rahmen ziehen · Umschalt hinzufügen · Strg+A Armee · RMT bewegen / angreifen · T, dann LMT Angriffsbewegung · H Position halten · Strg+0-9 Gruppe setzen, 0-9 wählen, zweimal zentrieren · J zum Alarm · Minikarte: LMT Ansicht, RMT bewegen · nur Mutterschiff: RMT Sammelpunkt, Strg+RMT bewegen · Z X C V B N kaufen · Tab Tempo · WASD, Bildschirmrand oder MMT ziehen · Mausrad oder R/F zoomen · Q/E drehen · Leertaste zentrieren · Esc Menü",
+      "attack_move_hint": "Angriffsbewegung: Punkt anklicken (RMT bricht ab)",
+      "groups": "Gruppen {0}",
+      "groups_hint": "Strg+0-9 setzt eine Gruppe"
+    },
+    "resources": {
+      "iron": "Eisen",
+      "aluminium": "Aluminium",
+      "titanium": "Titan",
+      "ice": "Eis",
+      "iron_short": "Fe",
+      "aluminium_short": "Al",
+      "titanium_short": "Ti",
+      "ice_short": "Eis"
+    },
+    "units": {
+      "miner": "Bergmann",
+      "assault_trooper": "Schütze",
+      "impulse_trooper": "Impulssoldat",
+      "interceptor": "Abfangjäger",
+      "corvette": "Korvette",
+      "frigate": "Fregatte",
+      "mothership": "Mutterschiff",
+      "storage": "Lager"
+    },
+    "buy": {
+      "title": "Produktion des Mutterschiffs",
+      "idle": "Warteschlange leer",
+      "waiting": "Einheitenlimit erreicht",
+      "building": "Baue {0}: {1} s · Warteschlange {2}/{3}",
+      "tooltip": "{0}, Bauzeit {1} s",
+      "hint": "Bergleute stellen Lager an fernen Asteroiden auf"
+    },
+    "menu": {
+      "title": "Pause",
+      "resume": "Fortsetzen",
+      "restart": "Neu starten",
+      "main_menu": "Hauptmenü"
+    },
+    "result": {
+      "victory": "Sieg",
+      "defeat": "Niederlage",
+      "victory_summary": "Feindliches Mutterschiff zerstört · Zeit {0} · Einheiten zerstört {1} · verloren {2}",
+      "defeat_summary": "Dein Mutterschiff wurde zerstört · Zeit {0} · Einheiten zerstört {1} · verloren {2}"
+    },
+    "alert": {
+      "mothership": "Mutterschiff wird angegriffen! (J)",
+      "storage": "Lager wird angegriffen! (J)",
+      "miners": "Bergleute werden angegriffen! (J)",
+      "army": "Einheiten werden angegriffen! (J)"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "crafting": {
+    "title": "Crafting",
+    "not_craftable": "Not craftable",
+    "requires": "Requires:",
+    "pin_hint": "Right click: pin to the screen. Shift + right click: one more",
+    "category_items": {
+      "one": "{0} item",
+      "other": "{0} items"
+    },
+    "group": {
+      "blocks": "Blocks",
+      "items": "Items",
+      "ships": "Ships"
+    }
+  }
+}

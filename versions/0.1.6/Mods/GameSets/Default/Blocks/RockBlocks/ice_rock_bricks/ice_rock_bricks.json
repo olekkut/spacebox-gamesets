@@ -1,0 +1,24 @@
+{
+  "ID": "ice_rock_bricks",
+  "Name": "Icy Rock Bricks",
+  "Description": "Rock bricks for asteroid bases",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 9,
+  "Textures": {
+    "Active": {
+      "All": "iceRockBricks"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

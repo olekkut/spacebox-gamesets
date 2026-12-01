@@ -1,0 +1,5 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "iron_panels", "Weight": 10, "MinCount": 1, "MaxCount": 3}, {"ID": "aluminium_panels", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "energy_cell", "Weight": 6, "MinCount": 1, "MaxCount": 2}, {"ID": "microchip", "Weight": 5, "MinCount": 1, "MaxCount": 1}]},
+  {"Probability": 30, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "microchip", "Weight": 6, "MinCount": 1, "MaxCount": 2}, {"ID": "iron_lens", "Weight": 3}, {"ID": "titanium_panels", "Weight": 3, "MinCount": 1, "MaxCount": 2}]},
+  {"Probability": 5, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "thulium_energy_cell", "Weight": 3}, {"ID": "thulium_lens", "Weight": 2}, {"ID": "emp_gun", "Weight": 1}]}
+]

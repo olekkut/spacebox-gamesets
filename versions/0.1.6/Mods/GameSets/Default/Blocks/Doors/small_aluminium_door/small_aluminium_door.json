@@ -1,0 +1,35 @@
+{
+  "ID": "small_aluminium_door",
+  "Name": "Small Aluminium Door",
+  "Description": "Small door, click to open or close",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 10,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Right",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Speed": 2,
+    "OpenTime": 3,
+    "AutoClose": false,
+    "OpenSound": "aluminiumDoorOpen1",
+    "CloseSound": "aluminiumDoorClose1"
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "aluMedium",
+      "Forward": "smallDoorAluminium",
+      "Back": "smallDoorAluminium"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

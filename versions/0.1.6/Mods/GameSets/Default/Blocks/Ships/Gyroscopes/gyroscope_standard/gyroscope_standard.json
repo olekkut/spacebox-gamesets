@@ -1,0 +1,30 @@
+{
+  "ID": "gyroscope_standard",
+  "Name": "Standard Gyroscope",
+  "Description": "Steadies a medium ship and enables mouse steering while powered",
+  "Type": "gyroscope",
+  "Gyroscope": {
+    "Torque": 3000,
+    "Power": 25
+  },
+  "Category": "ships",
+  "PowerToDrill": 2,
+  "Mass": 12,
+  "Durability": 40,
+  "Textures": {
+    "Active": {
+      "All": "gyroStandardWalls",
+      "Up": "gyroStandardTop",
+      "Down": "gyroStandardTop"
+    },
+    "Inactive": {
+      "All": "gyroStandardWallsOff",
+      "Up": "gyroStandardTopOff",
+      "Down": "gyroStandardTopOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

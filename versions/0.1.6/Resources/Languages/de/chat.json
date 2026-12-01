@@ -1,0 +1,97 @@
+{
+  "chat": {
+    "death": {
+      "recoil": "{0} wurde vom Rückstoß der eigenen Waffe getötet",
+      "mob_shot": "{0} wurde von einer Sicherheitsdrohne abgeschossen",
+      "ram": "{0} ist mit voller Geschwindigkeit in jemanden gekracht",
+      "asteroid_crash": "{0} ist mit voller Geschwindigkeit gegen einen Asteroiden geprallt",
+      "ship_crash": "{0} ist mit voller Geschwindigkeit gegen ein Schiff oder eine Station geprallt",
+      "health_crafting": "{0} hat zu viel Gesundheit fürs Herstellen geopfert",
+      "power_explosion": "{0} wurde von einem explodierenden Energieblock zerfetzt",
+      "tank_explosion": "{0} wurde von einem explodierenden Tank zerfetzt",
+      "oxygen": "{0} ist der Sauerstoff ausgegangen",
+      "suffocation": "{0} ist in einer Wand erstickt",
+      "fall": "{0} ist aus großer Höhe gestürzt",
+      "door_crush": "{0} wurde von einer Tür zerquetscht",
+      "dock_crush": "{0} wurde zwischen andockenden Schiffen zerquetscht",
+      "black_hole": "{0} wurde von einem Schwarzen Loch verschluckt",
+      "command": "{0} wurde durch einen Befehl getötet",
+      "killed_by": "{0} wurde von {1} getötet",
+      "died_of": "{0} ist gestorben: {1}",
+      "died": "{0} ist gestorben",
+      "eaten_by": "{0} wurde gefressen von: {1}",
+      "blown_up": "{0} wurde in die Luft gesprengt",
+      "shot_by": "{0} wurde von {1} erschossen",
+      "headshot_by": "{0} wurde von {1} per Kopfschuss erledigt",
+      "shot_self": "{0} wurde vom eigenen Schuss getroffen",
+      "shot_self_head": "{0} hat sich selbst in den Kopf geschossen",
+      "wasted": "{0} wurde erledigt",
+      "hull_breach": "{0}: Hüllenbruch erkannt",
+      "caught_bullet": "{0} hat eine Kugel abbekommen"
+    },
+    "error": {
+      "admins_only": "Nur Admins können /-Befehle verwenden",
+      "admin_needs_registration": "Du stehst auf der Admin-Liste, aber Admin-Rechte sind aus: Der Server braucht RegistrationEnabled (Konten mit Passwort), damit Namen nicht gefälscht werden können",
+      "muted": "Du bist stummgeschaltet",
+      "too_fast": "Du sendest Nachrichten zu schnell"
+    },
+    "gift": {
+      "given": "Du hast {1} {0} gegeben",
+      "item": "Gegenstand",
+      "not_taken": "{0} konnte {1} nicht annehmen",
+      "received": "{0} hat dir {1} gegeben"
+    },
+    "moderation": {
+      "banned": "{0} wurde gesperrt",
+      "banned_for": "{0} wurde für {1} gesperrt",
+      "kicked": "{0} wurde rausgeworfen",
+      "muted": "{0} wurde stummgeschaltet",
+      "unmuted": "{0} ist nicht mehr stummgeschaltet"
+    },
+    "player": {
+      "joined": "{0} ist dem Spiel beigetreten",
+      "left": "{0} hat das Spiel verlassen"
+    },
+    "save": {
+      "autosaved": "Spiel automatisch gespeichert",
+      "saved": "Spiel gespeichert",
+      "failed": "Das Spiel konnte nicht gespeichert werden",
+      "autosave_failed": "Automatisches Speichern fehlgeschlagen"
+    },
+    "server": {
+      "changed_game_mode": "Der Server hat deinen Spielmodus auf {0} geändert",
+      "cleared_inventory": "Der Server hat dein Inventar geleert",
+      "cleared_panel": "Der Server hat deine Hotbar geleert",
+      "cleared_equipment": "Der Server hat deine Ausrüstung geleert",
+      "cleared_armor": "Der Server hat dir die Rüstung abgenommen",
+      "corrected_inventory": "Der Server hat dein Inventar korrigiert",
+      "gave_item": "Der Server hat dir {0} x {1} gegeben",
+      "restart_minutes": "Serverneustart in {0} Min.",
+      "restart_seconds": "Serverneustart in {0} s",
+      "restarting": "Der Server startet jetzt neu",
+      "restore": "Die Welt wird aus der Sicherung vom {0} wiederhergestellt. Der Server startet in {1} s neu",
+      "restored_air": "Der Server hat deine Luft wiederhergestellt",
+      "restored_all": "Der Server hat deine Gesundheit, Energie und Luft wiederhergestellt",
+      "restored_health": "Der Server hat deine Gesundheit wiederhergestellt",
+      "restored_inventory": "Der Server hat dein Inventar aus einer Sicherung wiederhergestellt",
+      "restored_power": "Der Server hat deine Energie wiederhergestellt",
+      "revived": "Der Server hat dich wiederbelebt",
+      "set_air": "Der Server hat deine Luft auf {0} gesetzt",
+      "set_all": "Der Server hat deine Gesundheit, Energie und Luft auf {0} gesetzt",
+      "set_health": "Der Server hat deine Gesundheit auf {0} gesetzt",
+      "set_power": "Der Server hat deine Energie auf {0} gesetzt",
+      "teleported": "Der Server hat dich teleportiert",
+      "teleported_to_spawn": "Der Server hat dich zu deinem Spawnpunkt teleportiert",
+      "took_item": "Der Server hat {0} x {1} entfernt"
+    },
+    "spectate": {
+      "started": "Du beobachtest {0}. Drücke Escape oder gib /spectate ein, um zurückzukehren",
+      "stopped": "Beobachtung von {0} beendet",
+      "target_died": "{0} ist gestorben. Beobachtung beendet",
+      "target_left": "{0} hat das Spiel verlassen. Beobachtung beendet",
+      "target_spectating": "{0} beobachtet jetzt selbst. Beobachtung beendet",
+      "unknown_target": "Der Spieler"
+    },
+    "welcome": "Willkommen bei Spacebox!"
+  }
+}

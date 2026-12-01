@@ -1,0 +1,6 @@
+[
+  {"ID": "water", "Probability": 100, "MinCount": 1, "MaxCount": 4},
+  {"Probability": 80, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "ice_shard", "Weight": 8, "MinCount": 2, "MaxCount": 8}, {"ID": "sand", "Weight": 6, "MinCount": 4, "MaxCount": 10}, {"ID": "polymer_pellets", "Weight": 4, "MinCount": 1, "MaxCount": 4}, {"ID": "compressed_oxygen", "Weight": 4, "MinCount": 1, "MaxCount": 2}]},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "coolant_canister", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "burnt_wiring_bundle", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "sensor_module", "Weight": 4, "MinCount": 1, "MaxCount": 1}, {"ID": "picture_station_garden", "Weight": 2}, {"ID": "picture_lantern_moth", "Weight": 2}]},
+  {"ID": "flower_jar_yellow", "Probability": 25, "MinCount": 1, "MaxCount": 1}
+]

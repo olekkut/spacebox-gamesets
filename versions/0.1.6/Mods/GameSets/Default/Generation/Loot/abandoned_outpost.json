@@ -1,0 +1,57 @@
+[
+  {
+    "ID": "med_kit",
+    "Probability": 30,
+    "MinCount": 1,
+    "MaxCount": 1
+  },
+  {
+    "Probability": 100,
+    "MinRolls": 1,
+    "MaxRolls": 3,
+    "Pick": [
+      { "ID": "aluminium_ingot", "Weight": 20, "MinCount": 2, "MaxCount": 8 },
+      { "ID": "iron_ingot", "Weight": 18, "MinCount": 2, "MaxCount": 6 },
+      { "ID": "cobalt_ingot", "Weight": 10, "MinCount": 1, "MaxCount": 4 },
+      { "ID": "titanium_ingot", "Weight": 5, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "iron_panels", "Weight": 8, "MinCount": 1, "MaxCount": 4 },
+      { "ID": "aluminium_panels", "Weight": 10, "MinCount": 2, "MaxCount": 5 },
+      { "ID": "microchip", "Weight": 6, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "glass", "Weight": 6, "MinCount": 2, "MaxCount": 6 },
+      { "ID": "plastic", "Weight": 6, "MinCount": 2, "MaxCount": 5 }
+    ]
+  },
+  {
+    "Probability": 60,
+    "MinRolls": 1,
+    "MaxRolls": 2,
+    "Pick": [
+      { "ID": "energy_cell", "Weight": 20, "MinCount": 1, "MaxCount": 3 },
+      { "ID": "water", "Weight": 15, "MinCount": 1, "MaxCount": 2 },
+      { "ID": "compressed_methane", "Weight": 10, "MinCount": 1, "MaxCount": 2 },
+      { "ID": "thulium_energy_cell", "Weight": 3, "MinCount": 1, "MaxCount": 1 },
+      { "ID": "ration_pack", "Weight": 12, "MinCount": 1, "MaxCount": 3 }
+    ]
+  },
+  {
+    "Probability": 15,
+    "MinRolls": 1,
+    "MaxRolls": 1,
+    "Pick": [
+      { "ID": "pistol", "Weight": 6, "MaxPerStructure": 2 },
+      { "ID": "repair_tool", "Weight": 5 },
+      { "ID": "aluminium_flashlight", "Weight": 4 },
+      { "ID": "iron_scanner", "Weight": 3 },
+      { "ID": "picture_lone_beacon", "Weight": 2 },
+      { "ID": "cowboy_hat", "Weight": 3, "MaxPerStructure": 1 },
+      { "ID": "santa_hat", "Weight": 3, "MaxPerStructure": 1 },
+      { "ID": "thulium_drill", "Weight": 1, "MaxPerStructure": 2 }
+    ]
+  },
+  {
+    "ID": "used_can",
+    "Probability": 50,
+    "MinCount": 1,
+    "MaxCount": 3
+  }
+]

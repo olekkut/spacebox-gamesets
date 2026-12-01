@@ -1,0 +1,33 @@
+{
+  "Id": "station_roof_vents",
+  "Size": [
+    17,
+    6,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "pipe_panel"
+    },
+    {
+      "Block": "vent_grate"
+    },
+    {
+      "Block": "light_orange",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Blocks": "0x18 .x15 0x2 .x15 0x2 .x2 1x4 .x3 1x4 .x2 0x2 .x2 1x4 .x3 1x4 .x2 0x2 .x2 1x4 .x3 1x4 .x2 0x2 .x2 1x4 .x3 1x4 .x2 0x2 .x15 0x2 .x15 0x2 .x15 0x2 .x2 1x4 .x9 0x2 .x2 1x4 .x9 0x2 .x2 1x4 .x4 2x3 .x2 0x2 .x2 1x4 .x9 0x2 .x15 0x2 .x15 0x18 .x54 1x4 .x3 1x4 .x6 3 1x3 .x3 3 1x3 .x6 1x3 3 .x3 1x3 3 .x6 1x4 .x3 1x4 .x57 1x4 .x13 3 1x3 .x13 1x3 3 .x13 1x4 .x6 4 .x108 0x4 .x3 0x4 .x6 0x4 .x3 0x4 .x6 0x4 .x3 0x4 .x6 0x4 .x3 0x4 .x57 0x4 .x13 0x4 .x13 0x4 .x13 0x4 .x133 3 .x6 3 .x111 3 .x675"
+}

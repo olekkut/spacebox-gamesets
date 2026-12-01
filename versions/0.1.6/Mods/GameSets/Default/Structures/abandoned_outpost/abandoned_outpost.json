@@ -1,0 +1,245 @@
+{
+  "Id": "abandoned_outpost",
+  "Size": [
+    17,
+    22,
+    15
+  ],
+  "Palette": [
+    {
+      "Block": "heavy_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "heavy_rock"
+    },
+    {
+      "Block": "heavy_rock_polished"
+    },
+    {
+      "Block": "heavy_rock_bricks",
+      "Chance": 88,
+      "Otherwise": "heavy_rock"
+    },
+    {
+      "Block": "iron_block_medium"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "abandoned_outpost"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "heavy_rock",
+      "Chance": 25,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "furnace",
+      "Direction": "Left"
+    },
+    {
+      "Block": "heavy_rock_pillar"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "outpost_pantry"
+    },
+    {
+      "Block": "vending_machine",
+      "Direction": "Left",
+      "Loot": "vending_machine",
+      "Chance": 70,
+      "Otherwise": "vending_machine"
+    },
+    {
+      "Block": "iron_table"
+    },
+    {
+      "Block": "medium_rock",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "abandoned_outpost",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cable_block",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cobalt_power_block",
+      "Direction": "Back"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "outpost_pantry",
+      "Chance": 50,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "flower_jar",
+      "Chance": 60,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cactus_jar",
+      "Chance": 50,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "picture_frame_iron_1x1",
+      "Direction": "Forward",
+      "Picture": "picture_ore_asteroid"
+    },
+    {
+      "Block": "picture_frame_iron_2x1",
+      "Direction": "Back",
+      "Rotation": "Half",
+      "Picture": "picture_asteroid_belt"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Forward",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Right",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Left",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Back",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "heavy_rock_chiseled",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "heavy_rock_chiseled"
+    },
+    {
+      "Block": "light_white",
+      "Direction": "Down",
+      "Chance": 50,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "light_yellow",
+      "Direction": "Down",
+      "Chance": 60,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "medium_rock_polished",
+      "Chance": 85,
+      "Otherwise": "heavy_rock"
+    },
+    {
+      "Block": "light_white",
+      "Direction": "Forward",
+      "Chance": 45,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 90
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Up"
+    },
+    {
+      "Block": "iron_chair",
+      "Direction": "Up",
+      "Rotation": "None",
+      "Chance": 90,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_chair",
+      "Direction": "Up",
+      "Rotation": "Half",
+      "Chance": 90,
+      "Otherwise": "air"
+    }
+  ],
+  "Slots": [
+    {
+      "Position": [
+        17,
+        1,
+        7
+      ],
+      "Pool": "outpost_wings"
+    },
+    {
+      "Position": [
+        8,
+        1,
+        -1
+      ],
+      "Pool": "outpost_wings",
+      "Turn": 1
+    },
+    {
+      "Position": [
+        -1,
+        1,
+        7
+      ],
+      "Pool": "outpost_wings",
+      "Turn": 2
+    },
+    {
+      "Position": [
+        8,
+        1,
+        15
+      ],
+      "Pool": "outpost_wings",
+      "Turn": 3
+    },
+    {
+      "Position": [
+        1,
+        2,
+        0
+      ],
+      "Pool": "outpost_hidden",
+      "Turn": 1
+    },
+    {
+      "Position": [
+        15,
+        2,
+        14
+      ],
+      "Pool": "outpost_hidden",
+      "Turn": 3
+    }
+  ],
+  "Blocks": "0x25 1 0x16 1 0x16 1 0x16 1 0x16 1 0x16 1 0x9 1x15 0x9 1 0x16 1 0x16 1 0x16 1 0x16 1 0x16 1 0x25 2x7 3 5 3 2x8 4 5x13 3 2x2 5x9 6 5x4 7 2x2 5x14 3 2x2 5x3 8 5x7 8 5x2 9 2x2 5x14 3 2 3 5x3 35 5 35 5x9 3 5x3 11x4 5x10 3 5x3 36 5 36 5x9 3 2 5x14 10 2x2 12 5x2 8 5x7 8 5x3 2x2 5x15 2x2 5x15 2x2 13 5x8 14x4 15 5 2x8 3 5 3 2x14 3 5 3 2x8 5x15 2x2 5x15 2x2 5x15 2x2 5x3 8 5x7 8 5x2 16 2x2 5x15 2 3 5x15 3 5x3 17 5 18 5x11 3 5x15 3 2 5x15 2x2 5x3 8 5x7 8 5x3 2x2 5x15 2x2 5x15 2x2 5x15 2x8 3 5 3 2x14 3x3 2x8 5x15 2x2 5x15 2x2 5x14 19 2x2 5x3 8 5x7 8 5x3 2x2 5x15 2 3 5x15 3x2 5x15 3x2 5x15 3 2 5x15 2x2 5x3 8 5x7 8 5x3 2x2 5x15 2x2 5x15 2x2 5x15 2x8 3x3 2x14 3x3 2x8 5x11 20 5x3 2x2 5x15 2x2 5x15 2x2 5x3 8 5x7 8 5x3 2x2 5x15 2 3 5x15 3x2 5x15 3x2 5x15 3 2 5x15 2x2 5x3 8 5x7 8 5x3 2x2 5x15 2x2 5x15 2x2 5x10 21 5x4 2x8 3x3 2x25 5x3 22 5x11 2x2 5x15 2x2 5x15 2x2 23 5x2 8 5x7 8 5x3 2x2 5x15 2x2 5x15 2x2 5x15 2x2 5x15 2x2 5x15 2x2 23 5x2 8 5x7 8 5x2 24 2x2 5x15 2x2 5x15 2x2 5x2 25 5x8 26 5x3 2x36 27x15 2x2 5x15 2x2 5x15 2x2 5x3 28 5x3 29 5x3 28 5x3 2x2 5x15 2x2 5x15 2x2 5x15 2x2 5x15 2x2 5x15 2x2 5x3 28 5x3 30 5x3 28 5x3 2x2 5x15 2x2 5x15 2x2 27x15 2x18 31x78 28x5 31x12 28 5x3 28 31x12 28 5x3 28 31x12 28 5x3 28 31x12 28x5 31x104 .x96 32 5x2 .x14 5x3 .x14 5x3 .x218 5x3 .x14 5x3 .x14 5x3 .x200 33x5 .x12 33 5x3 33 .x12 33 5x3 33 .x12 33 5x3 33 .x12 33x5 .x200 5x3 .x14 5x3 .x14 5x3 .x218 32 5x2 .x14 5x3 .x14 5x3 .x218 5x3 .x14 5x3 .x14 5x3 .x200 33x5 .x12 33 5x3 33 .x12 33 5x3 33 .x12 33 5x3 33 .x12 33x5 .x200 5x3 .x14 5x3 .x14 5x3 .x218 32 5x2 .x14 5x3 .x14 5x3 .x218 5x3 .x14 5x3 .x14 5x3 .x200 33x5 .x12 33 5x3 33 .x12 33 5x3 33 .x12 33 5x3 33 .x12 33x5 .x200 5x3 .x14 5x3 .x14 5x3 .x218 32 5x2 .x14 5x3 .x14 5x3 .x218 5x3 .x12 5x3 34 5 .x14 5x3 .x122"
+}

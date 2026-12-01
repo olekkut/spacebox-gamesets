@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "claw_knife",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "parasite_claw",
+      "Quantity": 2
+    },
+    {
+      "Item": "iron_ingot",
+      "Quantity": 1
+    }
+  ]
+}

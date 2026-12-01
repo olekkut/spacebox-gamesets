@@ -1,0 +1,40 @@
+{
+  "ID": "slim_aluminium_door",
+  "Name": "Slim Aluminium Door",
+  "Description": "Narrow sliding door, one block wide and two tall",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 10,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Up",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Speed": 2,
+    "OpenTime": 3,
+    "AutoClose": false,
+    "OpenSound": "aluminiumDoorOpen1",
+    "CloseSound": "aluminiumDoorClose1"
+  },
+  "Size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "aluMedium",
+      "Forward": "slimDoorAluminium",
+      "Back": "slimDoorAluminium"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ID": "emergency_beacon_core",
+  "Name": "Emergency Beacon Core",
+  "Description": "The core of an emergency beacon. Its signal faded long ago",
+  "Sprite": "emergency_beacon_core",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "fuel_tank_large",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "titanium_panels",
+      "Quantity": 12
+    },
+    {
+      "Item": "glass",
+      "Quantity": 4
+    },
+    {
+      "Item": "plastic",
+      "Quantity": 4
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    }
+  ]
+}

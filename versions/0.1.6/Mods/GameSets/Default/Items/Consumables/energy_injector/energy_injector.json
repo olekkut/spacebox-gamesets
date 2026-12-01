@@ -1,0 +1,13 @@
+{
+  "ID": "energy_injector",
+  "Name": "Energy Injector",
+  "Description": "A glowing gland pressed into a swarm needle. Recharges a lot of suit energy",
+  "Sprite": "energyInjector",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 1.5,
+  "PowerAmount": 80,
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

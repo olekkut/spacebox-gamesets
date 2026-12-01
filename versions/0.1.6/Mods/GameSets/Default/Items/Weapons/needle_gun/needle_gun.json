@@ -1,0 +1,31 @@
+{
+  "ID": "needle_gun",
+  "Name": "Needle Gun",
+  "Description": "Silent gun whose needle spines home in on the target nearest to the crosshair. Needs no power",
+  "Type": "weapon",
+  "Category": "weapons",
+  "Sprite": "needleGun",
+  "MaxStack": 1,
+  "Durability": 300,
+  "ModelDepth": 2.0,
+  "ReloadTime": 0.58,
+  "ClickToFire": true,
+  "Silent": true,
+  "ClickFireRateBonus": 15,
+  "Spread": 25,
+  "AnimationPushback": 14,
+  "Recoil": 2,
+  "AnimationSpeed": 0.5,
+  "PowerUsage": 0,
+  "Projectile": "p_needle",
+  "ShotSound": "needleShot",
+  "Ammo": "swarm_needle_spine",
+  "Homing": {
+    "Speed": 10,
+    "TurnRate": 160,
+    "Cone": 22,
+    "Range": 40,
+    "LifeTime": 5,
+    "Health": 1
+  }
+}

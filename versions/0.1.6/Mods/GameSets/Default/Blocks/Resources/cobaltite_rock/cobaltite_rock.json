@@ -1,0 +1,19 @@
+{
+  "ID": "cobaltite_rock",
+  "Name": "Cobaltite Rock",
+  "Description": "Rock that contains cobalt",
+  "Type": "mineral",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 7,
+  "SenseColor": {
+    "r": 60,
+    "g": 215,
+    "b": 205
+  },
+  "Textures": {
+    "Active": {
+      "All": "cobaltite"
+    }
+  }
+}

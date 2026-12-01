@@ -1,0 +1,10 @@
+{
+  "Id": "classic",
+  "Name": "Classic",
+  "Description": "Survival with the basic start items: a drill, a furnace, a crafting table, a flashlight and one compressed oxygen. The way the game is meant to be played.",
+  "Icon": "classic.png",
+  "Recommended": true,
+  "Order": 0,
+  "GameMode": "survival",
+  "Start": "asteroid"
+}

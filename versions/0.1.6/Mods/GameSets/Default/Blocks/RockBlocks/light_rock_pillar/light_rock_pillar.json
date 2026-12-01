@@ -1,0 +1,26 @@
+{
+  "ID": "light_rock_pillar",
+  "Name": "Light Rock Pillar",
+  "Description": "Fluted rock column",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "lightRockPillarSide",
+      "Up": "lightRockPillarTop",
+      "Down": "lightRockPillarTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ID": "gyroscope_heavy",
+  "Name": "Heavy Gyroscope",
+  "Description": "Steadies a big ship and enables mouse steering while powered",
+  "Type": "gyroscope",
+  "Gyroscope": {
+    "Torque": 10000,
+    "Power": 60
+  },
+  "Category": "ships",
+  "PowerToDrill": 2,
+  "Mass": 25,
+  "Durability": 80,
+  "Textures": {
+    "Active": {
+      "All": "gyroHeavyWalls",
+      "Up": "gyroHeavyTop",
+      "Down": "gyroHeavyTop"
+    },
+    "Inactive": {
+      "All": "gyroHeavyWallsOff",
+      "Up": "gyroHeavyTopOff",
+      "Down": "gyroHeavyTopOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

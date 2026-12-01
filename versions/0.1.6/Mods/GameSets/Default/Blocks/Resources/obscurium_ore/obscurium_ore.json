@@ -1,0 +1,19 @@
+{
+  "ID": "obscurium_ore",
+  "Name": "Obscurium Ore",
+  "Description": "Extremely rare ore with strange properties",
+  "Type": "mineral",
+  "PowerToDrill": 5,
+  "Mass": 10,
+  "Durability": 50,
+  "SenseColor": {
+    "r": 200,
+    "g": 90,
+    "b": 255
+  },
+  "Textures": {
+    "Active": {
+      "All": "pinkOre"
+    }
+  }
+}

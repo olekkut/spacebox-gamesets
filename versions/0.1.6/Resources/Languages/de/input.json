@@ -1,0 +1,272 @@
+{
+  "input": {
+    "pad": {
+      "up": "Steuerkreuz hoch",
+      "right": "Steuerkreuz rechts",
+      "down": "Steuerkreuz runter",
+      "left": "Steuerkreuz links",
+      "ls_up": "Linker Stick hoch",
+      "ls_down": "Linker Stick runter",
+      "ls_left": "Linker Stick links",
+      "ls_right": "Linker Stick rechts",
+      "rs_up": "Rechter Stick hoch",
+      "rs_down": "Rechter Stick runter",
+      "rs_left": "Rechter Stick links",
+      "rs_right": "Rechter Stick rechts",
+      "unknown": "Pad ?",
+      "xbox": {
+        "a": "A",
+        "b": "B",
+        "x": "X",
+        "y": "Y",
+        "lb": "LB",
+        "rb": "RB",
+        "lt": "LT",
+        "rt": "RT",
+        "back": "Ansicht",
+        "start": "Menü",
+        "guide": "Xbox",
+        "l3": "LS",
+        "r3": "RS"
+      },
+      "playstation": {
+        "a": "Kreuz",
+        "b": "Kreis",
+        "x": "Quadrat",
+        "y": "Dreieck",
+        "lb": "L1",
+        "rb": "R1",
+        "l2": "L2",
+        "r2": "R2",
+        "back": "Share",
+        "start": "Options",
+        "guide": "PS",
+        "l3": "L3",
+        "r3": "R3"
+      }
+    },
+    "hotbar_next": {
+      "name": "Nächster Hotbar-Slot"
+    },
+    "hotbar_prev": {
+      "name": "Vorheriger Hotbar-Slot"
+    },
+    "forward": {
+      "name": "Vorwärts"
+    },
+    "backward": {
+      "name": "Rückwärts"
+    },
+    "left": {
+      "name": "Links"
+    },
+    "right": {
+      "name": "Rechts"
+    },
+    "up": {
+      "name": "Hoch"
+    },
+    "down": {
+      "name": "Runter"
+    },
+    "crouch": {
+      "name": "Ducken",
+      "description": "Beim Gehen in Gravitation ducken"
+    },
+    "slow_walk": {
+      "name": "Langsam gehen / fliegen",
+      "description": "Solange gedrückt: in Gravitation langsam und leise gehen, in Schwerelosigkeit langsam fliegen"
+    },
+    "rollLeft": {
+      "name": "Nach links rollen / lehnen",
+      "description": "Rollt in der Schwerelosigkeit; in Schwerkraft lehnt sich die Kamera zur Seite, um um Ecken zu spähen"
+    },
+    "rollRight": {
+      "name": "Nach rechts rollen / lehnen",
+      "description": "Rollt in der Schwerelosigkeit; in Schwerkraft lehnt sich die Kamera zur Seite, um um Ecken zu spähen"
+    },
+    "ship_dampeners": {
+      "name": "Trägheitsdämpfer",
+      "description": "Die Trägheitsdämpfer des gesteuerten Schiffs ein- oder ausschalten"
+    },
+    "sprint": {
+      "name": "Sprinten",
+      "description": "Schneller bewegen"
+    },
+    "use": {
+      "name": "Benutzen",
+      "description": "Mit Blöcken interagieren"
+    },
+    "use_alt": {
+      "name": "Alternativ benutzen",
+      "description": "Beim Benutzen eines Blocks halten, um seine zweite Funktion zu nutzen, etwa den Vorrat eines Verkaufsautomaten zu öffnen"
+    },
+    "block_place": {
+      "name": "Block setzen",
+      "description": "Ausgewählten Block setzen"
+    },
+    "block_destroy": {
+      "name": "Block zerstören",
+      "description": "Ausgewählten Block zerstören"
+    },
+    "block_rotate": {
+      "name": "Block drehen",
+      "description": "Ausgewählten Block drehen"
+    },
+    "block_turn": {
+      "name": "Block kippen",
+      "description": "Richtet den gehaltenen Block zur nächsten Seite aus; R dreht ihn, die Ausrichtung bleibt für die nächsten Blöcke"
+    },
+    "block_rotation_reset": {
+      "name": "Automatische Blockausrichtung",
+      "description": "Vergisst die gewählte Ausrichtung, Blöcke richten sich wieder nach Fläche und Blick"
+    },
+    "magnet": {
+      "name": "Blockmagnet",
+      "description": "Magnetmodus beim Bauen"
+    },
+    "shoot": {
+      "name": "Schießen",
+      "description": "Mit der Waffe schießen"
+    },
+    "zoom": {
+      "name": "Kamerazoom",
+      "description": "Gedrückt halten, um heranzuzoomen"
+    },
+    "ping": {
+      "name": "Markieren",
+      "description": "Markiert die Stelle, auf die du schaust, für Spieler in der Nähe"
+    },
+    "flashlight": {
+      "name": "Taschenlampe",
+      "description": "Ein/aus"
+    },
+    "inventory": {
+      "name": "Inventar",
+      "description": "Inventar öffnen/schließen"
+    },
+    "drop_item": {
+      "name": "Gegenstand fallen lassen",
+      "description": "(aus der Hand)"
+    },
+    "storage_item_quick_transfer": {
+      "name": "Gegenstand verschieben",
+      "description": "Gegenstände schnell zwischen Lagern verschieben"
+    },
+    "storage_item_delete": {
+      "name": "Gegenstand löschen",
+      "description": "Einen Gegenstand aus dem Lager löschen"
+    },
+    "chat": {
+      "name": "Chat",
+      "description": "Den Chat öffnen"
+    },
+    "chat_command": {
+      "name": "Chatbefehl",
+      "description": "Den Chat mit / für einen Befehl öffnen"
+    },
+    "hotbar_1": {
+      "name": "Hotbar-Slot 1"
+    },
+    "hotbar_2": {
+      "name": "Hotbar-Slot 2"
+    },
+    "hotbar_3": {
+      "name": "Hotbar-Slot 3"
+    },
+    "hotbar_4": {
+      "name": "Hotbar-Slot 4"
+    },
+    "hotbar_5": {
+      "name": "Hotbar-Slot 5"
+    },
+    "hotbar_6": {
+      "name": "Hotbar-Slot 6"
+    },
+    "hotbar_7": {
+      "name": "Hotbar-Slot 7"
+    },
+    "hotbar_8": {
+      "name": "Hotbar-Slot 8"
+    },
+    "hotbar_9": {
+      "name": "Hotbar-Slot 9"
+    },
+    "hotbar_10": {
+      "name": "Hotbar-Slot 10"
+    },
+    "drop_stack": {
+      "name": "Stapel fallen lassen",
+      "description": "Beim Fallenlassen halten, um den ganzen Stapel fallen zu lassen"
+    },
+    "split_stack": {
+      "name": "Stapel teilen",
+      "description": "Halten und auf einen Slot klicken, um den Stapel zu halbieren"
+    },
+    "half_stack": {
+      "name": "Halber Stapel",
+      "description": "Halten und im Kreativinventar klicken, um einen halben Stapel zu nehmen"
+    },
+    "inputOverlay": {
+      "name": "Eingabe-Overlay",
+      "description": "Eingabe-Overlay"
+    },
+    "ships": {
+      "name": "Schiffe",
+      "description": "Schiffsbibliothek öffnen, um exportierte Schiffe zu platzieren (Kreativ)"
+    },
+    "camera_view": {
+      "name": "Kameraansicht",
+      "description": "Wechselt zwischen Ich-Perspektive, Ansicht von hinten und von vorne"
+    },
+    "waypoints": {
+      "name": "Wegpunkte",
+      "description": "Wegpunktliste öffnen"
+    },
+    "tutorial": {
+      "name": "Tutorial-Panel",
+      "description": "Tutorial-Aufgaben ein- oder ausblenden"
+    },
+    "ship_place_yaw_left": {
+      "name": "Schiff nach links drehen",
+      "description": "Das zu platzierende Schiff nach links drehen"
+    },
+    "ship_place_yaw_right": {
+      "name": "Schiff nach rechts drehen",
+      "description": "Das zu platzierende Schiff nach rechts drehen"
+    },
+    "ship_place_pitch_up": {
+      "name": "Schiff nach oben neigen",
+      "description": "Das zu platzierende Schiff nach oben neigen"
+    },
+    "ship_place_pitch_down": {
+      "name": "Schiff nach unten neigen",
+      "description": "Das zu platzierende Schiff nach unten neigen"
+    },
+    "ship_place_roll_left": {
+      "name": "Schiff nach links rollen",
+      "description": "Das zu platzierende Schiff nach links rollen"
+    },
+    "ship_place_roll_right": {
+      "name": "Schiff nach rechts rollen",
+      "description": "Das zu platzierende Schiff nach rechts rollen"
+    },
+    "ship_place_fine": {
+      "name": "Feindrehung",
+      "description": "Gedrückt halten, um in kleinen Schritten zu drehen"
+    },
+    "ship_place_align": {
+      "name": "Schiff ausrichten",
+      "description": "Das Schiff wieder an deiner Blickrichtung ausrichten"
+    },
+    "category": {
+      "general": "Allgemein",
+      "movement": "Bewegung",
+      "interactions": "Interaktion",
+      "inventory": "Inventar",
+      "other": "Sonstiges",
+      "ship_placement": "Schiffsplatzierung",
+      "default": "Standard"
+    }
+  }
+}

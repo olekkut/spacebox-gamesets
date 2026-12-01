@@ -1,0 +1,26 @@
+{
+  "ID": "armored_titanium_crate",
+  "Name": "Armored Titanium Crate",
+  "Description": "Stores items behind titanium armor, withstands even heavy explosions",
+  "Type": "storage",
+  "Category": "storage",
+  "PowerToDrill": 5,
+  "Mass": 40,
+  "Durability": 220,
+  "StorageSize": {
+    "x": 8,
+    "y": 3
+  },
+  "Textures": {
+    "Active": {
+      "All": "armoredTitCrateSide",
+      "Forward": "armoredTitCrateFront",
+      "Up": "armoredTitCrateTop",
+      "Down": "armoredTitCrateTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

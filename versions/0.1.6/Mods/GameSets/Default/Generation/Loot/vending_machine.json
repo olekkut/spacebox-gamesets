@@ -1,0 +1,9 @@
+[
+  {"ID": "soda_nebula_cola", "Probability": 70, "MinCount": 1, "MaxCount": 4},
+  {"ID": "soda_lime_comet", "Probability": 60, "MinCount": 1, "MaxCount": 4},
+  {"ID": "soda_orbit_orange", "Probability": 60, "MinCount": 1, "MaxCount": 4},
+  {"ID": "energy_volt_rush", "Probability": 40, "MinCount": 1, "MaxCount": 2},
+  {"ID": "energy_plasma_jolt", "Probability": 25, "MinCount": 1, "MaxCount": 2},
+  {"ID": "ration_pack", "Probability": 45, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 30, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "beer", "Weight": 3, "MinCount": 1, "MaxCount": 2}, {"ID": "water", "Weight": 2, "MinCount": 1, "MaxCount": 2}, {"ID": "med_kit", "Weight": 1}]}
+]

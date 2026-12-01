@@ -1,0 +1,173 @@
+{
+  "Id": "outpost_workshop",
+  "Size": [
+    17,
+    6,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "medium_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "medium_rock_bricks",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "cobalt_power_block",
+      "Direction": "Forward"
+    },
+    {
+      "Block": "crafting_table",
+      "Direction": "Forward",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "furnace",
+      "Direction": "Forward",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "crusher",
+      "Direction": "Forward",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "enhanced_furnace",
+      "Direction": "Forward",
+      "Chance": 35,
+      "Otherwise": "furnace"
+    },
+    {
+      "Block": "cable_block",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "outpost_workshop",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_block_medium",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_medium"
+    },
+    {
+      "Block": "medium_rock",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 30,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "outpost_workshop"
+    },
+    {
+      "Block": "disassembler",
+      "Direction": "Back",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "analyzer",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_table"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "outpost_workshop",
+      "Chance": 75,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Chance": 60,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "picture_frame_iron_1x1",
+      "Direction": "Back",
+      "Rotation": "Half",
+      "Picture": "picture_astronaut_portrait"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 55,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "aluminium_block_heavy",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "light_white",
+      "Direction": "Down",
+      "Chance": 60,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "medium_rock_polished",
+      "Chance": 80,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Right"
+    },
+    {
+      "Block": "iron_chair",
+      "Direction": "Up",
+      "Rotation": "None",
+      "Chance": 90,
+      "Otherwise": "air"
+    }
+  ],
+  "Slots": [
+    {
+      "Position": [
+        17,
+        1,
+        5
+      ],
+      "Pool": "outpost_deep"
+    }
+  ],
+  "Blocks": ".x4 0x13 .x4 0x13 .x4 0x47 1x4 0x47 .x4 0x13 .x4 0x13 .x4 0x13 .x4 2x13 .x4 2 3 4 5 6 5 7 5 6 5 8 5 2 .x4 2 5 9x9 10 2x2 11 2x3 5x11 2 12 5x2 12x3 5x8 12x3 26 5x3 26 5x10 27 5 12 5x2 12x3 5x7 13 12x3 2 11 2x3 14 5x6 14 5x3 2 .x4 2 5x6 28x2 5x2 15 2 .x4 2 5 16 5 17 5 18x4 5x2 2 .x4 2x13 .x4 2x13 .x4 2 5x11 2 .x4 2 5x11 2x2 11 2x3 5x11 2 12 5x2 12x3 5x8 12x3 5x17 12 5x2 12x3 5x8 12x3 2 11 2x3 5x11 2 .x4 2 5x11 2 .x4 2 5x6 19 5 20 5x2 2 .x4 2x13 .x4 2x13 .x4 2 5x11 2 .x4 2 5x11 2x2 11 2x3 5x11 2 12 5x2 12x3 5x8 12x3 5 12 5 12 5 12 5x8 12 5 12x2 5x2 12x3 5x8 12x3 2 11 2x3 5x11 2 .x4 2 5x11 2 .x4 2 21 5x10 2 .x4 2x13 .x4 2x13 .x4 2 5x11 2 .x4 2 5x5 22 5x5 2x2 23 2x3 5x11 2 12 23 2 12x3 5x8 12x3 5 23 2 12 5 12 5 24 5x5 24 12 5 12x2 23 2 12x3 5x8 12x3 2 23 2x3 5x11 2 .x4 2 5x11 2 .x4 2 5x11 2 .x4 2x13 .x4 25x13 .x4 25x13 .x4 25x13 .x4 25x13 .x4 12 25x10 12 25 12 .x3 12 25x10 12 25 .x4 12 25x10 12 25 .x4 25x13 .x4 25x13 .x4 25x13 .x4 25x13"
+}

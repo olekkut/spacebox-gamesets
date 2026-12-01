@@ -1,0 +1,16 @@
+{
+  "ID": "miner_trousers",
+  "Type": "equipment",
+  "Slot": "Legs",
+  "Health": 1,
+  "ExplosionProtection": 1,
+  "ShotProtection": 1,
+  "Name": "Miner Trousers",
+  "Description": "Worn work trousers with reflective stripes, patched many times",
+  "Category": "armor",
+  "Sprite": "miner_trousers",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_legs.obj",
+  "ArmorTexture": "Models/Armor/armor_miner.png"
+}

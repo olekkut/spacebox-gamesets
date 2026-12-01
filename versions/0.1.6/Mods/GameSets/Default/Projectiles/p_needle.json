@@ -1,0 +1,18 @@
+{
+  "Speed": 24,
+  "MaxTravelDistance": 45,
+  "Length": 1.2,
+  "Thickness": 0.05,
+  "Look": "swarm_needle",
+  "LookScale": 0.8,
+  "Color": {
+    "r": 196,
+    "g": 126,
+    "b": 224
+  },
+  "Damage": 11,
+  "DamageBlocks": 0,
+  "Penetration": 1,
+  "RicochetAngle": 0,
+  "PossibleRicochets": 0
+}

@@ -1,0 +1,15 @@
+{
+  "MaxSpeed": 40,
+  "MaxAngularSpeed": 1.5,
+  "LinearDamping": 0.25,
+  "AngularDamping": 0.03,
+  "AngularDrag": 0.3,
+  "LinearSnap": 0.025,
+  "AngularSnap": 0.003,
+  "MaxStep": 0.05,
+  "BoardDistance": 2.5,
+  "LeaveDistance": 5,
+  "CollisionBounce": 0.2,
+  "FuelPerThrust": 0.0058,
+  "FuelPerTorque": 0.0003
+}

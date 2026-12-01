@@ -1,0 +1,67 @@
+{
+  "hud": {
+    "pins": {
+      "craft": "Fabricar",
+      "craft_tip": "Fabricar ahora",
+      "ready": "Listo",
+      "unpin": "Soltar"
+    },
+    "waypoint_beacon": {
+      "label": "{0} (baliza)",
+      "unnamed": "Baliza"
+    },
+    "spawn_waypoint": {
+      "label": "Aparición"
+    },
+    "ship_marker": {
+      "unnamed": "Nave",
+      "transponder": "{0}  {1}",
+      "radar": "Contacto de radar: {0}  {1}"
+    },
+    "bar": {
+      "health": "SALUD",
+      "oxygen": "OXÍGENO",
+      "power": "ENERGÍA",
+      "air": "Aire",
+      "infinite": "Infinito"
+    },
+    "chat": {
+      "help": "Tab completa, Arriba/Abajo selecciona",
+      "placeholder": "Mensaje o /comando",
+      "link_title": "¿Abrir enlace?",
+      "link_message": "{0}\n\nAbre solo enlaces de personas en las que confíes.",
+      "link_open": "Abrir",
+      "link_copy": "Copiar",
+      "link_cancel": "Cancelar"
+    },
+    "spectating": "Observando a {0}  -  Esc para volver",
+    "players": {
+      "title": "Jugadores",
+      "title_count": "Jugadores ({0})",
+      "kick": "Expulsar",
+      "mute": "Silenciar",
+      "unmute": "Quitar silencio",
+      "ban": "Banear",
+      "ban_title": "¿Banear al jugador?",
+      "ban_text": "¿Banear a {0}? No podrá volver a entrar.",
+      "host_suffix": " (anfitrión)",
+      "you_suffix": " (tú)",
+      "muted_suffix": " [silenciado]",
+      "ping": "{0} ms"
+    },
+    "repair": {
+      "repairing": "Reparando... {0}",
+      "cannot": "No se puede reparar",
+      "not_needed": "No necesita reparación",
+      "durability": "Durabilidad {0}%  ({1}/{2})"
+    },
+    "structure_edit": {
+      "title": "Editando la estructura {0}",
+      "hint": "/genstruct commit la guarda en el GameSet  -  /genstruct editor vuelve al editor"
+    },
+    "distance": {
+      "meters": "{0:0} m",
+      "kilometers": "{0:0.0} km"
+    }
+  }
+}

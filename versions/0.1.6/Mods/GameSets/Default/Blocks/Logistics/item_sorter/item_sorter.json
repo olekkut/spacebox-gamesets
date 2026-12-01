@@ -1,0 +1,38 @@
+{
+  "ID": "item_sorter",
+  "Name": "Item Sorter",
+  "Description": "Takes items in from the bottom side and sorts them to the other sides. Set a filter for each side in its window",
+  "Type": "sorter",
+  "Sorter": {
+    "TransferInterval": 0.25,
+    "Power": 10,
+    "FilterSlots": 6,
+    "InputSides": [
+      "Down"
+    ]
+  },
+  "Category": "logistics",
+  "PowerToDrill": 1,
+  "Mass": 4,
+  "Durability": 5,
+  "Textures": {
+    "Active": {
+      "All": "sorterTop",
+      "Up": "sorterTop",
+      "Left": "sorterLeft",
+      "Right": "sorterRight",
+      "Forward": "sorterFront",
+      "Back": "sorterBack",
+      "Down": "pipeInput"
+    },
+    "Inactive": {
+      "All": "sorterTopOff",
+      "Up": "sorterTopOff",
+      "Left": "sorterLeftOff",
+      "Right": "sorterRightOff",
+      "Forward": "sorterFrontOff",
+      "Back": "sorterBackOff",
+      "Down": "pipeInputOff"
+    }
+  }
+}

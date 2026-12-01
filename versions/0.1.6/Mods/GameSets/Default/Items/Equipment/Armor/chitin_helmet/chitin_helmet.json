@@ -1,0 +1,17 @@
+{
+  "ID": "chitin_helmet",
+  "Type": "equipment",
+  "Slot": "Helmet",
+  "Health": 2,
+  "ExplosionProtection": 2,
+  "ShotProtection": 3,
+  "Name": "Chitin Helmet",
+  "Description": "Light shell armor that soaks up blasts",
+  "Category": "armor",
+  "Sprite": "chitin_helmet",
+  "MaxStack": 1,
+  "Durability": 66,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_helmet.obj",
+  "ArmorTexture": "Models/Armor/armor_chitin.png"
+}

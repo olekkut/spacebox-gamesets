@@ -1,0 +1,41 @@
+{
+  "ID": "wide_control_console",
+  "Name": "Bridge Console",
+  "Description": "Three blocks wide pilot desk with a radar screen and the most key groups. Flies the ship and fires bound blocks",
+  "Type": "shipconsole",
+  "Console": {
+    "Buttons": 16,
+    "Power": 30,
+    "Weapons": false,
+    "Flight": true
+  },
+  "Size": {
+    "x": 3,
+    "y": 1,
+    "z": 1
+  },
+  "Category": "ships",
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 7,
+  "Textures": {
+    "Active": {
+      "All": "shipConsoleWalls",
+      "Forward": "wideControlConsoleWalls",
+      "Back": "wideControlConsoleWalls",
+      "Up": "wideControlConsoleFront",
+      "Down": "shipConsoleBottom"
+    },
+    "Inactive": {
+      "All": "shipConsoleWallsOff",
+      "Forward": "wideControlConsoleWallsOff",
+      "Back": "wideControlConsoleWallsOff",
+      "Up": "wideControlConsoleFrontOff",
+      "Down": "shipConsoleBottomOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

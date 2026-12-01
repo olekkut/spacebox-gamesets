@@ -1,0 +1,99 @@
+{
+  "net": {
+    "address": {
+      "empty": "Gib eine Serveradresse ein",
+      "invalid": "Die Adresse ist ungültig",
+      "port_range": "Der Port muss zwischen 1 und {0} liegen"
+    },
+    "auth": {
+      "invalid_account": "Das Konto konnte nicht erstellt werden",
+      "locked_out": "Zu viele falsche Passwörter, versuche es in ein paar Minuten erneut",
+      "name_taken": "Der Name ist bereits vergeben",
+      "password_long": "Das Passwort darf höchstens {0} Zeichen haben",
+      "password_short": "Das Passwort braucht mindestens {0} Zeichen",
+      "passwords_differ": "Die Passwörter stimmen nicht überein",
+      "reserved_name": "Dieser Name gehört einem Server-Admin. Erstelle sein Konto zuerst aus dem lokalen Netzwerk des Servers",
+      "timed_out": "Zeitüberschreitung bei der Anmeldung",
+      "too_many_attempts": "Zu viele falsche Passwörter",
+      "wrong_password": "Falsches Passwort"
+    },
+    "connect": {
+      "checking_gameset": "GameSet wird geprüft",
+      "connecting": "Verbinde mit {0}:{1}",
+      "connecting_hidden": "Verbinde mit dem Server",
+      "create_account": "Konto auf diesem Server erstellen",
+      "downloading_gameset": "GameSet wird vom Server geladen",
+      "failed_title": "Verbindung fehlgeschlagen",
+      "gameset_ready": "GameSet bereit",
+      "joined_world": "Welt „{0}“ beigetreten",
+      "joining_as": "Verbunden, Beitritt als {0}",
+      "loading_world": "Welt wird geladen",
+      "lost_while_loading": "Verbindung zum Server beim Laden verloren",
+      "password_required": "Der Server verlangt dein Passwort",
+      "quick_join": "Beitritt zu {0}:{1}",
+      "server_restarting": "Der Server startet neu, verbinde erneut...",
+      "server_starting": "Der Server startet, bitte warten...",
+      "start_failed": "Die Verbindung konnte nicht gestartet werden",
+      "still_starting": "Startet noch, neuer Versuch ({0}/{1})"
+    },
+    "disconnect": {
+      "connection_failed": "Der Server ist nicht erreichbar",
+      "disconnected": "Verbindung getrennt",
+      "host_unreachable": "Server nicht erreichbar",
+      "invalid_protocol": "Ungültiges Protokoll (andere Spielversion)",
+      "network_unreachable": "Netzwerk nicht erreichbar",
+      "peer_not_found": "Server wurde nicht gefunden",
+      "peer_to_peer": "Peer-to-Peer-Verbindung",
+      "reconnect": "Von einem anderen Ort neu verbunden",
+      "rejected": "Verbindung vom Server abgelehnt (falsche Spielversion oder Server voll)",
+      "remote_close": "Der Server hat die Verbindung geschlossen",
+      "server_restarting": "Der Server startet neu",
+      "server_stopped": "Der Server wurde gestoppt",
+      "timeout": "Zeitüberschreitung der Verbindung",
+      "title": "Verbindung getrennt",
+      "unknown_host": "Unbekannter Host"
+    },
+    "duration": {
+      "days": "{0} T.",
+      "days_hours": "{0} T. {1} Std.",
+      "hours": "{0} Std.",
+      "hours_minutes": "{0} Std. {1} Min.",
+      "minutes": "{0} Min.",
+      "under_minute": "weniger als eine Minute"
+    },
+    "join": {
+      "not_whitelisted": "Du stehst nicht auf der Whitelist dieses Servers",
+      "save_being_edited": "Der Server aktualisiert deine gespeicherten Daten, tritt in ein paar Sekunden erneut bei",
+      "server_full": "Der Server ist voll",
+      "version_differs": "Der Server läuft mit Version {0}, du hast {1}. Beide brauchen dieselbe Spielversion.",
+      "version_mismatch": "Versionskonflikt: Server {0}, Client {1}"
+    },
+    "kick": {
+      "connected_again": "Du hast dich aus einem anderen Fenster erneut verbunden",
+      "inventory_out_of_sync": "Inventar nicht synchron, bitte tritt erneut bei",
+      "join_timed_out": "Zeitüberschreitung beim Beitreten",
+      "player_deleted": "Deine Spielerdaten auf diesem Server wurden gelöscht",
+      "too_many_connections": "Zu viele Verbindungen von deiner Adresse"
+    },
+    "password": {
+      "changed": "Passwort geändert",
+      "enter_current": "Gib dein aktuelles Passwort ein",
+      "expired": "Die Passwortänderung ist abgelaufen, versuche es erneut",
+      "failed": "Das Passwort konnte nicht geändert werden",
+      "new_differ": "Die neuen Passwörter stimmen nicht überein",
+      "no_account": "Es gibt kein Konto mit diesem Namen",
+      "no_accounts": "Dieser Server hat keine Spielerkonten",
+      "same_as_current": "Das neue Passwort ist dasselbe wie das aktuelle",
+      "too_fast": "Warte kurz, bevor du es erneut versuchst",
+      "wait_answer": "Warte auf die Antwort des Servers",
+      "wrong_current": "Das aktuelle Passwort ist falsch"
+    },
+    "moderation": {
+      "banned": "Du bist auf diesem Server gesperrt",
+      "banned_for": "Du bist auf diesem Server noch {0} gesperrt",
+      "kicked": "Du wurdest vom Server geworfen",
+      "kicked_for": "Du wurdest vom Server geworfen: {0}",
+      "with_reason": "{0}. Grund: {1}"
+    }
+  }
+}

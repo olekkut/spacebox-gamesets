@@ -1,0 +1,17 @@
+{
+  "ID": "titanium_shoulders",
+  "Type": "equipment",
+  "Slot": "Shoulders",
+  "Health": 6,
+  "ExplosionProtection": 10,
+  "ShotProtection": 9,
+  "Name": "Titanium Shoulders Armor",
+  "Description": "Light and very strong titanium armor",
+  "Category": "armor",
+  "Sprite": "titanium_shoulders",
+  "MaxStack": 1,
+  "Durability": 315,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_shoulders.obj",
+  "ArmorTexture": "Models/Armor/armor_titanium.png"
+}

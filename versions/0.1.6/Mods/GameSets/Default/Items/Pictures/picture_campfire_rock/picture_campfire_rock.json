@@ -1,0 +1,13 @@
+{
+  "ID": "picture_campfire_rock",
+  "Name": "Campfire Rock",
+  "Description": "A picture to hang in a picture frame",
+  "Type": "picture",
+  "Category": "pictures",
+  "Sprite": "picture_campfire_rock",
+  "Picture": "Pictures/campfire_rock.png",
+  "Width": 2,
+  "Height": 1,
+  "MaxStack": 1,
+  "ModelDepth": 1.0
+}

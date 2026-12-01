@@ -1,0 +1,23 @@
+{
+  "ID": "cobaltite_rock_bricks",
+  "Name": "Cobaltite Rock Bricks",
+  "Description": "Rock bricks for asteroid bases",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 12,
+  "Textures": {
+    "Active": {
+      "All": "cobaltiteRockBricks"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

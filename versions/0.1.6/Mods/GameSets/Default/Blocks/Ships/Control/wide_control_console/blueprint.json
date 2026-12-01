@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "wide_control_console",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "basic_machine",
+      "Quantity": 3
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 5
+    },
+    {
+      "Item": "glass",
+      "Quantity": 4
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "ID": "burnt_wiring_bundle",
+  "Name": "Burnt Wiring Bundle",
+  "Description": "A bundle of wires with melted ends",
+  "Sprite": "burnt_wiring_bundle",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

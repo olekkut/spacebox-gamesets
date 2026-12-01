@@ -1,0 +1,188 @@
+{
+    "Id": "security_guard",
+    "Name": "Security Guard",
+    "Behaviour": "guard",
+    "Model": "Resources/Models/Mobs/security_guard.obj",
+    "Texture": "Resources/Textures/Mobs/security_guard.png",
+    "Scale": 1.0,
+    "Radius": 0.42,
+    "Health": 80,
+    "MinDamage": 0,
+    "MaxDamage": 0,
+    "AttackRange": 1.6,
+    "AttackCooldown": 1.2,
+    "Speed": 3.0,
+    "ChaseSpeed": 5.2,
+    "FleeSpeed": 4.0,
+    "TurnSpeed": 9,
+    "SightRange": 28,
+    "FieldOfView": 160,
+    "HearingRange": 6,
+    "ForgetTime": 8,
+    "FleeChance": 0,
+    "DarkSightRange": 4,
+    "WatchChance": 0,
+    "ReturnDistance": 1.5,
+    "Loot": "security_guard",
+    "Electronic": true,
+    "IgnoresGravity": true,
+    "HostileMobs": [ "mineral_parasite", "swarm_needle", "swarm_egg" ],
+    "Gun": {
+        "Projectile": "p_guard_bolt",
+        "BurstCount": 4,
+        "ShotInterval": 0.12,
+        "BurstCooldown": 1.1,
+        "HeatPerShot": 0.07,
+        "CoolRate": 0.15,
+        "OverheatTime": 3,
+        "Spread": 3,
+        "Lead": 0.8,
+        "Range": 26,
+        "AimCone": 12,
+        "MuzzleOffset": 0.6
+    },
+    "Combat": {
+        "MinRange": 4,
+        "PreferredRange": 8,
+        "MaxRange": 14,
+        "StrafeSpeed": 3.8,
+        "RepositionInterval": 1.3,
+        "ThreatRadius": 2.5,
+        "DodgeChance": 45,
+        "DodgeCooldown": 2.5,
+        "DodgeSpeed": 8,
+        "DodgeTime": 0.3,
+        "SearchTime": 14,
+        "StunDrift": 0,
+        "StunDamping": 0.35,
+        "WakeTime": 2.0,
+        "OpensDoors": true,
+        "AlertAlliesRange": 28,
+        "HearShotsRange": 30,
+        "HearBlocksRange": 5,
+        "RushHealth": 40,
+        "RushRange": 3.5,
+        "RetreatDamage": 25,
+        "RetreatTime": 1.8,
+        "InterceptRange": 9,
+        "NeedleInterceptRange": 18,
+        "NeedleReactionTime": 0.6,
+        "NeedleInterceptChance": 55,
+        "NeedleSpread": 5
+    },
+    "Beam": {
+        "Range": 14,
+        "Angle": 24,
+        "Intensity": 1.6,
+        "Offset": 0.45,
+        "DarkLevel": 0.2,
+        "Color": { "r": 255, "g": 236, "b": 200 }
+    },
+    "Glow": {
+        "EyeModel": "Resources/Models/Mobs/security_guard_eye.obj",
+        "ThrusterModel": "Resources/Models/Mobs/security_guard_thrusters.obj",
+        "DormantColor": { "r": 90, "g": 14, "b": 10 },
+        "SearchColor": { "r": 255, "g": 150, "b": 40 },
+        "AlertColor": { "r": 255, "g": 25, "b": 15 },
+        "ThrusterColor": { "r": 90, "g": 170, "b": 255 }
+    },
+    "Sounds": {
+        "Idle": "guardIdle",
+        "Alert": "guardAlert",
+        "Hurt": "guardHurt",
+        "Death": "guardDeath",
+        "Shoot": "guardShot",
+        "Stunned": "guardStunned",
+        "Wake": "guardWake",
+        "Recover": "guardRecover",
+        "IdleIntervalMin": 4,
+        "IdleIntervalMax": 8,
+        "Volume": 1.0
+    },
+    "DeathParticles": {
+        "Color": { "r": 255, "g": 180, "b": 70 },
+        "Count": 60,
+        "Speed": 4.0,
+        "Size": 0.09,
+        "Life": 0.8,
+        "Radius": 0.35
+    },
+    "StunParticles": {
+        "Color": { "r": 140, "g": 220, "b": 255 },
+        "Count": 16,
+        "Speed": 2.6,
+        "Size": 0.08,
+        "Life": 0.45,
+        "Radius": 0.35
+    },
+    "Animation": "mechanical",
+    "Parts": [
+        {
+            "Model": "Resources/Models/Mobs/security_guard_arm_l.obj",
+            "Pivot": { "X": 0.34, "Y": -0.02, "Z": 0.02 },
+            "FoldedOffset": { "X": -0.02, "Y": -0.02, "Z": -0.14 },
+            "FoldedRotation": { "X": 22, "Y": 0, "Z": 0 }
+        },
+        {
+            "Model": "Resources/Models/Mobs/security_guard_arm_r.obj",
+            "Pivot": { "X": -0.34, "Y": -0.02, "Z": 0.02 },
+            "FoldedOffset": { "X": 0.02, "Y": -0.02, "Z": -0.14 },
+            "FoldedRotation": { "X": 22, "Y": 0, "Z": 0 }
+        }
+    ],
+    "Variants": [
+        {
+            "Model": "Resources/Models/Mobs/security_guard.obj",
+            "Weight": 1
+        },
+        {
+            "Model": "Resources/Models/Mobs/security_guard_tentacles.obj",
+            "Weight": 1,
+            "Parts": [
+                {
+                    "Model": "Resources/Models/Mobs/security_guard_tentacle.obj",
+                    "Pivot": { "X": -0.12, "Y": -0.21, "Z": 0.2 },
+                    "FoldedOffset": { "X": 0, "Y": 0.15, "Z": 0 },
+                    "FoldedRotation": { "X": 90, "Y": 0, "Z": 0 },
+                    "Trigger": "hang",
+                    "Sway": 10
+                },
+                {
+                    "Model": "Resources/Models/Mobs/security_guard_tentacle.obj",
+                    "Pivot": { "X": 0.12, "Y": -0.21, "Z": 0.2 },
+                    "FoldedOffset": { "X": 0, "Y": 0.15, "Z": 0 },
+                    "FoldedRotation": { "X": 90, "Y": 0, "Z": 0 },
+                    "Trigger": "hang",
+                    "Sway": 10
+                },
+                {
+                    "Model": "Resources/Models/Mobs/security_guard_tentacle.obj",
+                    "Pivot": { "X": -0.12, "Y": -0.21, "Z": -0.1 },
+                    "FoldedOffset": { "X": 0, "Y": 0.15, "Z": 0 },
+                    "FoldedRotation": { "X": -90, "Y": 0, "Z": 0 },
+                    "Trigger": "hang",
+                    "Sway": 10
+                },
+                {
+                    "Model": "Resources/Models/Mobs/security_guard_tentacle.obj",
+                    "Pivot": { "X": 0.12, "Y": -0.21, "Z": -0.1 },
+                    "FoldedOffset": { "X": 0, "Y": 0.15, "Z": 0 },
+                    "FoldedRotation": { "X": -90, "Y": 0, "Z": 0 },
+                    "Trigger": "hang",
+                    "Sway": 10
+                }
+            ]
+        }
+    ],
+    "Spawn": {
+        "Enabled": true,
+        "Structures": [ "derelict_station" ],
+        "MinPerStructure": 7,
+        "MaxPerStructure": 12,
+        "Patrols": 1,
+        "PatrolSpeed": 0.7,
+        "StructureRange": 24,
+        "MinPlayerDistance": 8,
+        "DespawnDistance": 110
+    }
+}

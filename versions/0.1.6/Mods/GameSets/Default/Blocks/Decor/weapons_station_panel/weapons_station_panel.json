@@ -1,0 +1,21 @@
+{
+  "ID": "weapons_station_panel",
+  "Name": "Weapons Station Panel",
+  "Description": "Old station weapons panel with dials and a launch button. Decorative only",
+  "Type": "block",
+  "Category": "decor",
+  "PowerToDrill": 2,
+  "Mass": 1,
+  "Durability": 6,
+  "Textures": {
+    "Active": {
+      "All": "weaponsStationPanelWalls",
+      "Up": "weaponsStationPanelTop",
+      "Down": "weaponsStationPanelBottom"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

@@ -1,0 +1,8 @@
+[
+  {"Probability": 100, "MinRolls": 2, "MaxRolls": 3, "Pick": [{"ID": "iron_ore", "Weight": 12, "MinCount": 4, "MaxCount": 16}, {"ID": "aluminium_ore", "Weight": 10, "MinCount": 4, "MaxCount": 16}, {"ID": "titanium_ore", "Weight": 5, "MinCount": 2, "MaxCount": 8}, {"ID": "thulium_ore", "Weight": 2, "MinCount": 1, "MaxCount": 4}, {"ID": "uranium_ore", "Weight": 1, "MinCount": 1, "MaxCount": 3}, {"ID": "light_rock", "Weight": 6, "MinCount": 8, "MaxCount": 20}]},
+  {"Probability": 30, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "iron_drill_bit", "Weight": 3}, {"ID": "aluminium_drill", "Weight": 2, "MaxPerStructure": 2}, {"ID": "energy_cell", "Weight": 4, "MinCount": 1, "MaxCount": 2}, {"ID": "cobalt_dust", "Weight": 3, "MinCount": 2, "MaxCount": 6}, {"ID": "thulium_drill", "Weight": 1, "MaxPerStructure": 2}]},
+  {"ID": "used_can", "Probability": 35, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "broken_servo", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "bent_hull_plate", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "cracked_power_cell", "Weight": 8, "MinCount": 1, "MaxCount": 2}]},
+  {"Probability": 45, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "miner_helmet", "Weight": 2}, {"ID": "miner_vest", "Weight": 1}, {"ID": "miner_trousers", "Weight": 1}, {"ID": "compass", "Weight": 2}]},
+  {"Probability": 6, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "ore_sense_injector", "Weight": 2}, {"ID": "oxygen_shot", "Weight": 2}, {"ID": "energy_injector", "Weight": 1}, {"ID": "night_vision_injector", "Weight": 1}]}
+]

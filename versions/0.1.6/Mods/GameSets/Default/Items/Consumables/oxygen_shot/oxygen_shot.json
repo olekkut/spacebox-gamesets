@@ -1,0 +1,13 @@
+{
+  "ID": "oxygen_shot",
+  "Name": "Oxygen Shot",
+  "Description": "A quick shot of compressed oxygen through a swarm needle",
+  "Sprite": "oxygenShot",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 0.5,
+  "OxygenAmount": 100,
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

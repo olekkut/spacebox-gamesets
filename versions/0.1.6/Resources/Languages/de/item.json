@@ -1,0 +1,24 @@
+{
+  "item": {
+    "eraser_tool": {
+      "name": "Radierwerkzeug",
+      "description": "LMT - Block 1 wählen\nRMT - Block 2 wählen\nMMT - zurücksetzen\nEnter - bestätigen"
+    },
+    "camera_point": {
+      "name": "Kamerapunkt",
+      "description": "LMT - letzten Punkt entfernen\nMMT - alle Punkte entfernen\nRMT - Punkt hinzufügen\nEnter - starten\nAlt+Mausrad - Tempo einstellen"
+    },
+    "fill_tool": {
+      "name": "Füllwerkzeug",
+      "description": "LMT - Block 1 wählen\nRMT - Block 2 wählen\nAlt+LMT - Füllblock wählen\nMMT - zurücksetzen\nEnter - leere Zellen füllen"
+    },
+    "copy_tool": {
+      "name": "Kopierwerkzeug",
+      "description": "LMT / RMT - Ecken wählen\nEnter - kopieren\nDanach: LMT - einfügen, R - drehen, RMT - neue Auswahl"
+    },
+    "mover_tool": {
+      "name": "Verschiebewerkzeug",
+      "description": "LMT auf einem Asteroiden oder Schiff halten, um ihn zu greifen und mit dem Blick zu bewegen\nMausrad - näher / weiter"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+    "Id": "asteroid_icy",
+    "Name": "Icy asteroid",
+
+    "MinRadius": 26,
+    "MaxRadius": 36,
+    "DensityThreshold": 42,
+    "NoiseOctaves": 3,
+    "NoiseScale": 1,
+    "HasCavities": true,
+    "HasOreDeposits": true,
+    "UsePerlinWorms": true,
+    "Shape": { "Chance": 70, "Stretch": 0.55, "Warp": 0.2, "Roughness": 0.15, "Lobes": { "Chance": 40, "MinCount": 1, "MaxCount": 2, "MinSize": 0.3, "MaxSize": 0.5 }, "Double": { "Chance": 8, "MinSize": 0.5, "MaxSize": 0.85, "Neck": 0.5 }, "Craters": { "MinCount": 0, "MaxCount": 2, "MinSize": 0.1, "MaxSize": 0.2 } },
+    "Mobs": [ { "Mob": "mineral_parasite", "Chance": 50, "MaxPerEntity": 2 } ],
+    "WormSettings": {
+        "MinCount": 4,
+        "MaxCount": 8,
+        "DiameterInBlocks": 6,
+        "MaxTunnelLength": 32,
+        "PathDeviation": 0.8,
+        "StepSize": 1
+    },
+    "Layers": [
+        {
+            "Name": "Stone",
+            "FillBlockID": "ice_rock",
+            "Ratio": 70,
+            "Veins": [
+                {
+                    "BlockId": "light_rock",
+                    "SpawnChance": 15000,
+                    "MinVeinSize": 2,
+                    "MaxVeinSize": 6,
+                    "CanSpawnNearVoid": true
+                },
+                {
+                    "BlockId": "cobaltite_rock",
+                    "SpawnChance": 6000,
+                    "MinVeinSize": 2,
+                    "MaxVeinSize": 6,
+                    "CanSpawnNearVoid": true
+                },
+                {
+                    "BlockId": "aluminium_ore",
+                    "SpawnChance": 3000,
+                    "MinVeinSize": 1,
+                    "MaxVeinSize": 6,
+                    "CanSpawnNearVoid": false
+                },
+                {
+                    "BlockId": "iron_ore",
+                    "SpawnChance": 2500,
+                    "MinVeinSize": 1,
+                    "MaxVeinSize": 4,
+                    "CanSpawnNearVoid": false
+                }
+            ]
+        },
+        {
+            "Name": "Stone",
+            "FillBlockID": "dense_ice_rock",
+            "Ratio": 50,
+            "Veins": [
+                {
+                    "BlockId": "light_rock",
+                    "SpawnChance": 15000,
+                    "MinVeinSize": 2,
+                    "MaxVeinSize": 6,
+                    "CanSpawnNearVoid": true
+                },
+
+                {
+                    "BlockId": "iron_ore",
+                    "SpawnChance": 2000,
+                    "MinVeinSize": 2,
+                    "MaxVeinSize": 6,
+                    "CanSpawnNearVoid": true
+                },
+                {
+                    "BlockId": "cobaltite_rock",
+                    "SpawnChance": 1000,
+                    "MinVeinSize": 1,
+                    "MaxVeinSize": 4,
+                    "CanSpawnNearVoid": true
+                },
+                {
+                    "BlockId": "void",
+                    "SpawnChance": 1000,
+                    "MinVeinSize": 8,
+                    "MaxVeinSize": 16,
+                    "CanSpawnNearVoid": true
+                }
+
+            ]
+        },
+        {
+            "Name": "Stone",
+            "FillBlockID": "void",
+            "Ratio": 20,
+            "Veins": [
+
+            ]
+        }
+    ]
+}

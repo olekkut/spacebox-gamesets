@@ -1,0 +1,41 @@
+{
+  "ID": "power_door",
+  "Name": "Power Door",
+  "Description": "Heavy sliding door that only opens while a powered cable or machine touches it",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 3,
+  "Mass": 6,
+  "Durability": 100,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Up",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Speed": 1.5,
+    "OpenTime": 4,
+    "AutoClose": false,
+    "OpenSound": "titaniumDoorOpen1",
+    "CloseSound": "titaniumDoorClose1",
+    "NeedsPower": true
+  },
+  "Size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "ironMedium",
+      "Forward": "doorPower",
+      "Back": "doorPower"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

@@ -1,0 +1,45 @@
+{
+    "MinAsteroidsInSector" : 1250,
+    "MaxAsteroidsInSector" : 2500,
+    "RejectionSamples" : 5,
+    "MinDistanceBetweenAsteroids" : 128,
+   
+    "BiomesMapNoiseFrequency" : 0.001,
+    "Biomes": [ "asteroid_field", "dense_cluster" ],
+    "FallbackBiome": "asteroid_field",
+    "Spacers": {
+        "MinPerSector": 4,
+        "MaxPerSector": 10,
+        "Loot": "spacer",
+        "ActivationDistance": 160,
+        "DeactivationDistance": 220,
+        "MinDistanceFromAsteroid": 8,
+        "MaxDistanceFromAsteroid": 40,
+        "WanderRadius": 30,
+        "Speed": 1.5
+    },
+    "Structures": [
+        {
+            "Structure": "abandoned_outpost",
+            "Placement": "Asteroid",
+            "Chance": 100,
+            "MinPerSector": 32,
+            "MaxPerSector": 32,
+            "MinDistanceFromCenter": 300,
+            "Asteroids": [ "heavy" ],
+            "MinAsteroidRadius": 46,
+            "MinDepth": 0.8,
+            "MaxDepth": 0.95
+        },
+        {
+            "Structure": "derelict_station",
+            "Placement": "Space",
+            "Chance": 100,
+            "MinPerSector": 20,
+            "MaxPerSector": 20,
+            "MinDistanceFromCenter": 600,
+            "Clearance": 80,
+            "Fog": { "Density": 100, "Margin": 24, "FadeSeconds": 6 }
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "ID": "ladder",
+  "Name": "Ladder",
+  "Description": "Red steel ladder for walls. In gravity, climb it up and down instead of falling",
+  "Category": "building",
+  "Model": "sign_plate",
+  "Climbable": true,
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 8,
+  "Textures": {
+    "Active": {
+      "All": "ladderRed"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Footsteps": [
+      "ladderStep1",
+      "ladderStep2",
+      "ladderStep3",
+      "ladderStep4"
+    ]
+  }
+}

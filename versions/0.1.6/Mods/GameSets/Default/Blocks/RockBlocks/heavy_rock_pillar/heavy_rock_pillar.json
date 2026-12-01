@@ -1,0 +1,26 @@
+{
+  "ID": "heavy_rock_pillar",
+  "Name": "Heavy Rock Pillar",
+  "Description": "Fluted rock column",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 5,
+  "Mass": 10,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "heavyRockPillarSide",
+      "Up": "heavyRockPillarTop",
+      "Down": "heavyRockPillarTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

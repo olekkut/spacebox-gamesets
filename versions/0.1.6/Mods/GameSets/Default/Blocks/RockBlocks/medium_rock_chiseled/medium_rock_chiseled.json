@@ -1,0 +1,23 @@
+{
+  "ID": "medium_rock_chiseled",
+  "Name": "Chiseled Medium Rock",
+  "Description": "Decorative carved rock block",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 15,
+  "Textures": {
+    "Active": {
+      "All": "mediumRockChiseled"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

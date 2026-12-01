@@ -1,0 +1,8 @@
+{
+  "gamemode": {
+    "survival": { "name": "Выживание" },
+    "creative": { "name": "Творческий" },
+    "spectator": { "name": "Наблюдатель" },
+    "explorer": { "name": "Исследователь" }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "bio_lamp",
+    "Quantity": 2
+  },
+  "Ingredients": [
+    {
+      "Item": "glowing_gland",
+      "Quantity": 1
+    },
+    {
+      "Item": "glass",
+      "Quantity": 2
+    }
+  ]
+}

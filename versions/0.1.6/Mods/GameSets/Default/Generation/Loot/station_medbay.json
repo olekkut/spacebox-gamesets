@@ -1,0 +1,9 @@
+[
+  {"ID": "med_kit", "Probability": 50, "MinCount": 1, "MaxCount": 3},
+  {"ID": "stim_injector", "Probability": 23, "MinCount": 1, "MaxCount": 2},
+  {"Probability": 70, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "compressed_oxygen", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "water", "Weight": 5, "MinCount": 1, "MaxCount": 2}, {"ID": "polymer_fiber", "Weight": 4, "MinCount": 1, "MaxCount": 3}, {"ID": "ration_pack", "Weight": 3, "MinCount": 1, "MaxCount": 3}]},
+  {"Probability": 15, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "iron_scanner", "Weight": 2}]},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "sensor_module", "Weight": 4, "MinCount": 1, "MaxCount": 1}, {"ID": "old_data_drive", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "cracked_power_cell", "Weight": 8, "MinCount": 1, "MaxCount": 2}]},
+  {"ID": "advanced_med_kit", "Probability": 15, "MinCount": 1, "MaxCount": 1},
+  {"Probability": 14, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "oxygen_shot", "Weight": 3}, {"ID": "energy_injector", "Weight": 3}, {"ID": "regen_injector", "Weight": 3}, {"ID": "night_vision_injector", "Weight": 1}, {"ID": "ore_sense_injector", "Weight": 1}]}
+]

@@ -1,0 +1,9 @@
+{
+  "ID": "hourglass",
+  "Name": "Hourglass",
+  "Description": "Without gravity the sand just floats around. Time stands still, at least in here",
+  "Sprite": "hourglass",
+  "Category": "items",
+  "MaxStack": 1,
+  "ModelDepth": 2.0
+}

@@ -1,0 +1,9 @@
+{
+  "Id": "ship_start",
+  "Name": "Ship start",
+  "Description": "Survival that begins aboard a ship from your structure library. The ship is built next to an asteroid and you start inside it with the basic start items.",
+  "Icon": "ship_start.png",
+  "Order": 20,
+  "GameMode": "survival",
+  "Start": "ship"
+}

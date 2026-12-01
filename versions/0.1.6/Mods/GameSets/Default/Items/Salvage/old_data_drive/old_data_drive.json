@@ -1,0 +1,9 @@
+{
+  "ID": "old_data_drive",
+  "Name": "Old Data Drive",
+  "Description": "A worn data drive. Whatever it held is long gone",
+  "Sprite": "old_data_drive",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

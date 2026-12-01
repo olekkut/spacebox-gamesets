@@ -1,0 +1,24 @@
+{
+  "ID": "light_rock_chiseled",
+  "Name": "Chiseled Light Rock",
+  "Description": "Decorative carved rock block",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 10,
+  "Textures": {
+    "Active": {
+      "All": "lightRockChiseled"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

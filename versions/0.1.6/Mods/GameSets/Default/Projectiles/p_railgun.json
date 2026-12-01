@@ -1,0 +1,18 @@
+{
+  "Speed": 60,
+  "MaxTravelDistance": 200,
+  "Length": 3,
+  "Thickness": 0.08,
+  "Color": {
+    "r": 80,
+    "g": 220,
+    "b": 255
+  },
+  "Damage": 120,
+  "DamageBlocks": 80,
+  "Penetration": 255,
+  "RicochetAngle": 0,
+  "PossibleRicochets": 0,
+  "MaximumBlocksCanDestroy": 12,
+  "DropBlock": false
+}

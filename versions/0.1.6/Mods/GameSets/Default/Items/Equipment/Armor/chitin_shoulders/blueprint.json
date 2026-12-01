@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "chitin_shoulders",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "swarm_shell_fragment",
+      "Quantity": 3
+    },
+    {
+      "Item": "aluminium_ingot",
+      "Quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "ID": "broken_servo",
+  "Name": "Broken Servo",
+  "Description": "A servo motor with a cracked gear",
+  "Sprite": "broken_servo",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

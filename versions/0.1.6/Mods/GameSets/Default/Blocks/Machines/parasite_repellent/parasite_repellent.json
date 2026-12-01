@@ -1,0 +1,27 @@
+{
+  "ID": "parasite_repellent",
+  "Name": "Parasite Repellent",
+  "Description": "Keeps mineral parasites away from the area around it. Needs no power",
+  "Type": "repellent",
+  "Category": "other",
+  "PowerToDrill": 3,
+  "Mass": 3,
+  "Durability": 20,
+  "Repellent": {
+    "Radius": 24,
+    "Mobs": [
+      "mineral_parasite"
+    ]
+  },
+  "Textures": {
+    "Active": {
+      "All": "repellentSide",
+      "Up": "repellentTop",
+      "Down": "repellentTop"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

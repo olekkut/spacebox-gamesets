@@ -1,0 +1,14 @@
+[
+  {
+    "ID": "water",
+    "Probability": 100,
+    "MinCount": 40,
+    "MaxCount": 56
+  },
+  {
+    "ID": "water",
+    "Probability": 60,
+    "MinCount": 4,
+    "MaxCount": 8
+  }
+]

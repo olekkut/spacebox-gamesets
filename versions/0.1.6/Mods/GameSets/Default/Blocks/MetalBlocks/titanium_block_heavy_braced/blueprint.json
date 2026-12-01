@@ -1,0 +1,12 @@
+{
+  "Product": {
+    "Item": "titanium_block_heavy_braced",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "titanium_panels",
+      "Quantity": 3
+    }
+  ]
+}

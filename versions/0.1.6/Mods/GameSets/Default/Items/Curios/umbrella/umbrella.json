@@ -1,0 +1,9 @@
+{
+  "ID": "umbrella",
+  "Name": "Umbrella",
+  "Description": "It never rains in space. You brought it anyway, just in case",
+  "Sprite": "umbrella",
+  "Category": "items",
+  "MaxStack": 1,
+  "ModelDepth": 2.0
+}

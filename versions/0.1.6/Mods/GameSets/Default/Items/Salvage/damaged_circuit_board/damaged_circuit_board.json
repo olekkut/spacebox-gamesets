@@ -1,0 +1,9 @@
+{
+  "ID": "damaged_circuit_board",
+  "Name": "Damaged Circuit Board",
+  "Description": "A scorched circuit board. Disassemble it for parts",
+  "Sprite": "damaged_circuit_board",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

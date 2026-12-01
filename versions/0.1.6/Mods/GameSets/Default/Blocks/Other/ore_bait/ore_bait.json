@@ -1,0 +1,15 @@
+{
+  "ID": "ore_bait",
+  "Type": "bait",
+  "Name": "Ore Bait",
+  "Description": "A lump of ore wrapped in a digestive sac. Mineral parasites come to eat it",
+  "Category": "other",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 4,
+  "Textures": {
+    "Active": {
+      "All": "oreBait"
+    }
+  }
+}

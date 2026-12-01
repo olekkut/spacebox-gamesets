@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "stim_injector",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "swarm_needle_spine",
+      "Quantity": 1
+    },
+    {
+      "Item": "swarm_gland",
+      "Quantity": 1
+    },
+    {
+      "Item": "water",
+      "Quantity": 1
+    },
+    {
+      "Item": "glass",
+      "Quantity": 1
+    }
+  ]
+}

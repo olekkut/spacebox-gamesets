@@ -1,0 +1,24 @@
+{
+  "ID": "heavy_rock_polished",
+  "Name": "Polished Heavy Rock",
+  "Description": "Smooth polished rock slab",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 5,
+  "Mass": 10,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "heavyRockPolished"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

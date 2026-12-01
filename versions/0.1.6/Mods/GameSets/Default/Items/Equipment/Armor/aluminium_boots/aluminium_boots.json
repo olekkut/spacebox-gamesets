@@ -1,0 +1,17 @@
+{
+  "ID": "aluminium_boots",
+  "Type": "equipment",
+  "Slot": "Boots",
+  "Health": 2,
+  "ExplosionProtection": 1,
+  "ShotProtection": 2,
+  "Name": "Aluminium Boots",
+  "Description": "Light armor",
+  "Category": "armor",
+  "Sprite": "aluminium_boots",
+  "MaxStack": 1,
+  "Durability": 40,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_boots.obj",
+  "ArmorTexture": "Models/Armor/armor_aluminium.png"
+}

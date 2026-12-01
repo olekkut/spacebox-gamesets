@@ -1,0 +1,110 @@
+{
+  "Id": "outpost_mine",
+  "Size": [
+    22,
+    6,
+    9
+  ],
+  "Anchor": [
+    0,
+    1,
+    4
+  ],
+  "Palette": [
+    {
+      "Block": "medium_rock",
+      "Chance": 60
+    },
+    {
+      "Block": "medium_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "medium_rock_bricks",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_medium",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "light_rock",
+      "Chance": 45,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "outpost_mine",
+      "Chance": 60,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "medium_rock",
+      "Chance": 40,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate"
+    },
+    {
+      "Block": "heavy_rock",
+      "Chance": 25,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "outpost_mine"
+    },
+    {
+      "Block": "iron_ore",
+      "Chance": 80
+    },
+    {
+      "Block": "medium_rock"
+    },
+    {
+      "Block": "aluminium_block_heavy",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "cobaltite_rock",
+      "Chance": 80
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 55,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "iron_block_medium"
+    }
+  ],
+  "Slots": [
+    {
+      "Position": [
+        22,
+        1,
+        3
+      ],
+      "Pool": "outpost_deep"
+    }
+  ],
+  "Blocks": ".x42 0x2 1x4 0 .x5 0x12 1x4 0x16 2x7 0x5 2x10 0x2 1x4 0 2x5 0x12 1x4 0x16 .x7 0x5 .x78 3 4 3x2 .x16 5 4 18 6x4 .x5 6x2 4 7 6 4 6x2 4 6 5 8 17 6x5 4 6 9 4 6x8 5 10 8 4 18 6x8 11 6x2 4 6x2 4 6x2 4 6 .x2 3 4 3x2 . 6 4 6x2 4 .x100 3 4 3x2 .x7 12 .x4 13 .x3 5 4 18 6x4 .x5 6x2 4 6x2 4 6x2 4 6x2 8 6x6 4 6x2 4 6x8 5 6 5 4 18 6x11 4 6x2 4 6x2 4 10 .x2 3 4 3x2 . 6 4 6x2 4 .x100 3 4 3x2 .x16 6 4 18 6x4 .x5 6x2 4 6x2 4 6x2 4 10 8x2 6 18 6x4 4 6x2 4 6x9 10 6 4 18 6x11 4 6x2 4 6x2 4 6 .x2 3 4 3x2 . 6 4 6x2 4 .x100 3 14 3x2 .x6 15 .x9 5 14 18 14 3x2 6 .x5 6x2 14 6x2 14 6x2 14 6 16 14 6 14 3x2 6x2 14 6x2 14 6x2 14 6 16 14 6x2 14 6 5 14 18 14 3x2 6x2 14 6 16 14 6x2 14 6x2 14 6x2 14 5 .x2 3 14 3x2 . 6 14 6x2 14 .x144 18 .x109"
+}

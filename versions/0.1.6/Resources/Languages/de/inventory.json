@@ -1,0 +1,46 @@
+{
+  "inventory": {
+    "title": "Inventar",
+    "combine_tip": "Gleiche Stapel zusammenfassen",
+    "sort_tip": "Nach Art sortieren: Werkzeuge, Ausrüstung, Verbrauchsgüter, Materialien, dann Blöcke",
+    "move_all_to_storage_tip": "Alles ins Lager legen",
+    "move_all_to_inventory_tip": "Alles ins Inventar legen",
+    "storage": {
+      "title": "Lager",
+      "rename": "Umbenennen",
+      "save_name_tip": "Namen speichern"
+    },
+    "equipment": {
+      "title": "Ausrüstung",
+      "protection": "Schutz: Schüsse {0}%, Explosionen {1}%",
+      "preview_tip": "Ziehen zum Drehen, Doppelklick zum Zurücksetzen\nAusrüstung hier ablegen, um sie anzulegen"
+    },
+    "creative": {
+      "title": "Kreativ",
+      "search": "Gegenstände suchen",
+      "search_tip": "Name, ID oder Kategorie; Groß-/Kleinschreibung und Wortreihenfolge egal",
+      "nothing_found": "Nichts gefunden für „{0}“",
+      "all_types": "ALLE\nTYPEN",
+      "show_all": "Alle Gegenstände zeigen ({0})",
+      "all_sets": "ALLE",
+      "show_all_sets": "Spiel und alle Mods ({0})",
+      "show_type": "{0} zeigen ({1})",
+      "type": {
+        "item": "Gegenstände",
+        "blockitem": "Blöcke",
+        "camerapointitem": "Kamerapunkte",
+        "consumableitem": "Verbrauchsgüter",
+        "copytoolitem": "Kopierwerkzeuge",
+        "creativetoolitem": "Kreativwerkzeuge",
+        "drillitem": "Bohrer",
+        "equipmentitem": "Ausrüstung",
+        "erasertoolitem": "Radierer",
+        "filltoolitem": "Füllwerkzeuge",
+        "mobspawneritem": "Mob-Spawner",
+        "pictureitem": "Bilder",
+        "repairtoolitem": "Reparaturwerkzeuge",
+        "weaponitem": "Waffen"
+      }
+    }
+  }
+}

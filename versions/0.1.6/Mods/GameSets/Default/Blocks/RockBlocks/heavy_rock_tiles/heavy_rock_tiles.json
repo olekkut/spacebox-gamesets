@@ -1,0 +1,24 @@
+{
+  "ID": "heavy_rock_tiles",
+  "Name": "Heavy Rock Tiles",
+  "Description": "Rock tiles for floors and walls",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 5,
+  "Mass": 10,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "heavyRockTiles"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

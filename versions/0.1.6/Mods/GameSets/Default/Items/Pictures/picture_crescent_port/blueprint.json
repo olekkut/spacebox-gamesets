@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "picture_crescent_port",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "polymer_fiber",
+      "Quantity": 1
+    },
+    {
+      "Item": "cobalt_dust",
+      "Quantity": 1
+    },
+    {
+      "Item": "thulium_dust",
+      "Quantity": 1
+    }
+  ]
+}

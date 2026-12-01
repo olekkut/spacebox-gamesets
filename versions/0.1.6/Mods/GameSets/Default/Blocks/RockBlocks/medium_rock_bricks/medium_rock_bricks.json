@@ -1,0 +1,23 @@
+{
+  "ID": "medium_rock_bricks",
+  "Name": "Medium Rock Bricks",
+  "Description": "Rock bricks for asteroid bases",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 15,
+  "Textures": {
+    "Active": {
+      "All": "mediumRockBricks"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

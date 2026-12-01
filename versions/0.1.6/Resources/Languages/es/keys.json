@@ -1,0 +1,29 @@
+{
+  "keys": {
+    "leftcontrol": "Ctrl",
+    "rightcontrol": "Ctrl derecho",
+    "leftshift": "Mayús",
+    "rightshift": "Mayús derecho",
+    "leftalt": "Alt",
+    "rightalt": "Alt Gr",
+    "escape": "Esc",
+    "enter": "Intro",
+    "tab": "Tab",
+    "space": "Espacio",
+    "backspace": "Retroceso",
+    "delete": "Supr",
+    "insert": "Insert",
+    "home": "Inicio",
+    "end": "Fin",
+    "pageup": "Re Pág",
+    "pagedown": "Av Pág",
+    "up": "Flecha arriba",
+    "down": "Flecha abajo",
+    "left": "Flecha izquierda",
+    "right": "Flecha derecha",
+    "capslock": "Bloq Mayús",
+    "printscreen": "Impr Pant",
+    "pause": "Pausa",
+    "menu": "Menú"
+  }
+}

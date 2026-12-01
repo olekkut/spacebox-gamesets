@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "spotlight_small",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 1
+    },
+    {
+      "Item": "glass",
+      "Quantity": 1
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    }
+  ]
+}

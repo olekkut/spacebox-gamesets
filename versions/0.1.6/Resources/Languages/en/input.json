@@ -1,0 +1,272 @@
+{
+  "input": {
+    "pad": {
+      "up": "D-pad Up",
+      "right": "D-pad Right",
+      "down": "D-pad Down",
+      "left": "D-pad Left",
+      "ls_up": "Left Stick Up",
+      "ls_down": "Left Stick Down",
+      "ls_left": "Left Stick Left",
+      "ls_right": "Left Stick Right",
+      "rs_up": "Right Stick Up",
+      "rs_down": "Right Stick Down",
+      "rs_left": "Right Stick Left",
+      "rs_right": "Right Stick Right",
+      "unknown": "Pad ?",
+      "xbox": {
+        "a": "A",
+        "b": "B",
+        "x": "X",
+        "y": "Y",
+        "lb": "LB",
+        "rb": "RB",
+        "lt": "LT",
+        "rt": "RT",
+        "back": "View",
+        "start": "Menu",
+        "guide": "Xbox",
+        "l3": "LS",
+        "r3": "RS"
+      },
+      "playstation": {
+        "a": "Cross",
+        "b": "Circle",
+        "x": "Square",
+        "y": "Triangle",
+        "lb": "L1",
+        "rb": "R1",
+        "l2": "L2",
+        "r2": "R2",
+        "back": "Share",
+        "start": "Options",
+        "guide": "PS",
+        "l3": "L3",
+        "r3": "R3"
+      }
+    },
+    "hotbar_next": {
+      "name": "Next Hotbar Slot"
+    },
+    "hotbar_prev": {
+      "name": "Previous Hotbar Slot"
+    },
+    "forward": {
+      "name": "Forward"
+    },
+    "backward": {
+      "name": "Backward"
+    },
+    "left": {
+      "name": "Left"
+    },
+    "right": {
+      "name": "Right"
+    },
+    "up": {
+      "name": "Up"
+    },
+    "down": {
+      "name": "Down"
+    },
+    "crouch": {
+      "name": "Crouch",
+      "description": "Crouch while walking in gravity"
+    },
+    "slow_walk": {
+      "name": "Slow Walk / Slow Flight",
+      "description": "Walk slowly and quietly in gravity, fly slowly in zero gravity while held"
+    },
+    "rollLeft": {
+      "name": "Roll Left / Lean Left",
+      "description": "Roll in zero gravity; in gravity lean the camera to peek around a corner"
+    },
+    "rollRight": {
+      "name": "Roll Right / Lean Right",
+      "description": "Roll in zero gravity; in gravity lean the camera to peek around a corner"
+    },
+    "ship_dampeners": {
+      "name": "Inertial Dampeners",
+      "description": "Switch the inertial dampeners of the ship you pilot on or off"
+    },
+    "sprint": {
+      "name": "Sprint",
+      "description": "Move faster"
+    },
+    "use": {
+      "name": "Use",
+      "description": "Interaction with blocks"
+    },
+    "use_alt": {
+      "name": "Alternative use",
+      "description": "Hold while using a block for its second function, like opening the stock of a vending machine"
+    },
+    "block_place": {
+      "name": "Place block",
+      "description": "Place selected block"
+    },
+    "block_destroy": {
+      "name": "Destroy block",
+      "description": "Destroy selected block"
+    },
+    "block_rotate": {
+      "name": "Rotate block",
+      "description": "Rotate selected block"
+    },
+    "block_turn": {
+      "name": "Turn block",
+      "description": "Point the held block to the next side; R rolls it, the orientation stays for the next blocks"
+    },
+    "block_rotation_reset": {
+      "name": "Automatic block orientation",
+      "description": "Forget the chosen orientation and orient blocks by the surface and your view again"
+    },
+    "magnet": {
+      "name": "Block magnet",
+      "description": "Magnet mode while building"
+    },
+    "shoot": {
+      "name": "Shoot",
+      "description": "Shoot with weapon"
+    },
+    "zoom": {
+      "name": "Camera zoom",
+      "description": "Hold to look closer"
+    },
+    "ping": {
+      "name": "Ping",
+      "description": "Mark the place you look at for nearby players"
+    },
+    "flashlight": {
+      "name": "Flashlight",
+      "description": "Turn on/off"
+    },
+    "inventory": {
+      "name": "Inventory",
+      "description": "Open/close inventory"
+    },
+    "drop_item": {
+      "name": "Drop Item",
+      "description": "(from hand)"
+    },
+    "storage_item_quick_transfer": {
+      "name": "Item transfer",
+      "description": "Quick transfer of items between storages"
+    },
+    "storage_item_delete": {
+      "name": "Item delete",
+      "description": "Delete an item from storage"
+    },
+    "chat": {
+      "name": "Chat",
+      "description": "Open the chat"
+    },
+    "chat_command": {
+      "name": "Chat command",
+      "description": "Open the chat with a / for a command"
+    },
+    "hotbar_1": {
+      "name": "Hotbar Slot 1"
+    },
+    "hotbar_2": {
+      "name": "Hotbar Slot 2"
+    },
+    "hotbar_3": {
+      "name": "Hotbar Slot 3"
+    },
+    "hotbar_4": {
+      "name": "Hotbar Slot 4"
+    },
+    "hotbar_5": {
+      "name": "Hotbar Slot 5"
+    },
+    "hotbar_6": {
+      "name": "Hotbar Slot 6"
+    },
+    "hotbar_7": {
+      "name": "Hotbar Slot 7"
+    },
+    "hotbar_8": {
+      "name": "Hotbar Slot 8"
+    },
+    "hotbar_9": {
+      "name": "Hotbar Slot 9"
+    },
+    "hotbar_10": {
+      "name": "Hotbar Slot 10"
+    },
+    "drop_stack": {
+      "name": "Drop stack",
+      "description": "Hold while dropping to drop the whole stack"
+    },
+    "split_stack": {
+      "name": "Split stack",
+      "description": "Hold and click a slot to split its stack in half"
+    },
+    "half_stack": {
+      "name": "Half stack",
+      "description": "Hold and click in the creative inventory to take half a stack"
+    },
+    "inputOverlay": {
+      "name": "Input Overlay",
+      "description": "Input Overlay"
+    },
+    "ships": {
+      "name": "Ships",
+      "description": "Open the ship library to place exported ships (creative)"
+    },
+    "camera_view": {
+      "name": "Camera view",
+      "description": "Switch between first person, behind and in front of the player"
+    },
+    "waypoints": {
+      "name": "Waypoints",
+      "description": "Open the waypoint list"
+    },
+    "tutorial": {
+      "name": "Tutorial panel",
+      "description": "Show or hide the tutorial tasks"
+    },
+    "ship_place_yaw_left": {
+      "name": "Turn ship left",
+      "description": "Turn the ship you are placing to the left"
+    },
+    "ship_place_yaw_right": {
+      "name": "Turn ship right",
+      "description": "Turn the ship you are placing to the right"
+    },
+    "ship_place_pitch_up": {
+      "name": "Tilt ship up",
+      "description": "Tilt the nose of the ship you are placing up"
+    },
+    "ship_place_pitch_down": {
+      "name": "Tilt ship down",
+      "description": "Tilt the nose of the ship you are placing down"
+    },
+    "ship_place_roll_left": {
+      "name": "Roll ship left",
+      "description": "Roll the ship you are placing to the left"
+    },
+    "ship_place_roll_right": {
+      "name": "Roll ship right",
+      "description": "Roll the ship you are placing to the right"
+    },
+    "ship_place_fine": {
+      "name": "Fine turn",
+      "description": "Hold to turn in small steps"
+    },
+    "ship_place_align": {
+      "name": "Align ship",
+      "description": "Align the ship with your view again"
+    },
+    "category": {
+      "general": "General",
+      "movement": "Movement",
+      "interactions": "Interactions",
+      "inventory": "Inventory",
+      "other": "Other",
+      "ship_placement": "Ship placement",
+      "default": "Default"
+    }
+  }
+}

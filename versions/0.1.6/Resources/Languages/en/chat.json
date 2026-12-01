@@ -1,0 +1,97 @@
+{
+  "chat": {
+    "death": {
+      "recoil": "{0} was killed by own weapon's recoil",
+      "mob_shot": "{0} was shot down by a security drone",
+      "ram": "{0} crashed into someone at full speed",
+      "asteroid_crash": "{0} crashed into an asteroid at full speed",
+      "ship_crash": "{0} crashed into a ship or station at full speed",
+      "health_crafting": "{0} gave too much health for crafting",
+      "power_explosion": "{0} was blown up by an exploding power block",
+      "tank_explosion": "{0} was blown up by an exploding tank",
+      "oxygen": "{0} ran out of oxygen",
+      "suffocation": "{0} suffocated in a wall",
+      "fall": "{0} fell from a great height",
+      "door_crush": "{0} was crushed by a door",
+      "dock_crush": "{0} was crushed between docking ships",
+      "black_hole": "{0} was swallowed by a black hole",
+      "command": "{0} was killed by the command",
+      "killed_by": "{0} was killed by {1}",
+      "died_of": "{0} died: {1}",
+      "died": "{0} died",
+      "eaten_by": "{0} was eaten by {1}",
+      "blown_up": "{0} was blown up",
+      "shot_by": "{0} was shot by {1}",
+      "headshot_by": "{0} took a headshot from {1}",
+      "shot_self": "{0} was hit by their own shot",
+      "shot_self_head": "{0} shot themselves in the head",
+      "wasted": "{0} was wasted",
+      "hull_breach": "{0} suffered a hull breach",
+      "caught_bullet": "{0} caught a bullet"
+    },
+    "error": {
+      "admins_only": "Only admins can use / commands",
+      "admin_needs_registration": "You are on the admin list, but admin rights are off: the server needs RegistrationEnabled (accounts with passwords) so names cannot be faked",
+      "muted": "You are muted",
+      "too_fast": "You are sending messages too fast"
+    },
+    "gift": {
+      "given": "You gave {0} to {1}",
+      "item": "item",
+      "not_taken": "{0} could not take {1}",
+      "received": "{0} gave you {1}"
+    },
+    "moderation": {
+      "banned": "{0} was banned",
+      "banned_for": "{0} was banned for {1}",
+      "kicked": "{0} was kicked",
+      "muted": "{0} was muted",
+      "unmuted": "{0} was unmuted"
+    },
+    "player": {
+      "joined": "{0} joined the game",
+      "left": "{0} left the game"
+    },
+    "save": {
+      "autosaved": "Game autosaved",
+      "saved": "Game saved",
+      "failed": "The game could not be saved",
+      "autosave_failed": "Autosave failed"
+    },
+    "server": {
+      "changed_game_mode": "The server changed your game mode to {0}",
+      "cleared_inventory": "The server cleared your inventory",
+      "cleared_panel": "The server cleared your hotbar",
+      "cleared_equipment": "The server cleared your equipment",
+      "cleared_armor": "The server removed your armor",
+      "corrected_inventory": "The server corrected your inventory",
+      "gave_item": "The server gave you {0} x {1}",
+      "restart_minutes": "Server restart in {0} min",
+      "restart_seconds": "Server restart in {0} s",
+      "restarting": "The server is restarting now",
+      "restore": "The world is restored from the backup of {0}. The server restarts in {1} s",
+      "restored_air": "The server restored your air",
+      "restored_all": "The server restored your health, power and air",
+      "restored_health": "The server restored your health",
+      "restored_inventory": "The server restored your inventory from a backup",
+      "restored_power": "The server restored your power",
+      "revived": "The server revived you",
+      "set_air": "The server set your air to {0}",
+      "set_all": "The server set your health, power and air to {0}",
+      "set_health": "The server set your health to {0}",
+      "set_power": "The server set your power to {0}",
+      "teleported": "The server teleported you",
+      "teleported_to_spawn": "The server teleported you to your spawn point",
+      "took_item": "The server took {0} x {1}"
+    },
+    "spectate": {
+      "started": "Spectating {0}. Press Escape or type /spectate to return",
+      "stopped": "Stopped spectating {0}",
+      "target_died": "{0} died. Stopped spectating",
+      "target_left": "{0} left the game. Stopped spectating",
+      "target_spectating": "{0} started spectating. Stopped spectating",
+      "unknown_target": "The player"
+    },
+    "welcome": "Welcome to Spacebox!"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ID": "fuel_port",
+  "Name": "Fuel Port",
+  "Description": "Filler cap for the hull. Put liquid hydrogen in to fill every fuel tank on the ship, so the tanks can sit deep inside",
+  "Type": "fuelport",
+  "FuelPort": {
+    "FuelItem": "liquid_hydrogen",
+    "UnitsPerItem": 100
+  },
+  "Category": "fuel",
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 30,
+  "FacesPlayer": true,
+  "Textures": {
+    "Active": {
+      "All": "fuelPortSide",
+      "Up": "fuelPortFront",
+      "Down": "fuelPortBack"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

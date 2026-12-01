@@ -1,0 +1,40 @@
+{
+  "Id": "outpost_hidden_room",
+  "Size": [
+    5,
+    5,
+    5
+  ],
+  "Anchor": [
+    0,
+    1,
+    3
+  ],
+  "Palette": [
+    {
+      "Block": "heavy_rock_bricks"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "light_rock_polished",
+      "Damage": 6
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "outpost_vault"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "basic_iron_crate"
+    },
+    {
+      "Block": "bed",
+      "Direction": "Up"
+    }
+  ],
+  "Blocks": "0x10 . 0x4 . 0x4 . 0x10 5 1 3 0 . 1x2 6 0 2 1x2 . 0 . 0x10 1x3 0 . 1x2 4 0 2 1x3 0 . 0x10 1x3 0 . 1x3 0 . 1x3 0 . 0x14 . 0x4 . 0x4 . 0x4"
+}

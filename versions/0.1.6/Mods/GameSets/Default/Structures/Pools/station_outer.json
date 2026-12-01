@@ -1,0 +1,24 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_radiator",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_fins",
+      "Weight": 4
+    },
+    {
+      "Structure": "station_antenna_boom",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_solar_wing",
+      "Weight": 2
+    },
+    {
+      "Structure": "",
+      "Weight": 5
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "item": {
+    "eraser_tool": {
+      "name": "Herramienta de borrado",
+      "description": "Clic izq. - elegir bloque 1\nClic der. - elegir bloque 2\nClic central - restablecer\nIntro - confirmar"
+    },
+    "camera_point": {
+      "name": "Punto de cámara",
+      "description": "Clic izq. - quitar último punto\nClic central - quitar todos los puntos\nClic der. - añadir punto\nIntro - iniciar\nAlt+Rueda - ajustar velocidad"
+    },
+    "fill_tool": {
+      "name": "Herramienta de relleno",
+      "description": "Clic izq. - elegir bloque 1\nClic der. - elegir bloque 2\nAlt+Clic izq. - elegir el bloque de relleno\nClic central - restablecer\nIntro - rellenar celdas vacías"
+    },
+    "copy_tool": {
+      "name": "Herramienta de copia",
+      "description": "Clic izq. / Clic der. - elegir esquinas\nIntro - copiar\nDespués: Clic izq. - pegar, R - girar, Clic der. - nueva selección"
+    },
+    "mover_tool": {
+      "name": "Herramienta de movimiento",
+      "description": "Mantén el clic izq. sobre un asteroide o una nave para agarrarlo y moverlo con la vista\nRueda del ratón - más cerca / más lejos"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ID": "claw_knife",
+  "Name": "Claw Knife",
+  "Description": "A sharp blade made of a parasite claw. Left click to stab",
+  "Type": "melee",
+  "Category": "weapons",
+  "Sprite": "clawKnife",
+  "MaxStack": 1,
+  "Durability": 200,
+  "ModelDepth": 2.0,
+  "Damage": 14,
+  "Range": 2.4,
+  "Cooldown": 0.45,
+  "SwingSound": "knifeSwing",
+  "HitSound": "knifeHit"
+}

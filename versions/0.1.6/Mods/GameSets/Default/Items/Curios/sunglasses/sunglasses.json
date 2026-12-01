@@ -1,0 +1,9 @@
+{
+  "ID": "sunglasses",
+  "Name": "Sunglasses",
+  "Description": "The nearest star is far away, but you look cool",
+  "Sprite": "sunglasses",
+  "Category": "items",
+  "MaxStack": 1,
+  "ModelDepth": 2.0
+}

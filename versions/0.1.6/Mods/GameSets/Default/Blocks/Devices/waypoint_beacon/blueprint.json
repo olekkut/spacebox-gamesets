@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "waypoint_beacon",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 4
+    },
+    {
+      "Item": "microchip",
+      "Quantity": 1
+    },
+    {
+      "Item": "thulium_lens",
+      "Quantity": 1
+    }
+  ]
+}

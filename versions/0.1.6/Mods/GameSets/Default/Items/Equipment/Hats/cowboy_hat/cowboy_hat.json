@@ -1,0 +1,13 @@
+{
+  "ID": "cowboy_hat",
+  "Type": "equipment",
+  "Slot": "Helmet",
+  "Name": "Cowboy Hat",
+  "Description": "A wide-brimmed felt hat. Looks great on top of a space helmet, but protects from nothing",
+  "Category": "armor",
+  "Sprite": "cowboy_hat",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/hat_cowboy.obj",
+  "ArmorTexture": "Models/Armor/hat_cowboy.png"
+}

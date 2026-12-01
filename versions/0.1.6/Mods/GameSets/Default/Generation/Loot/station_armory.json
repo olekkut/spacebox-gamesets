@@ -1,0 +1,6 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "pistol", "Weight": 8, "MaxPerStructure": 2}, {"ID": "smg", "Weight": 5, "MaxPerStructure": 2}, {"ID": "assault_rifle", "Weight": 2, "MaxPerStructure": 2}, {"ID": "impulse_rifle", "Weight": 1, "MaxPerStructure": 2}, {"ID": "railgun", "Weight": 1, "MaxPerStructure": 2}]},
+  {"Probability": 60, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "energy_cell", "Weight": 10, "MinCount": 1, "MaxCount": 3}, {"ID": "med_kit", "Weight": 2, "MinCount": 1, "MaxCount": 2}, {"ID": "iron_chest", "Weight": 3}, {"ID": "iron_helmet", "Weight": 3}, {"ID": "titanium_helmet", "Weight": 1}, {"ID": "titanium_chest", "Weight": 1}, {"ID": "stim_injector", "Weight": 2, "MinCount": 1, "MaxCount": 2}]},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "bent_hull_plate", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "cracked_power_cell", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "broken_servo", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}]},
+  {"ID": "station_keycard", "Probability": 20, "MinCount": 1, "MaxCount": 1}
+]

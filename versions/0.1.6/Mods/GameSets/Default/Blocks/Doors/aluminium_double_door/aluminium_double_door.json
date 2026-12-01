@@ -1,0 +1,41 @@
+{
+  "ID": "aluminium_double_door",
+  "Name": "Aluminium Double Door",
+  "Description": "Double sliding door, its halves part to both sides",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 10,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Right",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Split": true,
+    "Speed": 2,
+    "OpenTime": 3,
+    "AutoClose": true,
+    "OpenSound": "aluminiumDoorOpen1",
+    "CloseSound": "aluminiumDoorClose1"
+  },
+  "Size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "aluMedium",
+      "Forward": "doubleDoorAluminium",
+      "Back": "doubleDoorAluminium"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

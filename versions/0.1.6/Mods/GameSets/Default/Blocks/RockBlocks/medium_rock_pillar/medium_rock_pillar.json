@@ -1,0 +1,25 @@
+{
+  "ID": "medium_rock_pillar",
+  "Name": "Medium Rock Pillar",
+  "Description": "Fluted rock column",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 15,
+  "Textures": {
+    "Active": {
+      "All": "mediumRockPillarSide",
+      "Up": "mediumRockPillarTop",
+      "Down": "mediumRockPillarTop"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

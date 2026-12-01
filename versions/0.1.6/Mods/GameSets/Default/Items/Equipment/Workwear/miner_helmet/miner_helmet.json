@@ -1,0 +1,16 @@
+{
+  "ID": "miner_helmet",
+  "Type": "equipment",
+  "Slot": "Helmet",
+  "Health": 1,
+  "ExplosionProtection": 1,
+  "ShotProtection": 1,
+  "Name": "Miner Hard Hat",
+  "Description": "A hard hat with a dead lamp, left behind in an old outpost",
+  "Category": "armor",
+  "Sprite": "miner_helmet",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_helmet.obj",
+  "ArmorTexture": "Models/Armor/armor_hardhat.png"
+}

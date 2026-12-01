@@ -1,0 +1,25 @@
+{
+  "ID": "sign_panel",
+  "Name": "Small Info Panel",
+  "Description": "Dark panel with glowing text, attach it to any block side",
+  "Type": "sign",
+  "Category": "decor",
+  "Textures": {
+    "Active": {
+      "All": "signPanelEdge",
+      "Up": "signPanel",
+      "Down": "signPanelEdge"
+    }
+  },
+  "Sign": {
+    "Width": 1,
+    "MaxLines": 6,
+    "MaxLineLength": 32,
+    "TextColor": "#6ed2e6",
+    "Glow": true,
+    "ViewDistance": 64
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

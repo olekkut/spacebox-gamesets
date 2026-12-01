@@ -1,0 +1,38 @@
+{
+  "ID": "spotlight_small",
+  "Name": "Small Spotlight",
+  "Description": "A ship lamp that shines a narrow beam out of its lens. Bind it to a console key to switch it on and off",
+  "Type": "spotlight",
+  "Spotlight": {
+    "Power": 8,
+    "Range": 40,
+    "BeamLength": 40,
+    "Angle": 20,
+    "Intensity": 1.4
+  },
+  "Category": "spotlights",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 6,
+  "FrontDirection": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+  },
+  "Textures": {
+    "Active": {
+      "All": "spotlightSmallWalls",
+      "Up": "spotlightSmallFront",
+      "Down": "spotlightSmallBack"
+    },
+    "Inactive": {
+      "All": "spotlightSmallWalls",
+      "Up": "spotlightSmallFrontOff",
+      "Down": "spotlightSmallBack"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

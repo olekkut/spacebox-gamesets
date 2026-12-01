@@ -1,0 +1,25 @@
+{
+  "ID": "bio_lamp",
+  "Name": "Bio Lamp",
+  "Description": "Glowing glands behind glass. Gives off a soft violet light, no power needed",
+  "Category": "lights",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 10,
+  "LightColor": {
+    "r": 200,
+    "g": 140,
+    "b": 255
+  },
+  "Textures": {
+    "Active": {
+      "All": "bioLamp"
+    },
+    "Inactive": {
+      "All": "bioLampOff"
+    }
+  },
+  "Sounds": {
+    "Destroy": "blockDestroyGlass"
+  }
+}

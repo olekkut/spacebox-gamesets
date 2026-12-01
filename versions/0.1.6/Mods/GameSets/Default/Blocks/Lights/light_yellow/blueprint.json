@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "light_yellow",
+    "Quantity": 2
+  },
+  "Ingredients": [
+    {
+      "Item": "light_white",
+      "Quantity": 2
+    },
+    {
+      "Item": "glass",
+      "Quantity": 1
+    },
+    {
+      "Item": "thulium_dust",
+      "Quantity": 1
+    }
+  ]
+}

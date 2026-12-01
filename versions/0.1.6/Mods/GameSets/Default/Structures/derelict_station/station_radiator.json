@@ -1,0 +1,27 @@
+{
+  "Id": "station_radiator",
+  "Size": [
+    6,
+    9,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "iron_block_light"
+    },
+    {
+      "Block": "concrete_ribbed"
+    },
+    {
+      "Block": "light_orange",
+      "Chance": 65,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Blocks": ".x216 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x24 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x24 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x24 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x24 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x12 0x5 1 .x29 2 .x17 2 .x17 2 .x17 2 .x17 2 .x114"
+}

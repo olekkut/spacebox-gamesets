@@ -1,0 +1,30 @@
+{
+  "ID": "bed",
+  "Name": "Bed",
+  "Description": "A simple bunk bed from an old crew cabin. Nobody has slept in it for a long time",
+  "Category": "decor",
+  "Model": "bed",
+  "Size": {
+    "x": 1,
+    "y": 1,
+    "z": 2
+  },
+  "Rotatable": true,
+  "Upright": true,
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 4,
+  "Textures": {
+    "Active": {
+      "Up": "bedTop",
+      "Down": "bedBottom",
+      "Left": "bedSideA",
+      "Right": "bedSideB",
+      "Forward": "bedFoot",
+      "Back": "bedHead"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight"
+  }
+}

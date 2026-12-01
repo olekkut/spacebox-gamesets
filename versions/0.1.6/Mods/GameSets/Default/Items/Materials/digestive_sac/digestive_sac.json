@@ -1,0 +1,9 @@
+{
+  "ID": "digestive_sac",
+  "Name": "Digestive Sac",
+  "Description": "The stomach of a mineral parasite, full of half digested ore. Crush it to get the metal back",
+  "Sprite": "digestive_sac",
+  "Category": "items",
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

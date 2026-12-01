@@ -1,0 +1,13 @@
+{
+  "ID": "picture_lantern_moth",
+  "Name": "Lantern Moth",
+  "Description": "A picture to hang in a picture frame",
+  "Type": "picture",
+  "Category": "pictures",
+  "Sprite": "picture_lantern_moth",
+  "Picture": "Pictures/lantern_moth.png",
+  "Width": 1,
+  "Height": 1,
+  "MaxStack": 1,
+  "ModelDepth": 1.0
+}

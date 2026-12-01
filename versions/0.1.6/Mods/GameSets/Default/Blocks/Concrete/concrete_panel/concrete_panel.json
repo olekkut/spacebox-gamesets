@@ -1,0 +1,23 @@
+{
+  "ID": "concrete_panel",
+  "Name": "Concrete Panel",
+  "Description": "Smooth precast concrete slab with deep joints",
+  "Category": "building",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 40,
+  "Textures": {
+    "Active": {
+      "All": "concretePanel"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

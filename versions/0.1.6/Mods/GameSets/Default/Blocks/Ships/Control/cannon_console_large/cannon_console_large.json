@@ -1,0 +1,41 @@
+{
+  "ID": "cannon_console_large",
+  "Name": "Large Cannon Console",
+  "Description": "Wide gunner seat with more key groups. Aims and fires bound cannons",
+  "Type": "shipconsole",
+  "Console": {
+    "Buttons": 6,
+    "Power": 25,
+    "Weapons": true,
+    "Flight": false
+  },
+  "Size": {
+    "x": 2,
+    "y": 1,
+    "z": 1
+  },
+  "Category": "ships",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 7,
+  "Textures": {
+    "Active": {
+      "All": "cannonConsoleWalls",
+      "Up": "cannonConsoleLargeTop",
+      "Down": "cannonConsoleBottom",
+      "Forward": "cannonConsoleLargeWalls",
+      "Back": "cannonConsoleLargeWalls"
+    },
+    "Inactive": {
+      "All": "cannonConsoleWallsOff",
+      "Up": "cannonConsoleLargeTopOff",
+      "Down": "cannonConsoleBottomOff",
+      "Forward": "cannonConsoleLargeWallsOff",
+      "Back": "cannonConsoleLargeWallsOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

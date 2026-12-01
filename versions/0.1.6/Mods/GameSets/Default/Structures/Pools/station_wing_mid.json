@@ -1,0 +1,85 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_crew_wing_a",
+      "Weight": 4
+    },
+    {
+      "Structure": "station_crew_wing_b",
+      "Weight": 4
+    },
+    {
+      "Structure": "station_crew_wing_c",
+      "Weight": 4
+    },
+    {
+      "Structure": "station_crew_wing_g",
+      "Weight": 4
+    },
+    {
+      "Structure": "station_mess_wing_a",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_mess_wing_b",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_mess_wing_g",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_medbay_wing_a",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_medbay_wing_b",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_medbay_wing_c",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_medbay_wing_g",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lounge_wing_a",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lounge_wing_b",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lounge_wing_c",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lounge_wing_g",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_lab_wing_a",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_lab_wing_b",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_lab_wing_c",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_wreck_wing_a",
+      "Weight": 1
+    },
+    {
+      "Structure": "station_wreck_wing_b",
+      "Weight": 1
+    }
+  ],
+  "Fallback": "station_seal"
+}

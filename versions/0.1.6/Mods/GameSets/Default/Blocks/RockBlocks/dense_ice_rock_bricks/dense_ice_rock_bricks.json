@@ -1,0 +1,23 @@
+{
+  "ID": "dense_ice_rock_bricks",
+  "Name": "Dense Ice Rock Bricks",
+  "Description": "Rock bricks for asteroid bases",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 11,
+  "Textures": {
+    "Active": {
+      "All": "denseIceRockBricks"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

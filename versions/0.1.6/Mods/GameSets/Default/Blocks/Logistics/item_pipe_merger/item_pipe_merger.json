@@ -1,0 +1,34 @@
+{
+  "ID": "item_pipe_merger",
+  "Name": "Merging Item Pipe",
+  "Description": "Collects items from all other sides and sends them up. Set a filter in its window to choose what it moves",
+  "Type": "pipe",
+  "Pipe": {
+    "TransferInterval": 0.25,
+    "Power": 5,
+    "InputSides": [
+      "Down",
+      "Left",
+      "Right",
+      "Forward",
+      "Back"
+    ],
+    "OutputSides": [
+      "Up"
+    ]
+  },
+  "Category": "logistics",
+  "PowerToDrill": 1,
+  "Mass": 3,
+  "Durability": 5,
+  "Textures": {
+    "Active": {
+      "All": "pipeInput",
+      "Up": "pipeOutput"
+    },
+    "Inactive": {
+      "All": "pipeInputOff",
+      "Up": "pipeOutputOff"
+    }
+  }
+}

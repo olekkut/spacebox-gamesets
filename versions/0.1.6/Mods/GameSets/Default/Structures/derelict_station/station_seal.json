@@ -1,0 +1,28 @@
+{
+  "Id": "station_seal",
+  "Size": [
+    2,
+    6,
+    5
+  ],
+  "Anchor": [
+    0,
+    1,
+    2
+  ],
+  "Palette": [
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "concrete_panel"
+    },
+    {
+      "Block": "light_red",
+      "Direction": "Right",
+      "Chance": 60,
+      "Otherwise": "light_broken"
+    }
+  ],
+  "Blocks": "0 . 0 . 0 . 0 . 0 . 0 . 1 . 1 . 1 . 0 . 0 . 1 . 1 . 1 . 0 . 0 . 1 . 1 . 1 . 0 . 0 . 0 . 0 2 0 . 0 . 0 . 0 . 0 . 0 . 0 ."
+}

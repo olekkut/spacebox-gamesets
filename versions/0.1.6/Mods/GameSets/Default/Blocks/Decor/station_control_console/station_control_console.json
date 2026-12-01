@@ -1,0 +1,27 @@
+{
+  "ID": "station_control_console",
+  "Name": "Station Control Console",
+  "Description": "Old station control desk with screens and buttons. Decorative only",
+  "Type": "block",
+  "Category": "decor",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 8,
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "stationControlConsoleSide",
+      "Forward": "stationControlConsoleFront",
+      "Up": "stationControlConsoleTop",
+      "Down": "targetingDisplayBottom"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

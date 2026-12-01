@@ -1,0 +1,88 @@
+{
+  "ID": "gravity_generator",
+  "Name": "Gravity Generator",
+  "Description": "Creates artificial gravity toward its bottom side. Set radius and strength in its window",
+  "Type": "gravity",
+  "Gravity": {
+    "Radius": 32,
+    "MinRadius": 4,
+    "MaxRadius": 512,
+    "Strength": 9.81,
+    "MinStrength": 0.5,
+    "MaxStrength": 30,
+    "Power": 200,
+    "StrengthPowerFactor": 0.25,
+    "MaxRoomCells": 200000,
+    "PlayerGravityScale": 2.5,
+    "BlackHole": {
+      "Power": 9999,
+      "Delay": 6,
+      "Explosion": {
+        "Radius": 32,
+        "Penetration": 400,
+        "Damage": 500,
+        "PushStrength": 80,
+        "DropBlocks": false,
+        "DestroyStorageItems": true
+      }
+    },
+    "FallDamage": {
+      "SafeHeight": 3,
+      "DamagePerBlock": 6
+    },
+    "Presets": [
+      {
+        "Name": "Moon",
+        "Strength": 1.62,
+        "FallDamage": {
+          "SafeHeight": 18.2,
+          "DamagePerBlock": 0.99
+        }
+      },
+      {
+        "Name": "Mars",
+        "Strength": 3.71,
+        "FallDamage": {
+          "SafeHeight": 7.9,
+          "DamagePerBlock": 2.27
+        }
+      },
+      {
+        "Name": "Earth",
+        "Strength": 9.81,
+        "FallDamage": {
+          "SafeHeight": 3,
+          "DamagePerBlock": 6
+        }
+      },
+      {
+        "Name": "Jupiter",
+        "Strength": 24.79,
+        "FallDamage": {
+          "SafeHeight": 1.19,
+          "DamagePerBlock": 15.2
+        }
+      }
+    ]
+  },
+  "Category": "other",
+  "PowerToDrill": 1,
+  "Mass": 255,
+  "Durability": 100,
+  "Textures": {
+    "Active": {
+      "All": "gravitySide",
+      "Up": "gravityTop",
+      "Down": "gravityBottom"
+    },
+    "Inactive": {
+      "All": "gravitySideOff",
+      "Up": "gravityTopOff",
+      "Down": "gravityBottomOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

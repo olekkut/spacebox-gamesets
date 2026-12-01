@@ -1,0 +1,8 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 3, "Pick": [{"ID": "liquid_hydrogen", "Weight": 12, "MinCount": 1, "MaxCount": 3}, {"ID": "compressed_methane", "Weight": 10, "MinCount": 1, "MaxCount": 3}, {"ID": "titanium_panels", "Weight": 6, "MinCount": 1, "MaxCount": 4}, {"ID": "aluminium_panels", "Weight": 10, "MinCount": 2, "MaxCount": 6}, {"ID": "energy_cell", "Weight": 12, "MinCount": 1, "MaxCount": 3}, {"ID": "compressed_oxygen", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "ration_pack", "Weight": 6, "MinCount": 1, "MaxCount": 3}]},
+  {"Probability": 25, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "repair_tool", "Weight": 4}, {"ID": "titanium_flashlight", "Weight": 2}, {"ID": "picture_starwind_galleon", "Weight": 2}, {"ID": "assault_rifle", "Weight": 1, "MaxPerStructure": 2}]},
+  {"ID": "used_can", "Probability": 40, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "bent_hull_plate", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "scrap_alloy", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "coolant_canister", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "broken_servo", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "emergency_beacon_core", "Weight": 2, "MinCount": 1, "MaxCount": 1}]},
+  {"ID": "death_beacon", "Probability": 20, "MinCount": 1, "MaxCount": 1},
+  {"Probability": 15, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "spotlight_small", "Weight": 3, "MinCount": 1, "MaxCount": 2}]}
+]

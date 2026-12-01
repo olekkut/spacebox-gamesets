@@ -1,0 +1,36 @@
+{
+  "ID": "assembler",
+  "Name": "Assembler",
+  "Description": "Crafts crafting table recipes on its own",
+  "Type": "assembler",
+  "Category": "logistics",
+  "Mass": 2,
+  "Durability": 6,
+  "Assembler": {
+    "CraftTime": 4.0,
+    "Power": 30,
+    "InputSlots": 8,
+    "OutputSlots": 4
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "assemblerSide",
+      "Up": "assemblerTop",
+      "Down": "bottom"
+    },
+    "Inactive": {
+      "All": "assemblerSideOff",
+      "Up": "assemblerTop",
+      "Down": "bottom"
+    }
+  },
+  "Sounds": {
+    "Working": "disassemblerLoop",
+    "Finished": "disassemblerDone"
+  }
+}

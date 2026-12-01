@@ -1,0 +1,44 @@
+{
+  "ID": "thruster_powerful",
+  "Name": "Powerful Hydrogen Thruster",
+  "Description": "Pushes the ship hard away from its nozzle side",
+  "Type": "thruster",
+  "Thruster": {
+    "Force": 920,
+    "Power": 30,
+    "NozzleLength": 2,
+    "MaxSpeed": 33,
+    "FuelEfficiency": 1.2
+  },
+  "Size": {
+    "x": 2,
+    "y": 1,
+    "z": 2
+  },
+  "Category": "thrusters",
+  "PowerToDrill": 2,
+  "Mass": 20,
+  "Durability": 20,
+  "FrontDirection": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+  },
+  "TextureFit": true,
+  "Textures": {
+    "Active": {
+      "All": "thrusterPowerfulWalls",
+      "Up": "thrusterPowerfulTop",
+      "Down": "thrusterPowerfulBottom"
+    },
+    "Inactive": {
+      "All": "thrusterPowerfulWallsOff",
+      "Up": "thrusterPowerfulTopOff",
+      "Down": "thrusterPowerfulBottomOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

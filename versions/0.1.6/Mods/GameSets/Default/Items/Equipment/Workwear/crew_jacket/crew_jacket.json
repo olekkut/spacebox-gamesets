@@ -1,0 +1,16 @@
+{
+  "ID": "crew_jacket",
+  "Type": "equipment",
+  "Slot": "Chest",
+  "Health": 2,
+  "ExplosionProtection": 1,
+  "ShotProtection": 2,
+  "Name": "Crew Jacket",
+  "Description": "Uniform jacket of the old station crews. Barely stops a scratch, but it is warm",
+  "Category": "armor",
+  "Sprite": "crew_jacket",
+  "MaxStack": 1,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_chest.obj",
+  "ArmorTexture": "Models/Armor/armor_crew.png"
+}

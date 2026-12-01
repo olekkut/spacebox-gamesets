@@ -1,0 +1,17 @@
+{
+  "ID": "aluminium_block_heavy_braced",
+  "Name": "Braced Aluminium Heavy Block",
+  "Description": "Thick hull block",
+  "Category": "building",
+  "PowerToDrill": 3,
+  "Mass": 6,
+  "Durability": 30,
+  "Textures": {
+    "Active": {
+      "All": "aluHeavyBraced"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "block": {
+    "example_glow_block": {
+      "name": "Leuchtblock",
+      "description": "Block aus der Beispielerweiterung, leuchtet türkis"
+    },
+    "example_striped_panel": {
+      "name": "Gestreifte Platte",
+      "description": "Warnplatte aus der Beispielerweiterung"
+    },
+    "light_white": {
+      "description": "Wandleuchte mit weißem Licht, von der Beispielerweiterung angepasst"
+    }
+  },
+  "item": {
+    "example_glow_shard": {
+      "name": "Leuchtsplitter",
+      "description": "Kristall aus der Beispielerweiterung, wird aus Kobalt hergestellt"
+    }
+  }
+}

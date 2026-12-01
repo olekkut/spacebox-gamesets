@@ -1,0 +1,23 @@
+{
+  "ID": "concrete",
+  "Name": "Concrete",
+  "Description": "Rough grey concrete with wooden board marks and the tie holes still showing",
+  "Category": "building",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 40,
+  "Textures": {
+    "Active": {
+      "All": "concrete"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

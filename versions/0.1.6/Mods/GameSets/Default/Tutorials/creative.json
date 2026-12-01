@@ -1,0 +1,112 @@
+{
+  "Id": "creative",
+  "Name": "Creative basics",
+  "Description": "Fly, build and test your ships without limits.",
+  "GameModes": [ "Creative" ],
+  "Order": 1,
+  "Chapters": [
+    {
+      "Id": "creative_moving",
+      "Title": "Moving",
+      "Icon": "aluminium_drill",
+      "Steps": [
+        {
+          "Id": "creative_look",
+          "Title": "Look around",
+          "Text": "Move the mouse to look around.",
+          "Tasks": [ { "Type": "look", "Degrees": 180, "Label": "Look around" } ]
+        },
+        {
+          "Id": "creative_fly",
+          "Title": "Fly",
+          "Text": "Fly with {key:forward} {key:left} {key:backward} {key:right}, {key:up} and {key:down}. Roll with {key:rollLeft} and {key:rollRight}.",
+          "Hint": "Hold {key:sprint} to fly faster.",
+          "Tasks": [
+            { "Type": "move", "Distance": 30 },
+            { "Type": "hold", "Action": "sprint", "Seconds": 1, "Label": "Sprint ({key:sprint})" }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "creative_building",
+      "Title": "Building",
+      "Icon": "aluminium_block_light",
+      "Steps": [
+        {
+          "Id": "creative_inventory",
+          "Title": "All blocks and items",
+          "Text": "Press {key:inventory}. In creative mode you get every block and item for free.",
+          "Tasks": [ { "Type": "open_ui", "Window": "creative", "Label": "Open the creative inventory ({key:inventory})" } ]
+        },
+        {
+          "Id": "creative_place",
+          "Title": "Place blocks",
+          "Text": "Put blocks into the hotbar and place them with {key:block_place}. {key:block_rotate} rotates, {key:magnet} snaps to surfaces.",
+          "Tasks": [
+            { "Type": "place_block", "Count": 10, "Label": "Place {target} blocks" },
+            { "Type": "press", "Action": "block_rotate", "Label": "Rotate a block ({key:block_rotate})", "Optional": true }
+          ]
+        },
+        {
+          "Id": "creative_destroy",
+          "Title": "Remove blocks",
+          "Text": "Hold {key:block_destroy} to remove blocks instantly.",
+          "Tasks": [ { "Type": "destroy_block", "Count": 5 } ]
+        }
+      ]
+    },
+    {
+      "Id": "creative_ship",
+      "Title": "Build a ship",
+      "Icon": "thruster_weak",
+      "Steps": [
+        {
+          "Id": "creative_thrusters",
+          "Title": "Thrusters",
+          "Text": "Build a frame in open space and place thrusters pointing in different directions, with side thrusters at the nose and tail: they turn the ship.",
+          "Icon": "thruster_weak",
+          "Tasks": [ { "Type": "place_block", "Block": "thruster_weak", "Count": 4 } ]
+        },
+        {
+          "Id": "creative_console",
+          "Title": "Console",
+          "Text": "Place a ship console and a cobalt power block: the console and thrusters only work with power, so connect them to it, touching or with cables. Then sit down with {key:use}.",
+          "Icon": "ship_console",
+          "Tasks": [
+            { "Type": "place_block", "Block": "ship_console" },
+            { "Type": "place_block", "Block": "cobalt_power_block" },
+            { "Type": "pilot", "Flight": true, "Label": "Sit at the console" }
+          ]
+        },
+        {
+          "Id": "creative_gyroscope",
+          "Title": "Gyroscope",
+          "Text": "A powered gyroscope lets you steer with LMB + mouse: the ship fires the thrusters that turn it and the gyroscope stops the turn when you let go. Place one and connect it to the power.",
+          "Icon": "gyroscope_light",
+          "Tasks": [ { "Type": "place_block", "Block": "gyroscope_light" } ]
+        },
+        {
+          "Id": "creative_fuel",
+          "Title": "Fuel",
+          "Text": "Thrusters and gyroscopes burn liquid hydrogen, in creative too. Place a fuel tank on the ship, open it with {key:use} and put {item:liquid_hydrogen} from the creative inventory into its slot.",
+          "Icon": "fuel_tank_small",
+          "Tasks": [
+            { "Type": "place_block", "Block": "fuel_tank_small" },
+            { "Type": "use_block", "Block": "fuel_tank_small" }
+          ]
+        },
+        {
+          "Id": "creative_bind",
+          "Title": "Bind and fly",
+          "Text": "Press {key:inventory} at the console, choose Bind blocks and click your thrusters to put them into key groups. Press {key:inventory} again, click a group's key button and press a key, for example W. Hold that key to fly away!",
+          "Tasks": [
+            { "Type": "bind_ship_part", "Count": 2, "Label": "Bind 2 ship parts" },
+            { "Type": "set_ship_key", "Label": "Give a group a key" },
+            { "Type": "ship_travel", "Distance": 100 }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "hud": {
+    "pins": {
+      "craft": "Herstellen",
+      "craft_tip": "Jetzt herstellen",
+      "ready": "Bereit",
+      "unpin": "Lösen"
+    },
+    "waypoint_beacon": {
+      "label": "{0} (Bake)",
+      "unnamed": "Bake"
+    },
+    "spawn_waypoint": {
+      "label": "Spawn"
+    },
+    "ship_marker": {
+      "unnamed": "Schiff",
+      "transponder": "{0}  {1}",
+      "radar": "Radarkontakt: {0}  {1}"
+    },
+    "bar": {
+      "health": "GESUNDHEIT",
+      "oxygen": "SAUERSTOFF",
+      "power": "ENERGIE",
+      "air": "Luft",
+      "infinite": "Unendlich"
+    },
+    "chat": {
+      "help": "Tab ergänzt, Hoch/Runter wählt aus",
+      "placeholder": "Nachricht oder /Befehl",
+      "link_title": "Link öffnen?",
+      "link_message": "{0}\n\nÖffne nur Links von Leuten, denen du vertraust.",
+      "link_open": "Öffnen",
+      "link_copy": "Kopieren",
+      "link_cancel": "Abbrechen"
+    },
+    "spectating": "Du beobachtest {0}  -  Esc zum Zurückkehren",
+    "players": {
+      "title": "Spieler",
+      "title_count": "Spieler ({0})",
+      "kick": "Rauswerfen",
+      "mute": "Stumm",
+      "unmute": "Entstummen",
+      "ban": "Sperren",
+      "ban_title": "Spieler sperren?",
+      "ban_text": "{0} sperren? Der Spieler kann nicht mehr beitreten.",
+      "host_suffix": " (Host)",
+      "you_suffix": " (du)",
+      "muted_suffix": " [stumm]",
+      "ping": "{0} ms"
+    },
+    "repair": {
+      "repairing": "Reparatur... {0}",
+      "cannot": "Nicht reparierbar",
+      "not_needed": "Keine Reparatur nötig",
+      "durability": "Haltbarkeit {0}%  ({1}/{2})"
+    },
+    "structure_edit": {
+      "title": "Struktur {0} wird bearbeitet",
+      "hint": "/genstruct commit speichert sie im GameSet  -  /genstruct editor führt zurück zum Editor"
+    },
+    "distance": {
+      "meters": "{0:0} m",
+      "kilometers": "{0:0.0} km"
+    }
+  }
+}

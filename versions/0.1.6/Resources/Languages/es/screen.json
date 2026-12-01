@@ -1,0 +1,87 @@
+{
+  "screen": {
+    "controls": {
+      "title": "CONTROLES",
+      "close_hint": "[{0}] cerrar",
+      "debug_category": "Depuración",
+      "other_category": "Otros",
+      "debug": {
+        "console": "Consola",
+        "show_fps": "Mostrar FPS",
+        "visual_debug": "Depuración visual",
+        "fps_limiter_off": "Sin límite de FPS",
+        "hide_interface": "Ocultar interfaz",
+        "ui_debugger": "Depurador de interfaz",
+        "render_views": "Vistas de depuración de renderizado",
+        "fullscreen": "Pantalla completa",
+        "screenshot": "Captura de pantalla",
+        "close_game": "Cerrar el juego"
+      }
+    },
+    "death": {
+      "title": "HAS MUERTO",
+      "respawn": "Reaparecer",
+      "reconstruct": "Reconstruir desde ADN",
+      "hardcore_title": "FIN DEL JUEGO",
+      "hardcore_summary": "Extremo: este mundo se ha perdido para siempre.\nSobreviviste {0}, rompiste {1} bloques, fabricaste {2} objetos.",
+      "main_menu": "Menú principal",
+      "cause": {
+        "recoil": "Te mató el retroceso de tu propia arma",
+        "mob_shot": "Te abatió un dron de seguridad",
+        "ram": "Chocaste contra alguien a toda velocidad",
+        "asteroid_crash": "Chocaste contra un asteroide a toda velocidad",
+        "ship_crash": "Chocaste contra una nave o estación a toda velocidad",
+        "health_crafting": "Gastaste demasiada salud en fabricar",
+        "power_explosion": "Volaste por los aires al explotar un bloque de energía",
+        "tank_explosion": "Volaste por los aires al explotar un tanque",
+        "oxygen": "Te quedaste sin oxígeno",
+        "suffocation": "Te asfixiaste dentro de una pared",
+        "fall": "Caíste desde una gran altura",
+        "door_crush": "Te aplastó una puerta",
+        "dock_crush": "Aplastado entre naves que atracaban",
+        "black_hole": "Engullido por un agujero negro",
+        "command": "Te mató un comando",
+        "command_hit": "Te hirió un comando",
+        "eaten_by": "Te devoró {0}",
+        "killed_by": "Te mató {0}",
+        "headshot_by": "{0} te dio en la cabeza",
+        "shot_self": "Te alcanzó tu propio disparo",
+        "shot_self_head": "Te disparaste en la cabeza",
+        "blown_up": "Saltaste por los aires",
+        "wasted": "Te liquidaron",
+        "hull_breach": "Sufriste una brecha en el casco",
+        "caught_bullet": "Te alcanzó una bala"
+      }
+    },
+    "dna": {
+      "title": "RECONSTRUCTOR DE ADN",
+      "sequencing": "SECUENCIANDO ADN",
+      "skeleton": "RECONSTRUYENDO ESTRUCTURA ÓSEA",
+      "muscle": "GENERANDO TEJIDO MUSCULAR",
+      "skin": "RESTAURANDO SISTEMA NERVIOSO Y PIEL",
+      "complete": "RECONSTRUCCIÓN COMPLETADA"
+    },
+    "loading": {
+      "title": "Cargando mundo",
+      "preparing": "Preparando",
+      "asteroids": "Generando asteroides ({0})",
+      "chunks": "Generando chunks ({0})",
+      "meshes": "Construyendo mallas ({0})",
+      "finishing": "Finalizando"
+    },
+    "tutorial_prompt": {
+      "start": "Empezar",
+      "decline": "No, gracias"
+    },
+    "welcome": {
+      "title": "¡Te damos la bienvenida a Spacebox!",
+      "text": "El juego aún está en desarrollo y, por desgracia, tiene muchos errores y funciones sin terminar.\n\nSi encuentras algún error, ¡no dudes en avisarme!\n\nPulsa {0} para ver los controles.\n\n¡Disfruta del juego!",
+      "play_tutorial": "Jugar el tutorial",
+      "start": "Empezar"
+    },
+    "upgrade": {
+      "failed": "Error en la conversión: {0}",
+      "unknown_error": "error desconocido"
+    }
+  }
+}

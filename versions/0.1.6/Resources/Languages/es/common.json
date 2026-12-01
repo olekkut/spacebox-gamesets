@@ -1,0 +1,20 @@
+{
+  "common": {
+    "ok": "Aceptar",
+    "cancel": "Cancelar",
+    "back": "Atrás",
+    "save": "Guardar",
+    "close": "Cerrar",
+    "delete": "Eliminar",
+    "reset": "Restablecer",
+    "duration": {
+      "days": "{0} d",
+      "days_hours": "{0} d {1} h",
+      "hours": "{0} h",
+      "hours_minutes": "{0} h {1} min",
+      "minutes": "{0} min",
+      "hours_minutes_padded": "{0} h {1:00} min",
+      "minutes_seconds": "{0} min {1:00} s"
+    }
+  }
+}

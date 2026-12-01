@@ -1,0 +1,24 @@
+{
+  "ID": "heavy_rock_chiseled",
+  "Name": "Chiseled Heavy Rock",
+  "Description": "Decorative carved rock block",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 5,
+  "Mass": 10,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "heavyRockChiseled"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "ID": "concrete_dark",
+  "Name": "Dark Concrete",
+  "Description": "Dense dark concrete for floors, bands and heavy slabs",
+  "Category": "building",
+  "PowerToDrill": 3,
+  "Mass": 4,
+  "Durability": 45,
+  "Textures": {
+    "Active": {
+      "All": "concreteDark"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

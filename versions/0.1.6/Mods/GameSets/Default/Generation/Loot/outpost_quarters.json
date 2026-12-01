@@ -1,0 +1,9 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "beer", "Weight": 6, "MinCount": 1, "MaxCount": 2}, {"ID": "water", "Weight": 6, "MinCount": 1, "MaxCount": 2}, {"ID": "med_kit", "Weight": 4, "MinCount": 1, "MaxCount": 1}, {"ID": "energy_cell", "Weight": 5, "MinCount": 1, "MaxCount": 2}, {"ID": "iron_ingot", "Weight": 5, "MinCount": 2, "MaxCount": 5}, {"ID": "ration_pack", "Weight": 6, "MinCount": 1, "MaxCount": 3}]},
+  {"Probability": 50, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "cowboy_hat", "Weight": 5, "MaxPerStructure": 1}, {"ID": "santa_hat", "Weight": 5, "MaxPerStructure": 1}, {"ID": "picture_ore_asteroid", "Weight": 3}, {"ID": "picture_retro_rocket", "Weight": 2}, {"ID": "picture_astronaut_portrait", "Weight": 2}, {"ID": "picture_campfire_rock", "Weight": 2}, {"ID": "aluminium_flashlight", "Weight": 3}, {"ID": "aluminium_boots", "Weight": 2}, {"ID": "aluminium_arms", "Weight": 2}, {"ID": "pistol", "Weight": 1, "MaxPerStructure": 2}]},
+  {"ID": "used_can", "Probability": 40, "MinCount": 1, "MaxCount": 3},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "old_data_drive", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "burnt_wiring_bundle", "Weight": 8, "MinCount": 1, "MaxCount": 2}, {"ID": "cracked_power_cell", "Weight": 8, "MinCount": 1, "MaxCount": 2}]},
+  {"Probability": 60, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "miner_helmet", "Weight": 3}, {"ID": "miner_vest", "Weight": 3}, {"ID": "miner_trousers", "Weight": 3}, {"ID": "sunglasses", "Weight": 2}, {"ID": "umbrella", "Weight": 2}, {"ID": "hourglass", "Weight": 2}, {"ID": "flower_jar_yellow", "Weight": 2}]},
+  {"ID": "advanced_med_kit", "Probability": 6, "MinCount": 1, "MaxCount": 1},
+  {"Probability": 6, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "oxygen_shot", "Weight": 2}, {"ID": "energy_injector", "Weight": 2}, {"ID": "regen_injector", "Weight": 1}, {"ID": "stim_injector", "Weight": 2}]}
+]

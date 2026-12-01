@@ -1,0 +1,20 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_roof_vents",
+      "Weight": 3
+    },
+    {
+      "Structure": "station_roof_tanks",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_roof_antenna",
+      "Weight": 2
+    },
+    {
+      "Structure": "station_roof_plain",
+      "Weight": 3
+    }
+  ]
+}

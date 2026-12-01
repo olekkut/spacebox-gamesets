@@ -1,0 +1,28 @@
+{
+  "ID": "light_blue",
+  "Name": "Sapphire Wall Torch",
+  "Description": "Wall light with a blue glow",
+  "Category": "lights",
+  "Model": "torch",
+  "LightColor": {
+    "r": 45,
+    "g": 45,
+    "b": 255
+  },
+  "Textures": {
+    "Active": {
+      "All": "torchBlue",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    },
+    "Inactive": {
+      "All": "torchBlueOff",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

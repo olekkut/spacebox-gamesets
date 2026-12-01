@@ -1,0 +1,17 @@
+{
+  "ID": "pipe_panel",
+  "Name": "Pipe Panel",
+  "Description": "Dark wall panel with two service pipes running along it",
+  "Category": "building",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "pipePanel"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

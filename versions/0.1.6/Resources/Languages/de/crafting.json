@@ -1,0 +1,17 @@
+{
+  "crafting": {
+    "title": "Herstellung",
+    "not_craftable": "Nicht herstellbar",
+    "requires": "Benötigt:",
+    "pin_hint": "Rechtsklick: auf dem Bildschirm anheften. Umschalt + Rechtsklick: noch einer",
+    "category_items": {
+      "one": "{0} Gegenstand",
+      "other": "{0} Gegenstände"
+    },
+    "group": {
+      "blocks": "Blöcke",
+      "items": "Gegenstände",
+      "ships": "Schiffe"
+    }
+  }
+}

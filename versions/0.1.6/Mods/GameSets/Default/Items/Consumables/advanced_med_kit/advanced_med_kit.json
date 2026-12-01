@@ -1,0 +1,13 @@
+{
+  "ID": "advanced_med_kit",
+  "Name": "Advanced Med Kit",
+  "Description": "A sealed surgical kit from before the stations fell silent. Fully heals most wounds. Nobody makes these anymore",
+  "Sprite": "advanced_med_kit",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 2.0,
+  "HealAmount": 100,
+  "MaxStack": 8,
+  "ModelDepth": 2.0
+}

@@ -1,0 +1,27 @@
+{
+  "ID": "concrete_stairs",
+  "Name": "Concrete Stairs",
+  "Description": "Steps of cast concrete to walk up in gravity",
+  "Category": "building",
+  "Model": "stairs",
+  "Rotatable": true,
+  "Upright": true,
+  "Steps": true,
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 30,
+  "Textures": {
+    "Active": {
+      "All": "concrete"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

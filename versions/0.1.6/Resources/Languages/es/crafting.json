@@ -1,0 +1,17 @@
+{
+  "crafting": {
+    "title": "Fabricación",
+    "not_craftable": "No se puede fabricar",
+    "requires": "Requiere:",
+    "pin_hint": "Clic derecho: fijar en la pantalla. Mayús + clic derecho: uno más",
+    "category_items": {
+      "one": "{0} objeto",
+      "other": "{0} objetos"
+    },
+    "group": {
+      "blocks": "Bloques",
+      "items": "Objetos",
+      "ships": "Naves"
+    }
+  }
+}

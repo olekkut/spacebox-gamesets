@@ -1,0 +1,34 @@
+{
+  "ID": "ceiling_lamp",
+  "Name": "Ceiling Lamp",
+  "Description": "Flat powered lamp. Lights up only while it gets power through cables",
+  "Type": "modular",
+  "Components": [
+    "consumer",
+    "light"
+  ],
+  "Consumer": {
+    "Power": 4
+  },
+  "LightColor": {
+    "r": 235,
+    "g": 240,
+    "b": 255
+  },
+  "Category": "lights",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 6,
+  "Textures": {
+    "Active": {
+      "All": "ceilingLamp"
+    },
+    "Inactive": {
+      "All": "ceilingLampOff"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ID": "compass",
+  "Name": "Compass",
+  "Description": "Points anywhere but north. There is no north anymore",
+  "Sprite": "compass",
+  "Category": "items",
+  "MaxStack": 1,
+  "ModelDepth": 2.0
+}

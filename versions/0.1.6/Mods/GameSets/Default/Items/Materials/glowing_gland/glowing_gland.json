@@ -1,0 +1,14 @@
+{
+  "ID": "glowing_gland",
+  "Name": "Glowing Gland",
+  "Description": "A warm gland from a mineral parasite. It glows and still pulses with energy",
+  "Sprite": "glowing_gland",
+  "Category": "items",
+  "MaxStack": 16,
+  "ModelDepth": 2.0,
+  "GlowColor": {
+    "r": 220,
+    "g": 140,
+    "b": 255
+  }
+}

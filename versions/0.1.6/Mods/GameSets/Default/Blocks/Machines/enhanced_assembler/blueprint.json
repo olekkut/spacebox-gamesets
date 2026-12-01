@@ -1,0 +1,24 @@
+{
+  "Product": {
+    "Item": "enhanced_assembler",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "assembler",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_panels",
+      "Quantity": 4
+    },
+    {
+      "Item": "thulium_energy_cell",
+      "Quantity": 6
+    },
+    {
+      "Item": "obscurium_ingot",
+      "Quantity": 1
+    }
+  ]
+}

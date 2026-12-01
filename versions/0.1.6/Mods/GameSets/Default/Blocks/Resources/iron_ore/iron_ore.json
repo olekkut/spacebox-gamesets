@@ -1,0 +1,19 @@
+{
+  "ID": "iron_ore",
+  "Name": "Iron Ore",
+  "Description": "Common metal ore for building",
+  "Type": "mineral",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 8,
+  "SenseColor": {
+    "r": 140,
+    "g": 140,
+    "b": 145
+  },
+  "Textures": {
+    "Active": {
+      "All": "ironOre"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ID": "picture_under_the_ice",
+  "Name": "Under the Ice",
+  "Description": "A picture to hang in a picture frame",
+  "Type": "picture",
+  "Category": "pictures",
+  "Sprite": "picture_under_the_ice",
+  "Picture": "Pictures/under_the_ice.png",
+  "Width": 2,
+  "Height": 2,
+  "MaxStack": 1,
+  "ModelDepth": 1.0
+}

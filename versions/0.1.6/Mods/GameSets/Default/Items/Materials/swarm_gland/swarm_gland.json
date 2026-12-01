@@ -1,0 +1,9 @@
+{
+  "ID": "swarm_gland",
+  "Name": "Swarm Gland",
+  "Description": "Soft gland that fed the swarm needles. Used for injectors and the needle gun",
+  "Category": "items",
+  "Sprite": "swarm_gland",
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

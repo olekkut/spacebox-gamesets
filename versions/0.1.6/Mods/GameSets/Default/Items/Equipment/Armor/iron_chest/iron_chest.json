@@ -1,0 +1,17 @@
+{
+  "ID": "iron_chest",
+  "Type": "equipment",
+  "Slot": "Chest",
+  "Health": 8,
+  "ExplosionProtection": 9,
+  "ShotProtection": 12,
+  "Name": "Iron Chest Armor",
+  "Description": "Sturdy iron armor",
+  "Category": "armor",
+  "Sprite": "iron_chest",
+  "MaxStack": 1,
+  "Durability": 336,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_chest.obj",
+  "ArmorTexture": "Models/Armor/armor_iron.png"
+}

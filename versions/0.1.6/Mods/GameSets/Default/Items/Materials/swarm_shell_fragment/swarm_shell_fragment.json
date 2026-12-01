@@ -1,0 +1,9 @@
+{
+  "ID": "swarm_shell_fragment",
+  "Name": "Swarm Egg Shell",
+  "Description": "Tough curved shell of a swarm egg",
+  "Category": "items",
+  "Sprite": "swarm_shell_fragment",
+  "MaxStack": 64,
+  "ModelDepth": 3.0
+}

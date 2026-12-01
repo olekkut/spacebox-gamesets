@@ -1,0 +1,7 @@
+[
+  {"Probability": 100, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "microchip", "Weight": 8, "MinCount": 2, "MaxCount": 5}, {"ID": "titanium_ingot", "Weight": 6, "MinCount": 2, "MaxCount": 5}, {"ID": "thulium_energy_cell", "Weight": 4, "MinCount": 1, "MaxCount": 2}, {"ID": "thulium_ingot", "Weight": 3, "MinCount": 1, "MaxCount": 3}]},
+  {"Probability": 60, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "picture_lone_beacon", "Weight": 3}, {"ID": "picture_spiral_galaxy", "Weight": 2}, {"ID": "titanium_scanner", "Weight": 2}, {"ID": "titanium_flashlight", "Weight": 2}, {"ID": "railgun", "Weight": 1, "MaxPerStructure": 2}]},
+  {"Probability": 55, "MinRolls": 1, "MaxRolls": 2, "Pick": [{"ID": "old_data_drive", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "sensor_module", "Weight": 4, "MinCount": 1, "MaxCount": 1}, {"ID": "damaged_circuit_board", "Weight": 5, "MinCount": 1, "MaxCount": 1}, {"ID": "emergency_beacon_core", "Weight": 2, "MinCount": 1, "MaxCount": 1}]},
+  {"Probability": 40, "MinRolls": 1, "MaxRolls": 1, "Pick": [{"ID": "compass", "Weight": 2}, {"ID": "hourglass", "Weight": 2}, {"ID": "sunglasses", "Weight": 1}, {"ID": "crew_jacket", "Weight": 1}]},
+  {"ID": "station_keycard", "Probability": 28, "MinCount": 1, "MaxCount": 1}
+]

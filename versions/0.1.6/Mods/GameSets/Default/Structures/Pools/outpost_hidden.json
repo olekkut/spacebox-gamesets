@@ -1,0 +1,14 @@
+{
+  "Pieces": [
+    {
+      "Structure": "outpost_hidden_room",
+      "Weight": 1,
+      "MaxPerLayout": 1
+    },
+    {
+      "Structure": "outpost_hidden_none",
+      "Weight": 1
+    }
+  ],
+  "Fallback": "outpost_hidden_none"
+}

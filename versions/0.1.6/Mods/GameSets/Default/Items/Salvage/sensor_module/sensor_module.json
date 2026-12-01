@@ -1,0 +1,9 @@
+{
+  "ID": "sensor_module",
+  "Name": "Sensor Module",
+  "Description": "A sensor module pulled from a dead console",
+  "Sprite": "sensor_module",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

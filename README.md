@@ -17,9 +17,14 @@ versions/
   0.1.5.1/
     Mods/                     # Official shipped GameSets, ExampleExtension, ExamplePack
     Resources/                # Official shipped Models, Textures, Editor metadata, Audio, etc.
+  0.1.6/
+    Mods/
+    Resources/
 packs/
   default-0.1.5.1.zip         # Fast browser pack: Default GameSet + Mob Models/Textures + Editor help
   full-0.1.5.1.zip            # Full snapshot: complete Mods/ + Resources/
+  default-0.1.6.zip
+  full-0.1.6.zip
 scripts/
   pack-version.mjs            # Zero-dependency Node script to import a new version & rebuild packs
 ```

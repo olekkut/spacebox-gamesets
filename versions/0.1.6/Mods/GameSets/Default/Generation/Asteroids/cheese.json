@@ -1,0 +1,135 @@
+{
+  "Id": "cheese",
+  "Name": "Medium asteroid",
+
+  "MinRadius": 32,
+  "MaxRadius": 45,
+  "DensityThreshold": 45,
+  "NoiseOctaves": 3,
+  "NoiseScale": 1,
+  "HasCavities": true,
+  "HasOreDeposits": true,
+  "UsePerlinWorms": true,
+  "Mobs": [
+    {
+      "Mob": "mineral_parasite",
+      "Chance": 100,
+      "MaxPerEntity": 4,
+      "MinDepth": 0.2
+    },
+    {
+      "Mob": "swarm_egg",
+      "Chance": 60,
+      "MaxPerEntity": 4,
+      "Layers": [ 1, 2 ]
+    }
+  ],
+  "WormSettings": {
+    "MinCount": 8,
+    "MaxCount": 20,
+    "DiameterInBlocks": 5,
+    "MaxTunnelLength": 64,
+    "PathDeviation": 0.5,
+    "StepSize": 1
+  },
+  "Layers": [
+    {
+      "Name": "Stone",
+      "FillBlockID": "light_rock",
+      "Ratio": 100,
+      "Veins": [
+        {
+          "BlockId": "cobaltite_rock",
+          "SpawnChance": 15000,
+          "MinVeinSize": 4,
+          "MaxVeinSize": 10,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "ice_rock",
+          "SpawnChance": 25000,
+          "MinVeinSize": 4,
+          "MaxVeinSize": 10,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "aluminium_ore",
+          "SpawnChance": 20000,
+          "MinVeinSize": 2,
+          "MaxVeinSize": 8,
+          "CanSpawnNearVoid": false
+        },
+        {
+          "BlockId": "iron_ore",
+          "SpawnChance": 15000,
+          "MinVeinSize": 2,
+          "MaxVeinSize": 6,
+          "CanSpawnNearVoid": false
+        }
+      ]
+    },
+    {
+      "Name": "Stone",
+      "FillBlockID": "medium_rock",
+      "Ratio": 70,
+      "Veins": [
+        {
+          "BlockId": "dense_ice_rock",
+          "SpawnChance": 23000,
+          "MinVeinSize": 2,
+          "MaxVeinSize": 6,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "void",
+          "SpawnChance": 2000,
+          "MinVeinSize": 16,
+          "MaxVeinSize": 64,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "titanium_ore",
+          "SpawnChance": 13000,
+          "MinVeinSize": 2,
+          "MaxVeinSize": 6,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "thulium_ore",
+          "SpawnChance": 8000,
+          "MinVeinSize": 2,
+          "MaxVeinSize": 6,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "uranium_ore",
+          "SpawnChance": 2000,
+          "MinVeinSize": 1,
+          "MaxVeinSize": 4,
+          "CanSpawnNearVoid": true
+        }
+      ]
+    },
+    {
+      "Name": "Stone",
+      "FillBlockID": "heavy_rock",
+      "Ratio": 50,
+      "Veins": [
+        {
+          "BlockId": "void",
+          "SpawnChance": 10000,
+          "MinVeinSize": 16,
+          "MaxVeinSize": 24,
+          "CanSpawnNearVoid": true
+        },
+        {
+          "BlockId": "obscurium_ore",
+          "SpawnChance": 5000,
+          "MinVeinSize": 1,
+          "MaxVeinSize": 2,
+          "CanSpawnNearVoid": false
+        }
+      ]
+    }
+  ]
+}

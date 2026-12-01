@@ -1,0 +1,14 @@
+{
+  "ID": "stim_injector",
+  "Name": "Stim Injector",
+  "Description": "Heals you and restores some suit energy",
+  "Sprite": "stim_injector",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 1.5,
+  "HealAmount": 40,
+  "PowerAmount": 30,
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

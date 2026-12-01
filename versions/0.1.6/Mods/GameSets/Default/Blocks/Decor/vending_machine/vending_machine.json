@@ -1,0 +1,50 @@
+{
+  "ID": "vending_machine",
+  "Name": "Vending Machine",
+  "Description": "Use it to get a random drink or snack from its stock. Hold Alt and use it to open the stock and refill it",
+  "Type": "modular",
+  "Components": [
+    "storage",
+    "dispenser"
+  ],
+  "Category": "decor",
+  "TextureFit": true,
+  "Size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "PowerToDrill": 2,
+  "Mass": 6,
+  "Durability": 10,
+  "StorageSize": {
+    "x": 4,
+    "y": 3
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "vendingMachineSide",
+      "Forward": "vendingMachineFront",
+      "Up": "vendingMachineTop",
+      "Down": "vendingMachineTop"
+    },
+    "Inactive": {
+      "All": "vendingMachineSide",
+      "Forward": "vendingMachineFrontEmpty",
+      "Up": "vendingMachineTop",
+      "Down": "vendingMachineTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy"
+  },
+  "Dispenser": {
+    "Sound": "vendingDispense",
+    "EmptySound": "vendingEmpty"
+  }
+}

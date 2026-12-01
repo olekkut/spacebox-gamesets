@@ -1,0 +1,18 @@
+{
+  "ID": "light_broken",
+  "Name": "Broken Wall Torch",
+  "Description": "A broken wall light with smashed glass. It no longer glows, but a disassembler can salvage it",
+  "Category": "lights",
+  "Model": "torch",
+  "Textures": {
+    "Active": {
+      "All": "torchBroken",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

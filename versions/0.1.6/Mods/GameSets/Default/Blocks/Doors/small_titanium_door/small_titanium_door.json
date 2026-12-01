@@ -1,0 +1,35 @@
+{
+  "ID": "small_titanium_door",
+  "Name": "Small Titanium Door",
+  "Description": "Very strong small door, click to open or close",
+  "Type": "door",
+  "Category": "doors",
+  "PowerToDrill": 2,
+  "Mass": 1,
+  "Durability": 80,
+  "Door": {
+    "PowerUsage": 1,
+    "MoveDirection": "Right",
+    "SlideDirections": ["Left", "Right", "Up", "Down"],
+    "Speed": 2.4,
+    "OpenTime": 3,
+    "AutoClose": false,
+    "OpenSound": "titaniumDoorOpen3",
+    "CloseSound": "titaniumDoorClose3"
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "titMedium",
+      "Forward": "smallDoorTitanium",
+      "Back": "smallDoorTitanium"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal"
+  }
+}

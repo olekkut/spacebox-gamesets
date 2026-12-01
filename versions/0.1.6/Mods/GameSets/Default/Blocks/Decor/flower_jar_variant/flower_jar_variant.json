@@ -1,0 +1,20 @@
+{
+  "ID": "flower_jar_variant",
+  "Name": "Violet Flower Jar",
+  "Description": "Violet asters under glass: the jar keeps air and moisture in, so they live even in vacuum",
+  "Category": "decor",
+  "Model": "flower_jar_variant",
+  "Rotatable": true,
+  "Upright": true,
+  "Mass": 1,
+  "Durability": 2,
+  "Textures": {
+    "Active": {
+      "All": "flowerJarVariant"
+    }
+  },
+  "Sounds": {
+    "Place": "placeGlass",
+    "Destroy": "blockDestroyGlass"
+  }
+}

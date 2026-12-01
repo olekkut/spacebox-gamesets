@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "reinforced_window",
+    "Quantity": 2
+  },
+  "Ingredients": [
+    {
+      "Item": "glass",
+      "Quantity": 2
+    },
+    {
+      "Item": "iron_ingot",
+      "Quantity": 1
+    }
+  ]
+}

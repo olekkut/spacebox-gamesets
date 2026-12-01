@@ -1,0 +1,17 @@
+{
+  "ID": "regen_injector",
+  "Name": "Regeneration Injector",
+  "Description": "Slowly heals you for a while",
+  "Sprite": "regenInjector",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "heal",
+  "UseCooldown": 1.5,
+  "Boost": {
+    "Type": "regeneration",
+    "Seconds": 30,
+    "Amount": 60
+  },
+  "MaxStack": 16,
+  "ModelDepth": 2.0
+}

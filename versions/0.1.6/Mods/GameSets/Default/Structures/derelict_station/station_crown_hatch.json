@@ -1,0 +1,19 @@
+{
+  "Id": "station_crown_hatch",
+  "Size": [
+    11,
+    1,
+    11
+  ],
+  "Anchor": [
+    0,
+    0,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "titanium_block_heavy"
+    }
+  ],
+  "Blocks": ".x60 0 .x60"
+}

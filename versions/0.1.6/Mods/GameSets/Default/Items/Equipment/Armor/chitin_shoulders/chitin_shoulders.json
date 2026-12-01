@@ -1,0 +1,17 @@
+{
+  "ID": "chitin_shoulders",
+  "Type": "equipment",
+  "Slot": "Shoulders",
+  "Health": 3,
+  "ExplosionProtection": 3,
+  "ShotProtection": 4,
+  "Name": "Chitin Shoulders Armor",
+  "Description": "Light shell armor that soaks up blasts",
+  "Category": "armor",
+  "Sprite": "chitin_shoulders",
+  "MaxStack": 1,
+  "Durability": 88,
+  "ModelDepth": 3.0,
+  "ArmorModel": "Models/Armor/armor_shoulders.obj",
+  "ArmorTexture": "Models/Armor/armor_chitin.png"
+}

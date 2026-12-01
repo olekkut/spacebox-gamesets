@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "blast_door",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 8
+    },
+    {
+      "Item": "titanium_panels",
+      "Quantity": 8
+    },
+    {
+      "Item": "obscurium_ingot",
+      "Quantity": 1
+    }
+  ]
+}

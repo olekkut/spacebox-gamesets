@@ -1,0 +1,24 @@
+{
+  "ID": "repair_bench",
+  "Name": "Repair Bench",
+  "Description": "Repairs drills, weapons and armor with part of their materials, or combines two worn copies into one. Needs power",
+  "Type": "repairbench",
+  "Category": "production",
+  "Mass": 2,
+  "Durability": 6,
+  "RepairBench": {
+    "Power": 15
+  },
+  "FrontDirection": {
+    "x": 0,
+    "y": 0,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "repairBenchSide",
+      "Up": "repairBenchTop",
+      "Down": "bottom"
+    }
+  }
+}

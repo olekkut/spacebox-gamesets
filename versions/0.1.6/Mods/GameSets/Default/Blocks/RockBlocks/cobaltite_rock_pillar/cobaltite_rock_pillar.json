@@ -1,0 +1,25 @@
+{
+  "ID": "cobaltite_rock_pillar",
+  "Name": "Cobaltite Rock Pillar",
+  "Description": "Fluted rock column",
+  "Type": "block",
+  "Category": "rock_blocks",
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 12,
+  "Textures": {
+    "Active": {
+      "All": "cobaltiteRockPillarSide",
+      "Up": "cobaltiteRockPillarTop",
+      "Down": "cobaltiteRockPillarTop"
+    }
+  },
+  "Sounds": {
+    "Footsteps": [
+      "footstepStone1",
+      "footstepStone2",
+      "footstepStone3",
+      "footstepStone4"
+    ]
+  }
+}

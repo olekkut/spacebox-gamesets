@@ -1,0 +1,18 @@
+{
+  "ID": "vent_grate",
+  "Name": "Vent Grate",
+  "Type": "vent",
+  "Description": "Airtight vent panel that lets air flow between sealed rooms",
+  "Category": "building",
+  "PowerToDrill": 2,
+  "Mass": 2,
+  "Durability": 20,
+  "Textures": {
+    "Active": {
+      "All": "ventGrate"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ID": "fuel_tank_medium",
+  "Name": "Medium Fuel Tank",
+  "Description": "A tall tank: twice the size, a little more hydrogen than two small tanks",
+  "Type": "tank",
+  "Tank": {
+    "Capacity": 2200,
+    "FuelItem": "liquid_hydrogen",
+    "UnitsPerItem": 100,
+    "GaugeTop": 4,
+    "GaugeBottom": 55
+  },
+  "Explosive": {
+    "Radius": 2.5,
+    "Penetration": 15,
+    "Damage": 30,
+    "DamageFalloff": true,
+    "PushStrength": 8,
+    "PushRadiusMultiplier": 1.5,
+    "ChainDelay": 0.15,
+    "DropBlocks": false,
+    "DestroyStorageItems": false
+  },
+  "Category": "fuel",
+  "PowerToDrill": 2,
+  "Mass": 12,
+  "Durability": 32,
+  "Size": {
+    "x": 1,
+    "y": 2,
+    "z": 1
+  },
+  "Textures": {
+    "Active": {
+      "All": "fuelTankMediumWalls",
+      "Up": "fuelTankMediumTop",
+      "Down": "fuelTankMediumTop"
+    },
+    "Empty": {
+      "All": "fuelTankMediumWallsEmpty",
+      "Up": "fuelTankMediumTopEmpty",
+      "Down": "fuelTankMediumTopEmpty"
+    },
+    "Full": {
+      "All": "fuelTankMediumWallsFull",
+      "Up": "fuelTankMediumTop",
+      "Down": "fuelTankMediumTop"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

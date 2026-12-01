@@ -1,0 +1,28 @@
+{
+  "ID": "light_white",
+  "Name": "Ivory Wall Torch",
+  "Description": "Wall light with a white glow",
+  "Category": "lights",
+  "Model": "torch",
+  "LightColor": {
+    "r": 255,
+    "g": 255,
+    "b": 255
+  },
+  "Textures": {
+    "Active": {
+      "All": "torchWhite",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    },
+    "Inactive": {
+      "All": "torchWhiteOff",
+      "Up": "torchMetal",
+      "Down": "torchMetal"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2",
+    "Destroy": "blockDestroyGlass"
+  }
+}

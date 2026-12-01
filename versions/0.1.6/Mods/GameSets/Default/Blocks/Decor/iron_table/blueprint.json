@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "iron_table",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "iron_panels",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_ingot",
+      "Quantity": 1
+    }
+  ]
+}

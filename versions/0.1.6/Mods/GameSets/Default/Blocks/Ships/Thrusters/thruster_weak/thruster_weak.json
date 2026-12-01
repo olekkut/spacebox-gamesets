@@ -1,0 +1,38 @@
+{
+  "ID": "thruster_weak",
+  "Name": "Weak Hydrogen Thruster",
+  "Description": "Pushes the ship away from its nozzle side",
+  "Type": "thruster",
+  "Thruster": {
+    "Force": 200,
+    "Power": 8,
+    "NozzleLength": 1,
+    "MaxSpeed": 20,
+    "FuelEfficiency": 0.9
+  },
+  "Category": "thrusters",
+  "PowerToDrill": 2,
+  "Mass": 5,
+  "Durability": 10,
+  "FrontDirection": {
+    "x": 0,
+    "y": 1,
+    "z": 0
+  },
+  "Textures": {
+    "Active": {
+      "All": "thrusterWeakWalls",
+      "Up": "thrusterWeakTop",
+      "Down": "thrusterWeakBottom"
+    },
+    "Inactive": {
+      "All": "thrusterWeakWallsOff",
+      "Up": "thrusterWeakTopOff",
+      "Down": "thrusterWeakBottomOff"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceHeavy",
+    "Destroy": "blockPlaceHeavy"
+  }
+}

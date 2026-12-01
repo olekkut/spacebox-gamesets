@@ -1,0 +1,13 @@
+{
+  "ID": "soda_orbit_orange",
+  "Name": "Orbit Orange",
+  "Description": "Fizzy orange soda. Heals a little",
+  "Sprite": "sodaOrbitOrange",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "canOpen",
+  "UseCooldown": 0.8,
+  "HealAmount": 10,
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

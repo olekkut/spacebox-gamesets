@@ -1,0 +1,252 @@
+{
+  "tutorial.basics.name": "Основы Spacebox",
+  "tutorial.basics.description": "От первого полёта до первого космического корабля.",
+  "tutorial.basics.chapter.first_steps.title": "Первые шаги",
+  "tutorial.basics.chapter.toolbelt.title": "Твоё снаряжение",
+  "tutorial.basics.chapter.mining.title": "Добыча",
+  "tutorial.basics.chapter.crafting.title": "Плавка и крафт",
+  "tutorial.basics.chapter.survival.title": "Выживание",
+  "tutorial.basics.chapter.base.title": "Построй базу",
+  "tutorial.basics.chapter.better_drills.title": "Буры получше",
+  "tutorial.basics.chapter.machines.title": "Железный век и станки",
+  "tutorial.basics.chapter.ship.title": "Твой первый корабль",
+  "tutorial.basics.chapter.weapons.title": "Вооружён и опасен",
+  "tutorial.basics.chapter.beyond.title": "Дальше",
+
+  "tutorial.basics.step.look.title": "Осмотрись",
+  "tutorial.basics.step.look.text": "Добро пожаловать, астронавт! Двигай мышью, чтобы осмотреться.",
+  "tutorial.basics.step.look.task.0": "Осмотрись",
+
+  "tutorial.basics.step.fly.title": "Научись летать",
+  "tutorial.basics.step.fly.text": "Здесь нет гравитации. Летай клавишами {key:forward} {key:left} {key:backward} {key:right}, поднимайся клавишей {key:up} и опускайся клавишей {key:down}.",
+  "tutorial.basics.step.fly.hint": "Удерживай {key:sprint}, чтобы лететь быстрее.",
+  "tutorial.basics.step.fly.task.0": "Лети вперёд ({key:forward})",
+  "tutorial.basics.step.fly.task.1": "Лети вверх ({key:up})",
+  "tutorial.basics.step.fly.task.2": "Лети вниз ({key:down})",
+
+  "tutorial.basics.step.roll.title": "Вращение в космосе",
+  "tutorial.basics.step.roll.text": "В космосе нет верха и низа. Накреняйся клавишами {key:rollLeft} и {key:rollRight}.",
+  "tutorial.basics.step.roll.task.0": "Крен влево ({key:rollLeft})",
+  "tutorial.basics.step.roll.task.1": "Крен вправо ({key:rollRight})",
+
+  "tutorial.basics.step.flashlight.title": "Разгони тьму",
+  "tutorial.basics.step.flashlight.text": "Внутри астероидов темно. Выключи и снова включи фонарик клавишей {key:flashlight} и оставь его включённым.",
+  "tutorial.basics.step.flashlight.task.0": "Переключи фонарик ({key:flashlight})",
+  "tutorial.basics.step.flashlight.task.1": "Оставь его включённым",
+
+  "tutorial.basics.step.controls.title": "Всё управление",
+  "tutorial.basics.step.controls.text": "Не помнишь клавишу? Нажми {key:inputOverlay} в любой момент, чтобы увидеть всё управление.",
+  "tutorial.basics.step.controls.task.0": "Покажи управление ({key:inputOverlay})",
+
+  "tutorial.basics.step.hotbar.title": "Хотбар",
+  "tutorial.basics.step.hotbar.text": "На хотбаре внизу лежат твои инструменты. Выбирай слот колесом мыши или цифровыми клавишами.",
+  "tutorial.basics.step.hotbar.task.0": "Выбери {item:crafting_table}",
+
+  "tutorial.basics.step.inventory.title": "Инвентарь",
+  "tutorial.basics.step.inventory.text": "Открой инвентарь клавишей {key:inventory}. Щёлкни по предмету, чтобы взять его, и по слоту, чтобы положить, или перетащи его. Правый щелчок кладёт по одному, Shift + щелчок быстро перекладывает предметы.",
+  "tutorial.basics.step.inventory.task.0": "Открой инвентарь ({key:inventory})",
+
+  "tutorial.basics.step.mine_rock.title": "Добудь породу",
+  "tutorial.basics.step.mine_rock.text": "Выбери бур и удерживай {key:block_destroy} на блоке астероида. Бурение тратит энергию — следи за шкалой энергии.",
+  "tutorial.basics.step.mine_rock.hint": "Добытые блоки летят к тебе. Подлети ближе, чтобы подобрать их.",
+
+  "tutorial.basics.step.find_ore.title": "Найди руду",
+  "tutorial.basics.step.find_ore.text": "Руда — это блоки с цветными вкраплениями. Твой бур справится с алюминием и кобальтитом.",
+
+  "tutorial.basics.step.find_ice.title": "Лёд — это вода",
+  "tutorial.basics.step.find_ice.text": "Голубые ледяные блоки тают и превращаются в воду. Она понадобится тебе для кислорода.",
+
+  "tutorial.basics.step.place_table.title": "Поставь блок",
+  "tutorial.basics.step.place_table.text": "Выбери верстак на хотбаре и поставь его клавишей {key:block_place}.",
+
+  "tutorial.basics.step.rotate_magnet.title": "Поворот и магнит",
+  "tutorial.basics.step.rotate_magnet.text": "Возьми блок в руки: {key:block_rotate} вращает его, {key:block_turn} поворачивает на другую сторону, {key:block_rotation_reset} снова ставит по поверхности. {key:magnet} включает магнит, и блоки прилипают к поверхности, на которую ты смотришь.",
+  "tutorial.basics.step.rotate_magnet.task.0": "Поверни блок ({key:block_rotate})",
+  "tutorial.basics.step.rotate_magnet.task.1": "Выключи и снова включи магнит ({key:magnet})",
+
+  "tutorial.basics.step.open_table.title": "Верстак",
+  "tutorial.basics.step.open_table.text": "Открой верстак клавишей {key:use}. В нём видно всё, что можно скрафтить.",
+  "tutorial.basics.step.pin_recipe.title": "Закрепи рецепт",
+  "tutorial.basics.step.pin_recipe.text": "Следующая цель — кобальтовый бур. Найди его в верстаке и нажми ПКМ, чтобы закрепить рецепт. Карточка слева вверху показывает все ингредиенты и сколько их у тебя есть, так что ты всегда видишь, чего не хватает, пока добываешь, плавишь и крафтишь.",
+  "tutorial.basics.step.pin_recipe.hint": "Shift + ПКМ добавляет ещё одну партию. Когда всё собрано, на карточке появится «Готово» и кнопка «Скрафтить», пока открыт верстак. После крафта рецепт открепляется сам, кнопка x убирает его раньше.",
+
+  "tutorial.basics.step.place_furnace.title": "Поставь печь",
+  "tutorial.basics.step.place_furnace.text": "Поставь печь рядом с верстаком. С этого начинается твоя база.",
+
+  "tutorial.basics.step.use_furnace.title": "Запусти печь",
+  "tutorial.basics.step.use_furnace.text": "Посмотри на печь и нажми {key:use}. Положи руду во входной слот и забери слитки.",
+
+  "tutorial.basics.step.smelt_cobalt.title": "Выплавь кобальт",
+  "tutorial.basics.step.smelt_cobalt.text": "Переплавь кобальтитовую породу в кобальтовые слитки.",
+
+  "tutorial.basics.step.energy_cells.title": "Энергоячейки",
+  "tutorial.basics.step.energy_cells.text": "Энергоячейки питают станки и инструменты. Скрафти две штуки.",
+
+  "tutorial.basics.step.oxygen.title": "Кислород",
+  "tutorial.basics.step.oxygen.text": "В космосе шкала кислорода убывает. Растопи лёд в воду в печи, скрафти сжатый кислород и используй его клавишей {key:use}.",
+  "tutorial.basics.step.oxygen.task.0": "Растопи лёд в печи, чтобы получить воду",
+
+  "tutorial.basics.step.power.title": "Энергия",
+  "tutorial.basics.step.power.text": "Бурение расходует энергию. Генератор энергии (следующий шаг) восполняет её, пока ты работаешь. Жидкий водород — топливо для кораблей и станков: переплавь в него воду в печи или скрафти его на верстаке.",
+  "tutorial.basics.step.power.task.0": "Получи {item:liquid_hydrogen} в печи или на верстаке",
+
+  "tutorial.basics.step.generator.title": "Снаряжение",
+  "tutorial.basics.step.generator.text": "Снаряжение делает тебя сильнее. Скрафти генератор энергии и надень его: используй его клавишей {key:use} или открой инвентарь и перетащи его в подсвеченный слот окна снаряжения.",
+  "tutorial.basics.step.generator.hint": "Броня добавляет здоровье и защищает от взрывов.",
+
+  "tutorial.basics.step.build.title": "Стены и пол",
+  "tutorial.basics.step.build.text": "Построй стены вокруг своих станков. Каменные блоки самые дешёвые: из одного куска добытой породы на верстаке получается один блок (кирпичи, плитка, полированная плита). Металлические блоки из алюминиевых, железных или титановых панелей прочнее.",
+  "tutorial.basics.step.build.task.0": "Поставь блоки: {target}",
+
+  "tutorial.basics.step.door_window.title": "Дверь и окно",
+  "tutorial.basics.step.door_window.text": "Базе нужен вход и вид наружу. Двери открываются щелчком; большие закрываются сами, а малые двери 1x1 встают в проём в один блок и остаются открытыми, пока ты снова не щёлкнешь по ним, если только они не касаются кабелей с энергией: тогда они тоже закрываются сами. Стекло выплавляют из песка в печи.",
+
+  "tutorial.basics.step.storage.title": "Хранилище",
+  "tutorial.basics.step.storage.text": "Инвентарь у тебя маленький. Скрафти ящик и поставь его на базе.",
+
+  "tutorial.basics.step.waypoint.title": "Отметь базу",
+  "tutorial.basics.step.waypoint.text": "Нажми {key:waypoints}, чтобы открыть список меток. Добавь метку у своей базы, затем дай ей имя и цвет. Маркер метки всегда укажет дорогу назад.",
+  "tutorial.basics.step.waypoint.task.0": "Открой метки ({key:waypoints})",
+  "tutorial.basics.step.waypoint.task.1": "Добавь метку у базы",
+
+  "tutorial.basics.step.drill_bit.title": "Сверло",
+  "tutorial.basics.step.drill_bit.text": "Каждому буру нужно сверло. Скрафти его.",
+
+  "tutorial.basics.step.cobalt_drill.title": "Кобальтовый бур",
+  "tutorial.basics.step.cobalt_drill.text": "Объедини свой бур, сверло, кобальтовые слитки и энергоячейки. Новый бур добывает железную руду и плотный лёд.",
+
+  "tutorial.basics.step.iron.title": "Добудь железо",
+  "tutorial.basics.step.iron.text": "Кобальтовым буром можно добывать железную руду. Её понадобится много.",
+
+  "tutorial.basics.step.basic_machine.title": "Простой станок",
+  "tutorial.basics.step.basic_machine.text": "Большинство станков собирают из простого станка. Сначала выплавь железную руду в слитки в печи, затем скрафти его.",
+  "tutorial.basics.step.basic_machine.task.0": "Выплавь {item:iron_ingot} в печи",
+
+  "tutorial.basics.step.crusher.title": "Дробилка",
+  "tutorial.basics.step.crusher.text": "Дробилка превращает одну руду в две порции пыли, а пыль переплавляется в слитки: металла вдвое больше! Ещё она делает песок из лёгкой породы.",
+  "tutorial.basics.step.crusher.task.2": "Раздроби 2 предмета",
+
+  "tutorial.basics.step.power_grid.title": "Энергосеть",
+  "tutorial.basics.step.power_grid.text": "Кобальтовый энергоблок высотой в два блока, и над ним нужно свободное место. Он питает станки и свет через кабели: поставь его, проложи кабели и подключи светильник.",
+  "tutorial.basics.step.assembler.title": "Сборщик",
+  "tutorial.basics.step.assembler.text": "Сборщик крафтит сам. Нажми на слот рецепта нужным предметом (он останется у тебя), а ингредиенты положи во вход; трубы для предметов могут подавать их из ящика и забирать готовое.",
+
+  "tutorial.basics.step.gravity.title": "Гравитация",
+  "tutorial.basics.step.gravity.text": "Генератор гравитации позволяет ходить внутри базы или корабля. Ему нужна энергия, и после установки он выключен: подключи его к энергоблоку, открой клавишей {key:use} и включи гравитацию. Осторожно: теперь можно упасть!",
+  "tutorial.basics.step.gravity.hint": "Удерживай {key:crouch}, чтобы пролезть в низкие проёмы.",
+
+  "tutorial.basics.step.oxygen_room.title": "Воздух для дыхания",
+  "tutorial.basics.step.oxygen_room.text": "Полностью закрой комнату и поставь внутри генератор кислорода. Дай ему воду и энергию, и он наполнит комнату воздухом.",
+
+  "tutorial.basics.step.reconstructor.title": "Вторая жизнь",
+  "tutorial.basics.step.reconstructor.text": "Реконструктор ДНК возвращает тебя на базу после смерти.",
+
+  "tutorial.basics.step.radar.title": "Радар",
+  "tutorial.basics.step.radar.text": "Радар находит далёкие астероиды.",
+
+  "tutorial.basics.step.ship_intro.title": "Как устроены корабли",
+  "tutorial.basics.step.ship_intro.text": "Всё, что ты строишь в открытом космосе, может летать. Не строй корабль на астероиде или вплотную к нему: блоки, которые его касаются, становятся частью породы, а его притяжение мешает. Сначала отлети блоков на 20 в открытый космос, затем построй небольшой каркас и добавь двигатели, пульт и топливный бак.",
+
+  "tutorial.basics.step.thrusters.title": "Двигатели",
+  "tutorial.basics.step.thrusters.text": "Каждый двигатель толкает в сторону, противоположную соплу. Поставь четыре: один толкает корабль вперёд, один назад и два по бокам носа — один влево, другой вправо. Боковые двигатели поворачивают корабль; со второй парой у кормы он поворачивает без сноса вбок.",
+
+  "tutorial.basics.step.console.title": "Пульт корабля",
+  "tutorial.basics.step.console.text": "Пульт — это место пилота. Как и двигатели, он работает только с энергией: поставь на корабль кобальтовый энергоблок и подключи его к пульту и двигателям вплотную или кабелями.",
+
+  "tutorial.basics.step.gyroscope.title": "Гироскоп",
+  "tutorial.basics.step.gyroscope.text": "Гироскоп с энергией позволяет поворачивать мышью: корабль включает двигатели, которые его поворачивают, а гироскоп останавливает поворот, когда ты отпускаешь. Скрафти лёгкий гироскоп и подключи его к энергии, как пульт.",
+  "tutorial.basics.step.fuel.title": "Топливо",
+  "tutorial.basics.step.fuel.text": "Двигатели и гироскопы сжигают жидкий водород: без топлива корабль не полетит. Скрафти малый топливный бак, поставь его на корабль и положи {item:liquid_hydrogen} в его слот через {key:use}. Все баки корабля делят топливо: любой бак или заправочный порт на корпусе заполняет их все, а вид пилота показывает, сколько осталось.",
+  "tutorial.basics.step.fuel.task.2": "Получи {item:liquid_hydrogen} в печи или на верстаке",
+  "tutorial.basics.step.sit.title": "Займи место",
+  "tutorial.basics.step.sit.text": "Посмотри на пульт и нажми {key:use}, чтобы сесть. Нажми {key:use} ещё раз, чтобы встать.",
+  "tutorial.basics.step.sit.task.0": "Сядь за пульт",
+
+  "tutorial.basics.step.bind.title": "Привяжи двигатели",
+  "tutorial.basics.step.bind.text": "Сидя за пультом, нажми {key:inventory} и выбери «Привязать блоки». Щёлкни по двигателю, чтобы добавить его в группу клавиши, щёлкни ещё раз для следующей группы. Двигатель, который толкает корабль вперёд, добавь в одну группу, а тот, что толкает назад, — в другую.",
+  "tutorial.basics.step.bind.task.0": "Привяжи 2 части корабля",
+
+  "tutorial.basics.step.ship_key.title": "Выбери клавиши",
+  "tutorial.basics.step.ship_key.text": "Нажми {key:inventory}, чтобы вернуться на место и открыть окно пульта. Щёлкни по кнопке клавиши группы «вперёд» и нажми клавишу, например W, потом дай группе «назад» клавишу S. Подходит любая клавиша: ты сам решаешь, как летает твой корабль.",
+  "tutorial.basics.step.ship_key.task.0": "Назначь клавиши 2 группам",
+
+  "tutorial.basics.step.fly_ship.title": "Летим!",
+  "tutorial.basics.step.fly_ship.text": "Удерживай клавишу группы, чтобы включить её двигатели. Добавь другие двигатели в группы со своими клавишами, чтобы летать вбок, вверх и вниз. Чтобы повернуть, удерживай ЛКМ и двигай мышь: корабль включит боковые двигатели, которые его поворачивают. Боковые двигатели на клавишах тоже поворачивают его, а гасители инерции ({key:ship_dampeners}) останавливают дрейф любыми двигателями.",
+
+  "tutorial.basics.step.camera.title": "Корабельная камера",
+  "tutorial.basics.step.camera.text": "Поставь корабельную камеру и привяжи её в окне пульта. Сядь за пульт, чтобы смотреть через неё.",
+
+  "tutorial.basics.step.cannons.title": "Пушки",
+  "tutorial.basics.step.cannons.text": "Пушками управляют с пульта стрелка. Привяжи к нему пушку и выстрели по скале.",
+  "tutorial.basics.step.cannons.task.2": "Сядь за пульт стрелка",
+
+  "tutorial.basics.step.thulium.title": "Тулий",
+  "tutorial.basics.step.thulium.text": "Добывай тулиевую руду железным буром. В печи она плавится очень медленно: сначала раздроби её в пыль, затем переплавь пыль.",
+
+  "tutorial.basics.step.thulium_cells.title": "Тулиевые энергоячейки",
+  "tutorial.basics.step.thulium_cells.text": "Из тулиевых линз (тулий и стекло) получаются мощные энергоячейки.",
+
+  "tutorial.basics.step.iron_drill.title": "Железный бур",
+  "tutorial.basics.step.iron_drill.text": "Улучши кобальтовый бур железным сверлом, железными слитками и энергоячейками. Новый бур добывает тулиевую руду.",
+  "tutorial.basics.step.repair_bench.title": "Ремонтный верстак",
+  "tutorial.basics.step.repair_bench.text": "Буры, оружие и броня изнашиваются и ломаются, когда прочность доходит до нуля. Собери ремонтный верстак и подключи его к энергии: он чинит изношенные предметы за половину материалов для их крафта.",
+  "tutorial.basics.step.repair_bench.hint": "Полоска под изношенным предметом показывает остаток прочности. Твой первый бур никогда не изнашивается.",
+
+  "tutorial.basics.step.triple_drill.title": "Тройной железный бур",
+  "tutorial.basics.step.triple_drill.text": "Из трёх железных буров, трёх железных свёрл и шести тулиевых энергоячеек получается тройной железный бур. Он справится с титаном и ураном.",
+  "tutorial.basics.step.triple_drill.hint": "Открой верстак, чтобы увидеть, каких ингредиентов ещё не хватает.",
+
+  "tutorial.basics.step.titanium.title": "Титан и уран",
+  "tutorial.basics.step.titanium.text": "Из титана делают лучшую броню и детали кораблей, а уран питает ядерные энергоблоки.",
+  "tutorial.basics.step.titanium.hint": "Обскуриевая руда ещё твёрже: её берёт только {item:titanium_drill} или бур получше.",
+
+  "tutorial.basics.step.titanium_drill.title": "Титановый бур",
+  "tutorial.basics.step.titanium_drill.text": "Переплавь титановую руду в слитки и улучши ими железные свёрла. Раздроби и переплавь уран, скрафти урановые стержни, затем объедини всё с жидким водородом в титановый бур.",
+  "tutorial.basics.step.titanium_drill.hint": "Открой верстак, чтобы увидеть, каких ингредиентов ещё не хватает.",
+
+  "tutorial.basics.step.obscurium.title": "Обскурий",
+  "tutorial.basics.step.obscurium.text": "Розовую обскуриевую руду добудет только титановый бур или лучше. Как и тулий, сначала раздроби её в пыль, затем переплавь пыль.",
+
+  "tutorial.creative.name": "Основы творческого режима",
+  "tutorial.creative.description": "Летай, строй и испытывай корабли без ограничений.",
+  "tutorial.creative.chapter.creative_moving.title": "Передвижение",
+  "tutorial.creative.chapter.creative_building.title": "Строительство",
+  "tutorial.creative.chapter.creative_ship.title": "Построй корабль",
+
+  "tutorial.creative.step.creative_look.title": "Осмотрись",
+  "tutorial.creative.step.creative_look.text": "Двигай мышью, чтобы осмотреться.",
+  "tutorial.creative.step.creative_look.task.0": "Осмотрись",
+
+  "tutorial.creative.step.creative_fly.title": "Полёт",
+  "tutorial.creative.step.creative_fly.text": "Летай клавишами {key:forward} {key:left} {key:backward} {key:right}, {key:up} и {key:down}. Накреняйся клавишами {key:rollLeft} и {key:rollRight}.",
+  "tutorial.creative.step.creative_fly.hint": "Удерживай {key:sprint}, чтобы лететь быстрее.",
+  "tutorial.creative.step.creative_fly.task.1": "Ускорься ({key:sprint})",
+
+  "tutorial.creative.step.creative_inventory.title": "Все блоки и предметы",
+  "tutorial.creative.step.creative_inventory.text": "Нажми {key:inventory}. В творческом режиме все блоки и предметы доступны бесплатно.",
+  "tutorial.creative.step.creative_inventory.task.0": "Открой творческий инвентарь ({key:inventory})",
+
+  "tutorial.creative.step.creative_place.title": "Ставь блоки",
+  "tutorial.creative.step.creative_place.text": "Положи блоки на хотбар и ставь их клавишей {key:block_place}. {key:block_rotate} поворачивает блок, {key:magnet} прилепляет его к поверхности.",
+  "tutorial.creative.step.creative_place.task.0": "Поставь блоки: {target}",
+  "tutorial.creative.step.creative_place.task.1": "Поверни блок ({key:block_rotate})",
+
+  "tutorial.creative.step.creative_destroy.title": "Убирай блоки",
+  "tutorial.creative.step.creative_destroy.text": "Удерживай {key:block_destroy}, чтобы мгновенно убирать блоки.",
+
+  "tutorial.creative.step.creative_thrusters.title": "Двигатели",
+  "tutorial.creative.step.creative_thrusters.text": "Построй каркас в открытом космосе и поставь двигатели соплами в разные стороны, с боковыми двигателями у носа и у кормы: они поворачивают корабль.",
+
+  "tutorial.creative.step.creative_console.title": "Пульт",
+  "tutorial.creative.step.creative_console.text": "Поставь пульт корабля и кобальтовый энергоблок: пульт и двигатели работают только с энергией, поэтому подключи их к нему вплотную или кабелями. Затем сядь клавишей {key:use}.",
+  "tutorial.creative.step.creative_console.task.2": "Сядь за пульт",
+
+  "tutorial.creative.step.creative_gyroscope.title": "Гироскоп",
+  "tutorial.creative.step.creative_gyroscope.text": "Гироскоп с энергией позволяет поворачивать с ЛКМ + мышью: корабль включает двигатели, которые его поворачивают, а гироскоп останавливает поворот, когда ты отпускаешь. Поставь его и подключи к энергии.",
+  "tutorial.creative.step.creative_fuel.title": "Топливо",
+  "tutorial.creative.step.creative_fuel.text": "Двигатели и гироскопы сжигают жидкий водород, и в творческом режиме тоже. Поставь на корабль топливный бак, открой его через {key:use} и положи в слот {item:liquid_hydrogen} из творческого инвентаря.",
+  "tutorial.creative.step.creative_bind.title": "Привязка и полёт",
+  "tutorial.creative.step.creative_bind.text": "Нажми {key:inventory} за пультом, выбери «Привязать блоки» и щёлкни по двигателям, чтобы добавить их в группы клавиш. Снова нажми {key:inventory}, щёлкни по кнопке клавиши группы и нажми клавишу, например W. Удерживай её — и в путь!",
+  "tutorial.creative.step.creative_bind.task.0": "Привяжи 2 части корабля",
+  "tutorial.creative.step.creative_bind.task.1": "Назначь клавишу группе"
+}

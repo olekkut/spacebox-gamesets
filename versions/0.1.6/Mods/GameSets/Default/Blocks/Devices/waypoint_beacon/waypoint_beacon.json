@@ -1,0 +1,17 @@
+{
+  "ID": "waypoint_beacon",
+  "Name": "Waypoint Beacon",
+  "Description": "Marks a waypoint that moves with your ship, station or asteroid. Choose its name, color and who can see it",
+  "Type": "waypointbeacon",
+  "Category": "other",
+  "PowerToDrill": 2,
+  "Mass": 3,
+  "Durability": 15,
+  "Textures": {
+    "Active": {
+      "All": "waypointBeaconSide",
+      "Up": "waypointBeaconTop",
+      "Down": "waypointBeaconTop"
+    }
+  }
+}

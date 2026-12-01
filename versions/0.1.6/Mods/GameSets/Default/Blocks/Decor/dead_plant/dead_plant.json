@@ -1,0 +1,20 @@
+{
+  "ID": "dead_plant",
+  "Name": "Dead Plant",
+  "Description": "A potted plant that dried out long ago",
+  "Category": "decor",
+  "Model": "dead_plant",
+  "Rotatable": true,
+  "Upright": true,
+  "Mass": 1,
+  "Durability": 2,
+  "Textures": {
+    "Active": {
+      "All": "deadPlant"
+    }
+  },
+  "Sounds": {
+    "Place": "blockPlaceLight",
+    "Destroy": "blockPlaceLight"
+  }
+}

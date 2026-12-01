@@ -1,0 +1,20 @@
+{
+  "Product": {
+    "Item": "ore_bait",
+    "Quantity": 2
+  },
+  "Ingredients": [
+    {
+      "Item": "digestive_sac",
+      "Quantity": 1
+    },
+    {
+      "Item": "iron_ore",
+      "Quantity": 2
+    },
+    {
+      "Item": "aluminium_ore",
+      "Quantity": 2
+    }
+  ]
+}

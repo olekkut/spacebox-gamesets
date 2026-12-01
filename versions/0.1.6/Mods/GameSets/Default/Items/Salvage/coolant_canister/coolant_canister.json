@@ -1,0 +1,9 @@
+{
+  "ID": "coolant_canister",
+  "Name": "Coolant Canister",
+  "Description": "A half-empty canister of station coolant",
+  "Sprite": "coolant_canister",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

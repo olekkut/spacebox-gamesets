@@ -1,0 +1,9 @@
+{
+  "ID": "station_keycard",
+  "Name": "Station Keycard",
+  "Description": "An old access card with a worn magnetic strip. Station doors with a card reader open for it",
+  "Sprite": "station_keycard",
+  "Category": "items",
+  "MaxStack": 4,
+  "ModelDepth": 1.0
+}

@@ -1,0 +1,10 @@
+{
+  "Pieces": [
+    {
+      "Structure": "station_mensa_wing_a",
+      "Weight": 1,
+      "MaxPerLayout": 1
+    }
+  ],
+  "Fallback": "station_seal"
+}

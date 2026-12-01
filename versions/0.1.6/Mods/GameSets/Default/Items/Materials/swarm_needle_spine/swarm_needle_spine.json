@@ -1,0 +1,9 @@
+{
+  "ID": "swarm_needle_spine",
+  "Name": "Swarm Needle Spine",
+  "Description": "Hollow spine of a swarm needle, still sharp. Ammo for the needle gun, also used for injectors",
+  "Category": "items",
+  "Sprite": "swarm_needle_spine",
+  "MaxStack": 64,
+  "ModelDepth": 2.0
+}

@@ -1,0 +1,124 @@
+{
+  "Id": "outpost_storage",
+  "Size": [
+    15,
+    6,
+    11
+  ],
+  "Anchor": [
+    0,
+    1,
+    5
+  ],
+  "Palette": [
+    {
+      "Block": "medium_rock_tiles",
+      "Chance": 95,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_light",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "medium_rock_bricks",
+      "Chance": 85,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "air"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Loot": "outpost_storage",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "titanium_ore",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "iron_block_medium",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "iron_block_medium"
+    },
+    {
+      "Block": "armored_aluminium_crate",
+      "Direction": "Left",
+      "Loot": "outpost_vault"
+    },
+    {
+      "Block": "cobaltite_rock",
+      "Chance": 70,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_iron_crate",
+      "Loot": "outpost_storage",
+      "Chance": 80,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "titanium_ore",
+      "Chance": 60,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "cobaltite_rock",
+      "Chance": 60,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "basic_aluminium_crate",
+      "Chance": 85,
+      "Otherwise": "air"
+    },
+    {
+      "Block": "aluminium_block_heavy",
+      "Chance": 90,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 60,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "medium_rock_polished",
+      "Chance": 80,
+      "Otherwise": "medium_rock"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Left"
+    },
+    {
+      "Block": "slim_iron_door",
+      "Direction": "Forward"
+    }
+  ],
+  "Slots": [
+    {
+      "Position": [
+        9,
+        1,
+        11
+      ],
+      "Pool": "outpost_deep",
+      "Turn": 3
+    }
+  ],
+  "Blocks": ".x4 0x11 .x4 0x11 .x4 0x41 1x4 0x41 .x4 0x11 .x4 0x11 .x4 0x11 .x4 2x11 .x4 2 3 4 3 4 3 4 3 4 3 2 .x4 2 3x6 5x2 3 2x2 6 2x3 3x6 5x2 3 2 7 3x2 7x3 3x5 5x2 3 2 18 3x3 18 3x8 8 2 7 3x2 7x3 3x5 9x2 3 2x2 6 2x3 3x6 9x2 3 2 .x4 2 3x3 7 3 7 9x2 3 2 .x4 2 3 10 4 7 19 7 10 11 3 2 .x4 2x4 7 3 7 2x4 .x4 2x11 .x4 2 3 10 3 11 3 10 3x3 2 .x4 2 3x9 2x2 6 2x3 3x6 12 3x2 2 7 3x2 7x3 3x8 2 3x14 2 7 3x2 7x3 3x8 2x2 6 2x3 3x6 13 3x2 2 .x4 2 3x3 7 3 7 3x3 2 .x4 2 3 4x2 7 3 7 3 4 3 2 .x4 2x4 7 3 7 2x4 .x4 2x11 .x4 2 3 4 3x3 14 3x3 2 .x4 2 3x9 2x2 6 2x3 3x9 2 7 3x2 7x3 3x8 2 3 7 3 7 3 7 3x8 2 7 3x2 7x3 3x8 2x2 6 2x3 3x9 2 .x4 2 3x3 7x3 3x3 2 .x4 2 3x2 4 7 3 7 3 11 3 2 .x4 2x4 7x3 2x4 .x4 2x11 .x4 2 3x9 2 .x4 2 3x9 2x2 15 2x3 3x9 2 7 15 2 7x3 3x8 2 3 15 2 7 3 7 3 16 3x3 16 3x2 2 7 15 2 7x3 3x8 2x2 15 2x3 3x9 2 .x4 2 3x3 7x3 3x3 2 .x4 2 3x3 7 3 7 3x3 2 .x4 2x4 7x3 2x4 .x4 17x11 .x4 17x11 .x4 17x11 .x4 17x11 .x4 7 17x10 7 .x3 7 17x10 .x4 7 17x10 .x4 17x11 .x4 17x11 .x4 17x4 7x3 17x4 .x4 17x11"
+}

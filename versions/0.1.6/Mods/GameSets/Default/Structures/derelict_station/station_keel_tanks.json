@@ -1,0 +1,28 @@
+{
+  "Id": "station_keel_tanks",
+  "Size": [
+    17,
+    9,
+    17
+  ],
+  "Anchor": [
+    0,
+    1,
+    8
+  ],
+  "Palette": [
+    {
+      "Block": "light_orange",
+      "Direction": "Down",
+      "Chance": 70,
+      "Otherwise": "light_broken"
+    },
+    {
+      "Block": "concrete_dark"
+    },
+    {
+      "Block": "iron_block_light"
+    }
+  ],
+  "Blocks": ".x650 0 .x7 0 .x127 0 .x7 0 .x127 1 .x7 1 .x7 1x3 .x5 1x3 .x7 1 .x7 1 .x93 1 .x7 1 .x7 1x3 .x5 1x3 .x7 1 .x7 1 .x109 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x91 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x108 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x91 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x108 1x3 .x5 1x3 .x6 1x3 .x5 1x3 .x6 1x3 .x5 1x3 .x91 1x3 .x5 1x3 .x6 1x3 .x5 1x3 .x6 1x3 .x5 1x3 .x108 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x91 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x6 2x3 .x5 2x3 .x109 2 .x7 2 .x7 2x3 .x5 2x3 .x7 2 .x7 2 .x93 2 .x7 2 .x7 2x3 .x5 2x3 .x7 2 .x7 2 .x55"
+}

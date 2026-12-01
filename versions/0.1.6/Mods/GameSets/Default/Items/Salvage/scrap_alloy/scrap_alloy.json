@@ -1,0 +1,9 @@
+{
+  "ID": "scrap_alloy",
+  "Name": "Scrap Alloy",
+  "Description": "Mixed metal scraps from a wrecked structure",
+  "Sprite": "scrap_alloy",
+  "Category": "items",
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

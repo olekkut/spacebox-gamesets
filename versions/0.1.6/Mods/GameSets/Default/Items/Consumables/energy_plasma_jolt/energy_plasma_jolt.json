@@ -1,0 +1,13 @@
+{
+  "ID": "energy_plasma_jolt",
+  "Name": "Plasma Jolt",
+  "Description": "Strong energy drink that recharges your suit a lot",
+  "Sprite": "energyPlasmaJolt",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "canOpen",
+  "UseCooldown": 0.8,
+  "PowerAmount": 70,
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

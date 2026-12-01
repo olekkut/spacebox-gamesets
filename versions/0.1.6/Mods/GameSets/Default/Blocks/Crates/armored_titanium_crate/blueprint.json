@@ -1,0 +1,16 @@
+{
+  "Product": {
+    "Item": "armored_titanium_crate",
+    "Quantity": 1
+  },
+  "Ingredients": [
+    {
+      "Item": "basic_titanium_crate",
+      "Quantity": 1
+    },
+    {
+      "Item": "titanium_panels",
+      "Quantity": 6
+    }
+  ]
+}

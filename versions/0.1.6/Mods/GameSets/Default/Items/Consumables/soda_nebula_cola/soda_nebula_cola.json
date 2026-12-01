@@ -1,0 +1,13 @@
+{
+  "ID": "soda_nebula_cola",
+  "Name": "Nebula Cola",
+  "Description": "Sweet dark cola in a red can. Heals a little",
+  "Sprite": "sodaNebulaCola",
+  "Type": "consumable",
+  "Category": "consumables",
+  "Sound": "canOpen",
+  "UseCooldown": 0.8,
+  "HealAmount": 8,
+  "MaxStack": 32,
+  "ModelDepth": 2.0
+}

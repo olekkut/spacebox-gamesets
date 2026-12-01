@@ -1,0 +1,23 @@
+{
+  "ID": "chair",
+  "Name": "Chair",
+  "Description": "A simple aluminium chair. Put it next to a table",
+  "Category": "decor",
+  "Model": "chair",
+  "Rotatable": true,
+  "Upright": true,
+  "Seat": {
+    "Height": 0.48
+  },
+  "PowerToDrill": 1,
+  "Mass": 1,
+  "Durability": 6,
+  "Textures": {
+    "Active": {
+      "All": "chair"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}

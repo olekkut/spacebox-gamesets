@@ -1,0 +1,18 @@
+{
+  "ID": "iron_table",
+  "Name": "Iron Table",
+  "Description": "A simple table with one central leg",
+  "Category": "decor",
+  "Model": "table",
+  "PowerToDrill": 1,
+  "Mass": 2,
+  "Durability": 8,
+  "Textures": {
+    "Active": {
+      "All": "ironTable"
+    }
+  },
+  "Sounds": {
+    "Place": "placeMetal2"
+  }
+}
